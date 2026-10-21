@@ -1,0 +1,344 @@
+{
+  "masterdb:Card:card-chs-05-birt-00:description": [
+    [
+      "I've started wanting to believe in myself more too\r\nThe me that you're so proud of, Sis\nPlease keep looking after me, Sis\nAs your little sister, as your rival, as an idol",
+      "I've started wanting to believe in myself more too\r\nThe me that you're so proud of, Onee-chan\nPlease keep looking after me, Onee-chan\nAs your Imouto, as your rival, as an idol"
+    ]
+  ],
+  "masterdb:Card:card-smr-05-birt-02:description": [
+    [
+      "Oh right! Now, in my room, I'd love for you to help pick\nclothes to go with this barrette, Chisa-oneechan!",
+      "Oh right! Now, in my room, I'd love for you to help pick\nclothes to go with this barrette, Chisa-Onee-chan!"
+    ]
+  ],
+  "masterdb:HomeAction:home-action-ktn-05-casl-04-cos-03:text": [
+    [
+      "I won't say who exactly... but I love my big brother and my big sister dearly.",
+      "I won't say who exactly... but I love my Onii-chan and my Onee-chan dearly."
+    ]
+  ],
+  "masterdb:HomeAction:home-action-ktn-05-mizg-03-01:text": [
+    [
+      "So that I can be the proud little sister my sister expects, I'll keep moving forward in my own way.",
+      "So that I can be the Imouto my Onee-chan is proud of, I'll keep moving forward in my own way."
+    ]
+  ],
+  "masterdb:Message:message-instant-chs-00011:details[6;messageDetailId].text": [
+    [
+      "It's a story about the little sister supporting her Onee-chan and doing her best",
+      "It's a story about an Imouto supporting her Onee-chan and doing her best"
+    ]
+  ],
+  "adv:adv_card_ktn_05_03.txt:52:text": [
+    [
+      "Unlike me‚ as her imouto‚ she's seen big sis as a fellow idol",
+      "Unlike me‚ her Imouto‚ as a fellow idol‚"
+    ]
+  ],
+  "adv:adv_card_ktn_05_03.txt:53:text": [
+    [
+      "because they've been watching over Onee-chan.",
+      "she's someone who has watched over Onee-chan."
+    ]
+  ],
+  "adv:adv_card_ktn_15_01.txt:89:text": [
+    [
+      "Yes, I understand. As the little sister, from everyone other than Sis,",
+      "Yes, I understand. As your Imouto, from everyone other than Onee-chan,"
+    ]
+  ],
+  "adv:adv_card_rei_13_01.txt:58:text": [
+    [
+      "As his imouto‚ if my brother gets a girlfriend‚",
+      "As his Imouto‚ if Onii-chan gets a girlfriend‚"
+    ]
+  ],
+  "adv:adv_card_smr_02_03.txt:81:text": [
+    [
+      "If so, Big Bro, which sister is the cutest?",
+      "If so, Onii-chan, which of your Imoutos is the cutest?"
+    ]
+  ],
+  "adv:adv_love_2311_01_01.txt:26:text": [
+    [
+      "So Nagisa-chan is\\nbig brother's older sister…?",
+      "So Nagisa-chan is\\nOnii-chan's older sister…?"
+    ]
+  ],
+  "adv:adv_main_01_09_01.txt:2:text": [
+    [
+      "(When my little sister… Chisa was born‚ I became a big sister.)",
+      "(When my Imouto… Chisa was born‚ I became a Onee-chan.)"
+    ]
+  ],
+  "adv:adv_main_01_10_07.txt:81:text": [
+    [
+      "Because I’m Mana’s sister?",
+      "Because I’m Mana’s Imouto?"
+    ]
+  ],
+  "adv:adv_main_01_16_03.txt:58:text": [
+    [
+      "Even though I’m your sister… maybe I only think",
+      "Even though I’m your Imouto… maybe I only think"
+    ]
+  ],
+  "masterdb:Card:card-smr-05-seik-00:obtainMessage": [
+    [
+      "Big brothers,\nI love you all…!",
+      "Onii-chans,\nI love you all…!"
+    ]
+  ],
+  "masterdb:HomeAction:home-action-smr-05-mizg-01-01:text": [
+    [
+      "In a way, to Manager, Rui-chan and Yu-chan are like little sisters too... so I'm the youngest!",
+      "In a way, to Manager, Rui-chan and Yu-chan are like Imoutos too... so I'm the youngest!"
+    ]
+  ],
+  "masterdb:HomeTalk:home-talk-card-rei-05-wedd-00-talk-01:characterTalks[sud_vo_home_rei-05-wedd-00_talk-01-06;voiceAssetId].text": [
+    [
+      "I don't know what he intends to talk about, but he's a kind brother who cares for his imouto, so if you'd like, please meet him alone sometime.",
+      "I don't know what he intends to talk about, but he's a kind Onii-chan who cares for his Imouto, so if you'd like, please meet him alone sometime."
+    ]
+  ],
+  "masterdb:Message:message-card-smr-05-mizg-01:details[18;messageDetailId].text": [
+    [
+      "We won't lose when it comes to singing, dancing, or being little sisters!",
+      "We won't lose when it comes to singing, dancing, or being Imoutos!"
+    ]
+  ],
+  "masterdb:Message:message-card-smr-05-mizg-01:details[3;messageDetailId].text": [
+    [
+      "Rivals competing for the little-sister position of the Tokyo big brother!",
+      "Rivals competing for the Imouto position of the Tokyo Onii-chan!"
+    ]
+  ],
+  "masterdb:Message:message-card-smr-05-mizg-01:details[6;messageDetailId].text": [
+    [
+      "may be eyeing the little-sister spot with keen ambition!",
+      "may be eyeing the Imouto spot with keen ambition!"
+    ]
+  ],
+  "masterdb:Message:message-card-smr-05-mizg-01:details[13;messageDetailId].text": [
+    [
+      "Ai, who seems weak to older men, and Kokoro, who is a textbook little-sister type.",
+      "Ai, who seems weak to older men, and Kokoro, who is a textbook Imouto type."
+    ]
+  ],
+  "masterdb:Message:message-card-szk-05-snro-00:details[20;messageDetailId].text": [
+    [
+      "Both Chisa and I have precious big sisters",
+      "Both Chisa and I have precious Onee-chans"
+    ]
+  ],
+  "masterdb:Message:message-card-szk-05-snro-00:details[21;messageDetailId].text": [
+    [
+      "We made them together and gave them to our big sisters as presents",
+      "We made them together and gave them to our Onee-chans as presents"
+    ]
+  ],
+  "masterdb:Message:message-instant-hrk-00026:details[12-2;messageDetailId].choiceText": [
+    [
+      "That's big-sister power.",
+      "That's Onee-chan power."
+    ]
+  ],
+  "masterdb:Message:message-instant-hrk-00026:details[12-2;messageDetailId].text": [
+    [
+      "That's big-sister power.",
+      "That's Onee-chan power."
+    ]
+  ],
+  "masterdb:Message:message-instant-smr-00007:details[5;messageDetailId].text": [
+    [
+      "It feels like I suddenly gained a bunch of big sisters",
+      "It feels like I suddenly gained a bunch of Onee-chans"
+    ]
+  ],
+  "masterdb:Message:message-story-aoi-005-001:details[5;messageDetailId].text": [
+    [
+      "Apparently Mei has a younger sister, and she and Saki got really into a chat about little sisters",
+      "Apparently Mei has an Imouto, and she and Saki got really into a chat about Imoutos"
+    ]
+  ],
+  "masterdb:Message:message-story-hrk-005-002:details[21-2;messageDetailId].choiceText": [
+    [
+      "Should I sound them out about the little sister role?",
+      "Should I sound them out about the Imouto role?"
+    ]
+  ],
+  "masterdb:Message:message-story-hrk-005-002:details[21-2;messageDetailId].text": [
+    [
+      "Should I sound them out about the little sister role?",
+      "Should I sound them out about the Imouto role?"
+    ]
+  ],
+  "masterdb:Message:message-story-hrk-005-002:details[15;messageDetailId].text": [
+    [
+      "But both of the actresses playing my younger sisters are actually older than me~~~~!",
+      "But both of the actresses playing the Imouto roles are actually older than me~~~~!"
+    ]
+  ],
+  "masterdb:Skill:sk-smr-05-fest-04-3:name": [
+    [
+      "Repaying My Big Brothers",
+      "Repaying My Onii-chans"
+    ]
+  ],
+  "masterdb:Skill:sk-smr-05-seik-00-1:name": [
+    [
+      "My Beloved Big Brothers",
+      "My Beloved Onii-chans"
+    ]
+  ],
+  "masterdb:Story:st-card-smr-05-seik-00-03:name": [
+    [
+      "I Love You,\nBig Brothers",
+      "I Love You,\nOnii-chans"
+    ]
+  ],
+  "masterdb:Story:st-company-bond-kkr-01-02:name": [
+    [
+      "The True Power of\nSumire, the\nBeloved Little-Sister Character",
+      "The True Power of\nSumire, the\nBeloved Imouto Character"
+    ]
+  ],
+  "masterdb:HomeAction:home-action-kkr-birthday-smr-01:text": [
+    [
+      "Today is Sumire-chan's birthday~. Her little sister act is strong. Can't underestimate her~.",
+      "Today is Sumire-chan's birthday~. Her Imouto character is strong. Can't underestimate her~."
+    ]
+  ],
+  "masterdb:Story:st-eve-2205-race-004:description": [
+    [
+      "\"The you now isn't sparkling.\" Chisa tells Saki straight to her face what she couldn't say before. Saki clashes back in response. Having confronted each other with their true feelings, the two take a big step forward from a relationship of mutual concession.",
+      "\"You're not sparkling right now, Onee-chan.\" Chisa tells Saki straight to her face what she couldn't say before. Saki clashes back in response. Having confronted each other with their true feelings, the two take a big step forward from a relationship of mutual concession."
+    ]
+  ],
+  "adv:adv_bond_ngs_01_06.txt:16:text": [
+    [
+      "My older brother, me, and my Otouto...",
+      "My Onii-chan, me, and my Otouto..."
+    ]
+  ],
+  "adv:adv_bond_ngs_01_06.txt:17:text": [
+    [
+      "My big brother, for instance, only ever buys these weirdly hard rice crackers",
+      "My Onii-chan, for instance, only ever buys these weirdly hard rice crackers"
+    ]
+  ],
+  "adv:adv_card_chn_01_02.txt:63:text": [
+    [
+      "Irreplaceable friends... precious big sisters...",
+      "Irreplaceable friends... precious Onee-chans..."
+    ]
+  ],
+  "adv:adv_card_mna_53_03.txt:50:text": [
+    [
+      "\"What a heartwarming tale of sisterly love. If you're the older",
+      "\"What a heartwarming tale of sisterly love. Your Imouto is so lucky"
+    ]
+  ],
+  "adv:adv_card_mna_53_03.txt:51:text": [
+    [
+      "sister, her little sister must be the envy of us all.\"",
+      "to have you as her Onee-chan.\""
+    ]
+  ],
+  "adv:adv_card_rui_03_02.txt:22:text": [
+    [
+      "Well… thinking like a brother with his sisters‚ I guess?",
+      "Well… maybe like an Imouto, I guess?"
+    ]
+  ],
+  "adv:adv_card_ski_14_01.txt:74:text": [
+    [
+      "\"Our big sisters are finally taking a break~!\" she said",
+      "\"Our Onee-chans are finally taking a break~!\" she said"
+    ]
+  ],
+  "adv:adv_card_smr_01_01.txt:80:text": [
+    [
+      "I've got two reliable big sisters now!",
+      "I've got two reliable Onee-chans now!"
+    ]
+  ],
+  "adv:adv_card_smr_02_03.txt:80:text": [
+    [
+      "Hmph. Are the other girls little sisters too?",
+      "Hmph. Are the other girls Imoutos too?"
+    ]
+  ],
+  "adv:adv_card_smr_14_02.txt:9:text": [
+    [
+      "Us big brothers...!?",
+      "Us Onii-chans...!?"
+    ]
+  ],
+  "adv:adv_card_smr_14_03.txt:1:title": [
+    [
+      "Sumire Okuyama Episode 3 I Love Both My Big Brothers",
+      "Sumire Okuyama Episode 3 I Love Both My Onii-chans"
+    ]
+  ],
+  "adv:adv_card_smr_14_03.txt:78:text": [
+    [
+      "（Ehehe, both my big brothers, I love you so...!）",
+      "（Ehehe, both my Onii-chans, I love you so...!）"
+    ]
+  ],
+  "adv:adv_card_smr_15_01.txt:62:text": [
+    [
+      "And if it's a job in Yamagata, my big brothers will get to see me too!",
+      "And if it's a job in Yamagata, my Onii-chans will get to see me too!"
+    ]
+  ],
+  "adv:adv_bond_kkr_01_02.txt:1:title": [
+    [
+      "Kokoro Akazaki Episode 2 The True Power of Beloved Little Sister Character Sumire",
+      "Kokoro Akazaki Episode 2 The True Power of Beloved Imouto Character Sumire"
+    ]
+  ],
+  "adv:adv_bond_kkr_01_02.txt:29:text": [
+    [
+      "（Is this the true power of beloved little sister character sumire…!?）",
+      "（Is this the true power of beloved Imouto character Sumire…!?）"
+    ]
+  ],
+  "adv:adv_group_tri_05_05.txt:29:text": [
+    [
+      "Thank you for everything‚ my dear sisters.",
+      "Thank you for everything‚ my dear Onee-chans."
+    ]
+  ],
+  "adv:adv_group_tri_06_02.txt:58:text": [
+    [
+      "Rely on your Tokyo sisters more.",
+      "Rely on your Tokyo Onee-chans more."
+    ]
+  ],
+  "adv:adv_love_2505_04_03.txt:35:text": [
+    [
+      "Ehehe, that feels kind of ticklish~\\nOh right, since Onii-chan is actually younger than me, I should change how I address you or it'll be weird, wouldn't it?",
+      "Ehehe, that feels kind of ticklish~\\nOh right, since Onii-chan is actually my Otouto, I should change how I address you or it'll be weird, wouldn't it?"
+    ]
+  ],
+  "adv:adv_love_2505_04_03.txt:98:text": [
+    [
+      "Hmph, magic like that won't work on me. {user}, if you don't want your little sisters to get hurt any more than this, come over here",
+      "Hmph, magic like that won't work on me. {user}, if you don't want your Imoutos to get hurt any more than this, come over here"
+    ]
+  ],
+  "adv:adv_love_2505_05_01.txt:13:text": [
+    [
+      "Shall I just drag her down to the demon realm?\\nWell, she'd become my sister-in-law, but she is a magical girl after all...\\n...Ah, we can figure that out later",
+      "Shall I just drag her down to the demon realm?\\nWell, she'd become my Imouto-in-law, but she is a magical girl after all...\\n...Ah, we can figure that out later"
+    ]
+  ],
+  "adv:adv_main_01_06_03.txt:113:text": [
+    [
+      "they’re both like big sisters.",
+      "they’re both like Onee-chans."
+    ]
+  ]
+}

@@ -44,6 +44,7 @@ CHOICE_RE = re.compile(
     r"(?P<prefix>choices=\[choice\s+text=)(?P<value>.*?)(?P<suffix>\](?=\s+(?:choices=|clip=)))",
     re.DOTALL,
 )
+SOURCE_TEXT_RE = re.compile(r"[\u3041-\u3096\u30a1-\u30fa\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 
 
 def load_ipr_rules() -> dict[str, Any]:
@@ -348,29 +349,46 @@ TEXT_ATTRS = ("text", "name", "title", "place")
 ADV_REVIEW: list[dict[str, Any]] = []
 
 
-def adopt_reference_line(line: str, reference: str, output_name: str = "", line_no: int = 0) -> str:
-    """Return the shipped line; log our differing translated values for later manual review."""
+def adopt_reference_line(line: str, reference: str) -> tuple[str, dict[str, Any] | None]:
+    """Keep the shipped line's non-text data and carry over our translated values.
+
+    Returns the merged line plus a review note when the two lines cannot be merged safely.
+    """
     match, ref_match = TAG_RE.match(line), TAG_RE.match(reference)
-    if match and ref_match and match.group("tag") == ref_match.group("tag"):
-        if match.group("tag") == "choicegroup":
-            ours = [m.group("value") for m in CHOICE_RE.finditer(line)]
-            theirs = [m.group("value") for m in CHOICE_RE.finditer(reference)]
-            pairs = [("choice", o, t) for o, t in zip(ours, theirs) if o != t] if len(ours) == len(theirs) else []
-        else:
-            attrs, ref_attrs = parse_attrs(line), parse_attrs(reference)
-            pairs = [
-                (attr, attrs[attr], ref_attrs[attr])
-                for attr in TEXT_ATTRS
-                if attr in attrs and attr in ref_attrs and attrs[attr] != ref_attrs[attr]
-            ]
-        for field, ours_value, shipped_value in pairs:
-            ADV_REVIEW.append(
-                {"file": output_name, "line": line_no, "field": field, "ours": ours_value, "shipped": shipped_value}
+    if not match or not ref_match or match.group("tag") != ref_match.group("tag"):
+        return line, {"field": "structure", "ours": line, "shipped": reference}
+    if match.group("tag") == "choicegroup":
+        ours = [m.group("value") for m in CHOICE_RE.finditer(line)]
+        theirs = list(CHOICE_RE.finditer(reference))
+        if len(ours) != len(theirs):
+            return line, {"field": "choices", "ours": line, "shipped": reference}
+        for occurrence in range(len(theirs) - 1, -1, -1):
+            reference = (
+                reference[: theirs[occurrence].start("value")]
+                + ours[occurrence]
+                + reference[theirs[occurrence].end("value") :]
             )
-    return reference
+        return reference, None
+    attrs, ref_attrs = parse_attrs(line), parse_attrs(reference)
+    for attr in TEXT_ATTRS:
+        if attr in attrs and attr in ref_attrs and attrs[attr] != ref_attrs[attr]:
+            reference = replace_attr(reference, attr, attrs[attr])
+    return reference, None
+
+
+def introduces_source_text(ref_lines: list[str], lines: list[str]) -> bool:
+    """True when we would replace shipped English with untranslated source text (CJK)."""
+    return not SOURCE_TEXT_RE.search("\n".join(ref_lines)) and bool(SOURCE_TEXT_RE.search("\n".join(lines)))
 
 
 def apply_adv_reference(output_name: str, lines: list[str]) -> list[str]:
+    """Overlay our translated values onto the shipped file so unchanged non-text data stays byte-identical.
+
+    A line-count mismatch means the upstream structure changed: ship our lines (source structure with
+    our translations), recording the difference for review instead of holding the file back. The one
+    exception is a file that would replace shipped English with untranslated source text; that file is
+    held back and flagged as ``untranslated`` until the missing units are translated.
+    """
     if ADV_REFERENCE_DIR is None:
         return lines
     ref_path = ADV_REFERENCE_DIR / output_name
@@ -378,20 +396,35 @@ def apply_adv_reference(output_name: str, lines: list[str]) -> list[str]:
         return lines
     ref_lines = ref_path.read_bytes().decode("utf-8").split("\n")
     if len(ref_lines) != len(lines):
+        if introduces_source_text(ref_lines, lines):
+            ADV_REVIEW.append(
+                {"file": output_name, "field": "untranslated", "ours": len(lines), "shipped": len(ref_lines)}
+            )
+            return ref_lines
         ADV_REVIEW.append(
-            {"file": output_name, "line": 0, "field": "linecount", "ours": len(lines), "shipped": len(ref_lines)}
+            {"file": output_name, "field": "linecount", "ours": len(lines), "shipped": len(ref_lines)}
         )
-        ours_msgs = [l for l in lines if l.startswith("[message ")]
-        ref_msgs = [l for l in ref_lines if l.startswith("[message ")]
-        if len(ours_msgs) == len(ref_msgs):
-            for number, (o, r) in enumerate(zip(ours_msgs, ref_msgs), start=1):
-                if o != r:
-                    adopt_reference_line(o, r, output_name, number)
+        return lines
+    merged: list[str] = []
+    first_note: dict[str, Any] | None = None
+    notes = 0
+    for number, (line, ref) in enumerate(zip(lines, ref_lines), start=1):
+        if line == ref:
+            merged.append(line)
+            continue
+        result, note = adopt_reference_line(line, ref)
+        merged.append(result)
+        if note is not None:
+            notes += 1
+            if first_note is None:
+                first_note = {"file": output_name, "line": number, **note}
+    if first_note is not None:
+        first_note["mismatches"] = notes
+        ADV_REVIEW.append(first_note)
+    if introduces_source_text(ref_lines, merged):
+        ADV_REVIEW.append({"file": output_name, "field": "untranslated"})
         return ref_lines
-    return [
-        adopt_reference_line(line, ref, output_name, number) if line != ref else line
-        for number, (line, ref) in enumerate(zip(lines, ref_lines), start=1)
-    ]
+    return merged
 
 
 def parse_attrs(line: str) -> dict[str, str]:
@@ -593,7 +626,7 @@ def main() -> None:
     parser.add_argument("--overwrite", action="store_true")
     parser.add_argument("--format-reference", type=Path, default=None, help="Shipped masterTrans dir whose per-file JSON byte format is preserved.")
     parser.add_argument("--shipped-keys-only", action="store_true", help="With --format-reference, drop masterTrans keys absent from the shipped file.")
-    parser.add_argument("--adv-reference", type=Path, default=None, help="Shipped resource/adv dir; its non-text lines are kept when line counts match.")
+    parser.add_argument("--adv-reference", type=Path, default=None, help="Shipped resource/adv dir; its non-text data is kept so unchanged files stay byte-identical.")
     args = parser.parse_args()
     global ADV_REFERENCE_DIR
     ADV_REFERENCE_DIR = args.adv_reference.resolve() if args.adv_reference else None
@@ -622,7 +655,7 @@ def main() -> None:
             (out_dir / "adv-review.json").write_text(
                 json.dumps(ADV_REVIEW, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
             )
-            print(f"{len(ADV_REVIEW)} adv values differ from shipped; see {out_dir / 'adv-review.json'}")
+            print(f"{len(ADV_REVIEW)} adv files need review (structure/line-count); see {out_dir / 'adv-review.json'}")
         localization_total, localization_translated = export_localization(conn, out_dir, args.format_reference.parent / "localization.json" if args.format_reference else None)
     finally:
         conn.close()
