@@ -23,6 +23,7 @@ function unitLinks(units) {
 			params.set('id', unit.source_file);
 			params.set('part', unit.field_path === 'place' ? 'adv_places' : 'adv');
 		}
+		if (unit.source_type === 'transcript' && unit.scope_type === 'telephone') params.set('part', 'transcript');
 		const review = get('SELECT * FROM ai_reviews WHERE unit_id = $id', { $id: unit.unit_id });
 		const current = review && review.base_revision === unit.revision && review.base_original_text === unit.original_text && review.base_translation_text === unit.translation_text;
 		return { ...unit, ai_review: review ? { ...review, stale: !current } : null,
@@ -117,11 +118,18 @@ export function getCodexUnit(id) {
 }
 
 export function getCodexContext(unit, radius) {
-	// ADV context follows the file's line order. MasterDB context stays in the same entity.
-	const where = unit.source_type === 'adv' ? 'source_type = $source AND source_file = $file'
+	// ADV context follows the file's line order. Telephone context spans the call's
+	// masterdb name and transcript lines. Other MasterDB context stays in the same entity.
+	const advSource = unit.source_type === 'adv';
+	const telephoneScope = unit.scope_type === 'telephone';
+	const where = advSource ? 'source_type = $source AND source_file = $file'
+		: telephoneScope ? 'scope_type = $scopeType AND scope_id = $scopeId'
 		: 'source_type = $source AND scope_type = $scopeType AND scope_id = $scopeId';
-	const bindings = { $source: unit.source_type, $id: unit.unit_id, $radius: radius,
-		...(unit.source_type === 'adv' ? { $file: unit.source_file } : { $scopeType: unit.scope_type, $scopeId: unit.scope_id }) };
+	const bindings = { $id: unit.unit_id, $radius: radius,
+		...(advSource
+			? { $source: unit.source_type, $file: unit.source_file }
+			: { $scopeType: unit.scope_type, $scopeId: unit.scope_id }),
+		...(!advSource && !telephoneScope ? { $source: unit.source_type } : {}) };
 	return unitLinks(all(`WITH ordered AS (
 		SELECT *, ROW_NUMBER() OVER (ORDER BY COALESCE(line_no, 0), record_id, field_path, unit_id) AS context_position
 		FROM translation_units WHERE ${where}

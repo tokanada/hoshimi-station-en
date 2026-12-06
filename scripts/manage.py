@@ -218,10 +218,68 @@ def pull_submodules(paths: list[Path] | None = None) -> bool:
     return changed_any
 
 
+def db_unit_ids(path: Path) -> set[str] | None:
+    """Return translation unit ids, or None when the table does not exist yet."""
+    if not path.exists():
+        return None
+    conn = sqlite3.connect(path)
+    try:
+        return {row[0] for row in conn.execute("SELECT unit_id FROM translation_units")}
+    except sqlite3.OperationalError:
+        return None
+    finally:
+        conn.close()
+
+
 def import_db() -> None:
     print()
     print("== Starting DB import ==")
+
+    backup_path: Path | None = None
+    unit_ids_before: set[str] | None = None
+    if DB_PATH.exists():
+        BACKUP_DIR.mkdir(parents=True, exist_ok=True)
+        backup_path = BACKUP_DIR / f"hoshimi-{datetime.now().strftime('%Y%m%d_%H%M%S')}.sqlite3"
+        source = sqlite3.connect(DB_PATH)
+        target = sqlite3.connect(backup_path)
+        try:
+            source.backup(target)
+        finally:
+            target.close()
+            source.close()
+        print(f"Backed up DB to {rel(backup_path)}")
+        unit_ids_before = db_unit_ids(DB_PATH)
+
     run([python(), "scripts/import_db.py", "--db", str(DB_PATH)])
+
+    if unit_ids_before is None or backup_path is None:
+        return
+    unit_ids_after = db_unit_ids(DB_PATH) or set()
+    vanished = unit_ids_before - unit_ids_after
+    print(f"unit_ids before={len(unit_ids_before)} after={len(unit_ids_after)} vanished={len(vanished)}")
+    if not vanished:
+        return
+
+    print("!" * 72)
+    print(f"WARNING: {len(vanished)} translation unit ids vanished during the rebuild!")
+    print(f"Backup: {rel(backup_path)}")
+    print("!" * 72)
+    try:
+        answer = input("Restore the backup? [y/N] > ").strip().lower()
+    except EOFError:
+        print()
+        answer = ""
+    if answer not in {"y", "yes"}:
+        print("Keeping the rebuilt DB.")
+        return
+    source = sqlite3.connect(backup_path)
+    target = sqlite3.connect(DB_PATH)
+    try:
+        source.backup(target)
+    finally:
+        target.close()
+        source.close()
+    print("Backup restored.")
 
 
 def backup_db() -> Path:

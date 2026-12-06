@@ -23,7 +23,7 @@ Pipeline: `import-db` → `prefill-en` → translate in UI / batch-draft → `ex
 ## Database
 
 - Path: `data/hoshimi.sqlite3` (WAL mode). Tables: `translation_units`, `translation_changes` (audit), `ai_suggestions`, `ai_reviews`, `new_import_units`, `users`.
-- `translation_units` key columns: `unit_id` (PK), `source_type` (`adv`/`masterdb`/`localization`), `category`, `source_file`, `line_no`, `field_path`, `speaker`, `original_text`, `translation_text`, `status`, `translator_name`, `revision`.
+- `translation_units` key columns: `unit_id` (PK), `source_type` (`adv`/`masterdb`/`localization`/`transcript`), `category`, `source_file`, `line_no`, `field_path`, `speaker`, `original_text`, `translation_text`, `status`, `translator_name`, `revision`.
 - Triggers: `track_unit_revision` bumps `revision` on text updates; `track_translation_changes` inserts an audit row when a non-empty translation is replaced. Do not set `revision` manually.
 - Totals: **436,208 units** — masterdb 230,183 · adv 201,840 · localization 4,185.
 - Untranslated: **1,259** (all gate-rejected; user decided to leave them as of 2026-10-19): masterdb `Gacha` 575, `ConditionDescription` 317, adv `card` 238, adv `bond` 51, `Item` 34, adv `event` 13, `GachaButton` 11, `Message` 8, localization 4, adv `hbd` 3, `Decoration` 2, `Emblem` 2, `EventMission` 1.

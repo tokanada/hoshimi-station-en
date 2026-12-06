@@ -142,7 +142,8 @@ function entityItems(entityTypes, q, limit = 900) {
 		       COUNT(u.unit_id) total,
 		       COALESCE(SUM(CASE WHEN u.translation_text <> '' THEN 1 ELSE 0 END), 0) done
 		FROM entities e
-		LEFT JOIN translation_units u ON u.source_type = 'masterdb'
+		LEFT JOIN translation_units u
+			ON (u.source_type = 'masterdb' OR (u.source_type = 'transcript' AND e.entity_type = 'telephone'))
 			AND u.scope_type = e.entity_type
 			AND u.scope_id = e.entity_id
 			AND (${categoryPairs.length ? categoryPairs.join(' OR ') : '1 = 0'})

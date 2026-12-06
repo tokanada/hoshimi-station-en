@@ -112,6 +112,7 @@ export async function POST({ request }) {
 			SELECT unit_id, source_type, category, source_file, record_id, field_path, original_text, translation_text
 			FROM translation_units
 			WHERE original_text LIKE $like ESCAPE '!'
+			  AND source_type <> 'transcript'
 			ORDER BY source_type, category, source_file, record_id, line_no, field_path
 			`,
 			{ $like: `%${escapeLike(fragment)}%` }
