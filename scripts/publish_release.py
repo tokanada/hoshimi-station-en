@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Export the translation DB and publish it to the public data repo.
 
-  publish_release.py [--mirror DIR] [--push]
+  publish_release.py [--mirror DIR] [--push] [--no-phone]
 
 Without --push: exports, updates the mirror working tree, prints the diff summary, and
 leaves everything uncommitted for inspection (use `git -C DIR checkout . && git clean -fd`
@@ -9,9 +9,9 @@ to discard). With --push: bumps version.txt, commits "Release <VER>" and pushes 
 release.yml in the data repo then builds the GitHub release.
 
 The DB is the source of truth. Only the DB-exported parts of the mirror are replaced
-(local-files/masterTrans, localization.json, resource/adv); other shipped files
-(genericTrans, phoneSubtitles.json, resource/img) are left untouched. The mirror's own
-files serve as format reference so unchanged files stay byte-identical.
+(local-files/masterTrans, localization.json, resource/adv, and phoneSubtitles.json
+unless --no-phone); other shipped files (genericTrans, resource/img) are left untouched.
+The mirror's own files serve as format reference so unchanged files stay byte-identical.
 
 Env: PUBLISH_MIRROR (default ~/ipr-translation-data-en-public),
      PUBLISH_REQUIRE_REVIEW=1 refuses to publish while ai_suggestions are pending acceptance.
@@ -19,6 +19,7 @@ Env: PUBLISH_MIRROR (default ~/ipr-translation-data-en-public),
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import shutil
 import sqlite3
@@ -48,6 +49,7 @@ def main() -> int:
     ap.add_argument("--push", action="store_true")
     ap.add_argument("--include-new", action="store_true", default=os.environ.get("PUBLISH_INCLUDE_NEW") == "1",
                     help="also ship masterTrans keys that are not in the shipped files yet (env PUBLISH_INCLUDE_NEW=1)")
+    ap.add_argument("--no-phone", action="store_true", help="leave phoneSubtitles.json untouched")
     args = ap.parse_args()
     mirror: Path = args.mirror
     if not (mirror / ".git").exists():
@@ -88,6 +90,30 @@ def main() -> int:
                     f.touch()
             else:
                 shutil.copy2(src, dst)
+
+    phone_path = ref / "phoneSubtitles.json"
+    if not args.no_phone and phone_path.exists():
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import export_phone_subtitles
+
+        phone_text = phone_path.read_text(encoding="utf-8")
+        reference = json.loads(phone_text)
+        conn = sqlite3.connect(f"file:{args.db}?mode=ro", uri=True)
+        try:
+            merged, stats, replaced = export_phone_subtitles.build(conn, reference)
+        finally:
+            conn.close()
+        problems = export_phone_subtitles.verify(reference, merged, replaced)
+        if problems:
+            for problem in problems:
+                print(problem, file=sys.stderr)
+            run("git", "checkout", ".", cwd=mirror)
+            run("git", "clean", "-fd", cwd=mirror)
+            return 5
+        phone_new = export_phone_subtitles.dump(merged)
+        if phone_new != phone_text:
+            phone_path.write_text(phone_new, encoding="utf-8")
+        print(export_phone_subtitles.stats_line(stats))
 
     stat = run("git", "diff", "--stat", cwd=mirror).stdout.strip().splitlines()
     status = run("git", "status", "--porcelain", cwd=mirror).stdout.strip()
