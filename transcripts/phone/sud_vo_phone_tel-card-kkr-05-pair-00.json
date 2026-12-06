@@ -1,0 +1,149 @@
+{
+  "telephone_id": "tel-card-kkr-05-pair-00",
+  "character_id": "char-kkr",
+  "audio_clip_name": "sud_vo_phone_tel-card-kkr-05-pair-00",
+  "audio_sha256": "0d62f4f1d27387fafcf5b7542583eb1ebcc53c928aaa40edf4c0721a0e20a924",
+  "model": "faster-whisper/large-v3",
+  "duration": 57.88475,
+  "processing_seconds": 4.52,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.24,
+      "text": "もしもし、マネージャーさんですか?",
+      "avg_logprob": -0.18269230412621784,
+      "no_speech_prob": 0.035614013671875,
+      "text_raw": "もしもし、マネージャーさんですか?",
+      "flags": []
+    },
+    {
+      "start": 3.24,
+      "end": 9.48,
+      "text": "今、こころは学校なんですけど、少し困ったことがあって…",
+      "avg_logprob": -0.18269230412621784,
+      "no_speech_prob": 0.035614013671875,
+      "text_raw": "今、ココロは学校なんですけど、少し困ったことがあって…",
+      "flags": []
+    },
+    {
+      "start": 9.48,
+      "end": 15.96,
+      "text": "実は、こころの出待ちのファンが校門にたくさんいるんです!",
+      "avg_logprob": -0.18269230412621784,
+      "no_speech_prob": 0.035614013671875,
+      "text_raw": "実は、ココロの出待ちのファンが校門にたくさんいるんです!",
+      "flags": []
+    },
+    {
+      "start": 15.96,
+      "end": 17.78,
+      "text": "人違いじゃないかって?",
+      "avg_logprob": -0.18269230412621784,
+      "no_speech_prob": 0.035614013671875,
+      "text_raw": "人違いじゃないかって?",
+      "flags": []
+    },
+    {
+      "start": 17.78,
+      "end": 20.3,
+      "text": "そんなわけないじゃないですか!",
+      "avg_logprob": -0.18269230412621784,
+      "no_speech_prob": 0.035614013671875,
+      "text_raw": "そんなわけないじゃないですか!",
+      "flags": []
+    },
+    {
+      "start": 20.3,
+      "end": 24.12,
+      "text": "もしマネージャーさんも物足りないんでしたら、こころがいっぱい構ってあげましょうか?",
+      "avg_logprob": -0.18269230412621784,
+      "no_speech_prob": 0.035614013671875,
+      "proofread_note": "おかけ should be おかげ",
+      "text_raw": "あれはどう見てもココロのおかけです!",
+      "flags": []
+    },
+    {
+      "start": 24.12,
+      "end": 25.42,
+      "text": "え?",
+      "avg_logprob": -0.18269230412621784,
+      "no_speech_prob": 0.035614013671875,
+      "text_raw": "え?",
+      "flags": []
+    },
+    {
+      "start": 25.42,
+      "end": 28.7,
+      "text": "嫌なこととか迷惑行為?",
+      "avg_logprob": -0.18269230412621784,
+      "no_speech_prob": 0.035614013671875,
+      "text_raw": "嫌なこととか迷惑行為?",
+      "flags": []
+    },
+    {
+      "start": 28.7,
+      "end": 30.3,
+      "text": "そういうのは全然ないです。",
+      "avg_logprob": -0.24419248420580297,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "そういうのは全然ないです。",
+      "flags": []
+    },
+    {
+      "start": 31.759999999999998,
+      "end": 35.379999999999995,
+      "text": "もしかして、こころのこと心配してくれてるんですか?",
+      "avg_logprob": -0.24419248420580297,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "もしかして、ココロのこと心配してくれてるんですか?",
+      "flags": []
+    },
+    {
+      "start": 36.4,
+      "end": 40.04,
+      "text": "それなら、こころを校門まで迎えに来てくれます?",
+      "avg_logprob": -0.24419248420580297,
+      "no_speech_prob": 0.306640625,
+      "proofread_note": "肛門 should be 校門 (school gate), the fans are at the school gate",
+      "text_raw": "それなら、ココロを肛門まで迎えに来てくれます?",
+      "flags": []
+    },
+    {
+      "start": 41.1,
+      "end": 46.54,
+      "text": "黒塗りのビップな感じの車で、花束とか持って迎えに来てくださいね。",
+      "avg_logprob": -0.24419248420580297,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "黒塗りのビップな感じの車で、花束とか持って迎えに来てくださいね。",
+      "flags": []
+    },
+    {
+      "start": 48.36,
+      "end": 50.4,
+      "text": "え、徒歩ですか?",
+      "avg_logprob": -0.24419248420580297,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "え、徒歩ですか?",
+      "flags": []
+    },
+    {
+      "start": 52.06,
+      "end": 54.6,
+      "text": "もうしょうがないからそれでいいです。",
+      "avg_logprob": -0.24419248420580297,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "もうしょうがないからそれでいいです。",
+      "flags": []
+    },
+    {
+      "start": 55.5,
+      "end": 57.72,
+      "text": "それじゃ、待ってまーす。",
+      "avg_logprob": -0.24419248420580297,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "それじゃ、待ってまーす。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

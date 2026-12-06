@@ -1,0 +1,51 @@
+{
+  "telephone_id": "tel-message-story-szk-001-003",
+  "character_id": "char-szk",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-szk-001-003",
+  "audio_sha256": "287fd8da20daf139cac877e00655fc4e3c3f67e0a7ab731da4109646a691ba95",
+  "model": "faster-whisper/large-v3",
+  "duration": 31.1249375,
+  "processing_seconds": 2.28,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.64,
+      "text": "もし、えっと、ウェブラジオが公開されたから聞いてみた。私のアイドルMCあるある、そのままでぴったりした。",
+      "avg_logprob": -0.14799940892469102,
+      "no_speech_prob": 0.0158843994140625,
+      "proofread_note": "ぴっかり should be ぴったり",
+      "text_raw": "もし、えっと、ウェブラジオが公開されたから聞いてみた。私のアイドルMCあるある、そのままでぴっかりした。",
+      "flags": []
+    },
+    {
+      "start": 13.18,
+      "end": 20.36,
+      "text": "当日パーソナリティさんが引いてたその37、バラエティで作り笑いもそのまま。",
+      "avg_logprob": -0.14799940892469102,
+      "no_speech_prob": 0.0158843994140625,
+      "text_raw": "当日パーソナリティさんが引いてたその37、バラエティで作り笑いもそのまま。",
+      "flags": []
+    },
+    {
+      "start": 21.76,
+      "end": 29.26,
+      "text": "でも、本当に良かったのか、スタッフさんに聞けたら教えてね。それだけ。",
+      "avg_logprob": -0.14799940892469102,
+      "no_speech_prob": 0.0158843994140625,
+      "text_raw": "でも、本当に良かったのか、スタッフさんに聞けたら教えてね。それだけ。",
+      "flags": []
+    },
+    {
+      "start": 30.0,
+      "end": 30.96,
+      "text": "じゃまた",
+      "avg_logprob": -0.58515625,
+      "no_speech_prob": 0.0138092041015625,
+      "text_raw": "じゃまた",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

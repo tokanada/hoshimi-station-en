@@ -1,0 +1,164 @@
+{
+  "telephone_id": "tel-card-yu-05-wedd-01",
+  "character_id": "char-yu",
+  "audio_clip_name": "sud_vo_phone_tel-card-yu-05-wedd-01",
+  "audio_sha256": "75c1462642ae0939761aae61f0110d5bf852ac6f7c35580fb8ae13949b0b3c3a",
+  "model": "faster-whisper/large-v3",
+  "duration": 59.6335625,
+  "processing_seconds": 5.58,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "もしもーし、ほんで先方から連絡来た?",
+      "avg_logprob": -0.18044355367460557,
+      "no_speech_prob": 0.206298828125,
+      "text_raw": "もしもーし、ほんで先方から連絡来た?",
+      "flags": []
+    },
+    {
+      "start": 5.38,
+      "end": 10.200000000000001,
+      "text": "何がって、こないだの京都のロケ番組さんに決まってるやんか。",
+      "avg_logprob": -0.18044355367460557,
+      "no_speech_prob": 0.206298828125,
+      "text_raw": "何がって、こないだの京都のロケ番組さんに決まってるやんか。",
+      "flags": []
+    },
+    {
+      "start": 11.34,
+      "end": 16.78,
+      "text": "うちええ働きしたやろうし、すぐ次のロケのお誘い来てるんちゃうかなーって。",
+      "avg_logprob": -0.18044355367460557,
+      "no_speech_prob": 0.206298828125,
+      "text_raw": "うちええ働きしたやろうし、すぐ次のロケのお誘い来てるんちゃうかなーって。",
+      "flags": []
+    },
+    {
+      "start": 17.98,
+      "end": 22.26,
+      "text": "うちな、まだまだ京都でおすすめしたい名所いっぱいやんねん。",
+      "avg_logprob": -0.18044355367460557,
+      "no_speech_prob": 0.206298828125,
+      "text_raw": "うちな、まだまだ京都でおすすめしたい名所いっぱいやんねん。",
+      "flags": []
+    },
+    {
+      "start": 23.7,
+      "end": 27.38,
+      "text": "え、そんな昨日の今日でオファーは来ない?",
+      "avg_logprob": -0.18044355367460557,
+      "no_speech_prob": 0.206298828125,
+      "text_raw": "え、そんな昨日の今日でオファーは来ない?",
+      "flags": []
+    },
+    {
+      "start": 27.38,
+      "end": 33.18,
+      "text": "もうマネージャーさん何をのんびりしたこと言うてるん",
+      "avg_logprob": -0.13028846451869378,
+      "no_speech_prob": 0.8564453125,
+      "text_raw": "もうマネージャーさん何をのんびりしたこと言うてるん",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 33.18,
+      "end": 37.84,
+      "text": "東京とか星見市以外にももっと広げていかなって",
+      "avg_logprob": -0.13028846451869378,
+      "no_speech_prob": 0.8564453125,
+      "text_raw": "東京とか星見市以外にももっと広げていかなって",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.84,
+      "end": 41.14,
+      "text": "二人で気合い入れたばかりやのに",
+      "avg_logprob": -0.13028846451869378,
+      "no_speech_prob": 0.8564453125,
+      "text_raw": "二人で気合い入れたばかりやのに",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 41.14,
+      "end": 43.26,
+      "text": "うちがっかりやわ",
+      "avg_logprob": -0.13028846451869378,
+      "no_speech_prob": 0.8564453125,
+      "text_raw": "うちがっかりやわ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 43.26,
+      "end": 46.44,
+      "text": "自分から売り込まなあかんよ",
+      "avg_logprob": -0.13028846451869378,
+      "no_speech_prob": 0.8564453125,
+      "text_raw": "自分から売り込まなあかんよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 46.44,
+      "end": 50.28,
+      "text": "ほなとりあえずうちから営業かけるから",
+      "avg_logprob": -0.13028846451869378,
+      "no_speech_prob": 0.8564453125,
+      "text_raw": "ほなとりあえずうちから営業かけるから",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 50.28,
+      "end": 52.08,
+      "text": "マネージャーさんにつなぐわ",
+      "avg_logprob": -0.13028846451869378,
+      "no_speech_prob": 0.8564453125,
+      "text_raw": "マネージャーさんにつなぐわ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 52.08,
+      "end": 54.68,
+      "text": "仕事があべこべ",
+      "avg_logprob": -0.13028846451869378,
+      "no_speech_prob": 0.8564453125,
+      "text_raw": "仕事があべこべ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 54.68,
+      "end": 58.2,
+      "text": "僕は気にしてないんだけど、愛とこころが怒ってるんだよね。",
+      "avg_logprob": -0.2959449518294561,
+      "no_speech_prob": 0.205810546875,
+      "proofread_note": "Kansai/Tokyo idiom いいっこなし (no fair, let's not); same phrase as tel-hbd-yu-22-0227",
+      "text_raw": "細かいことはいい子なしやんか",
+      "flags": []
+    },
+    {
+      "start": 58.2,
+      "end": 59.42,
+      "text": "ほなほな",
+      "avg_logprob": -0.2959449518294561,
+      "no_speech_prob": 0.205810546875,
+      "text_raw": "ほなほな",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

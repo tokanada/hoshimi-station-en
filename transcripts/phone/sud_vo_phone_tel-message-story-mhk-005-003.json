@@ -1,0 +1,121 @@
+{
+  "telephone_id": "tel-message-story-mhk-005-003",
+  "character_id": "char-mhk",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-mhk-005-003",
+  "audio_sha256": "188055c1d3cd82229874b5de09556eaa6f602f905e4768025bdde7397c4b470c",
+  "model": "faster-whisper/large-v3",
+  "duration": 46.143375,
+  "processing_seconds": 2.28,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.86,
+      "text": "お疲れ様です。",
+      "avg_logprob": -0.10359017505445553,
+      "no_speech_prob": 0.765625,
+      "text_raw": "お疲れ様です。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 2.48,
+      "end": 6.08,
+      "text": "メガネの件、カナとフランに弁償してもらうことになりました。",
+      "avg_logprob": -0.10359017505445553,
+      "no_speech_prob": 0.765625,
+      "text_raw": "メガネの件、カナとフランに弁償してもらうことになりました。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 7.5,
+      "end": 11.88,
+      "text": "ただ、まだ新しいメガネを作っていないことを話したら、",
+      "avg_logprob": -0.10359017505445553,
+      "no_speech_prob": 0.765625,
+      "text_raw": "ただ、まだ新しいメガネを作っていないことを話したら、",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 12.72,
+      "end": 15.9,
+      "text": "カナたちが選んであげよっか、とか調子に乗り始めまして、",
+      "avg_logprob": -0.10359017505445553,
+      "no_speech_prob": 0.765625,
+      "text_raw": "カナたちが選んであげよっか、とか調子に乗り始めまして、",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 17.12,
+      "end": 23.26,
+      "text": "サイトを見ながら、妙な鎖がついたフレームや、やたら先端が尖ったフレームを指差して、",
+      "avg_logprob": -0.10359017505445553,
+      "no_speech_prob": 0.765625,
+      "text_raw": "サイトを見ながら、妙な鎖がついたフレームや、やたら先端が尖ったフレームを指差して、",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 23.26,
+      "end": 26.18,
+      "text": "受ける美穂に似合いそうとか",
+      "avg_logprob": -0.10864486050940006,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "受ける美穂に似合いそうとか",
+      "flags": []
+    },
+    {
+      "start": 26.18,
+      "end": 30.42,
+      "text": "逆に可愛い系が良くないとか勝手に盛り上がっていました",
+      "avg_logprob": -0.10864486050940006,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "逆に可愛い系が良くないとか勝手に盛り上がっていました",
+      "flags": []
+    },
+    {
+      "start": 30.42,
+      "end": 34.980000000000004,
+      "text": "さすがにそろそろマネージャーさんからも注意していただけますか",
+      "avg_logprob": -0.10864486050940006,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "さすがにそろそろマネージャーさんからも注意していただけますか",
+      "flags": []
+    },
+    {
+      "start": 34.980000000000004,
+      "end": 38.2,
+      "text": "私が注意しても拗ねるだけでしたし",
+      "avg_logprob": -0.10864486050940006,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "私が注意しても拗ねるだけでしたし",
+      "flags": []
+    },
+    {
+      "start": 38.2,
+      "end": 42.82,
+      "text": "他で何かやらかす前に釘を刺しておいた方がいいかと思います",
+      "avg_logprob": -0.10864486050940006,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "他で何かやらかす前に釘を刺しておいた方がいいかと思います",
+      "flags": []
+    },
+    {
+      "start": 42.82,
+      "end": 45.980000000000004,
+      "text": "それではよろしくお願いします",
+      "avg_logprob": -0.10864486050940006,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "それではよろしくお願いします",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

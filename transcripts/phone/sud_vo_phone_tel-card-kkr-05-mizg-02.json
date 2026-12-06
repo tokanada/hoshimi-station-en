@@ -1,0 +1,113 @@
+{
+  "telephone_id": "tel-card-kkr-05-mizg-02",
+  "character_id": "char-kkr",
+  "audio_clip_name": "sud_vo_phone_tel-card-kkr-05-mizg-02",
+  "audio_sha256": "f1ef3ab8bdc6081326d868dc6ee752cc5e9b9e1b7a67207c8829dccce3d399b2",
+  "model": "faster-whisper/large-v3",
+  "duration": 46.4515,
+  "processing_seconds": 2.16,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.58,
+      "text": "もしもしマネージャーさんお疲れ様です",
+      "avg_logprob": -0.09969190062141754,
+      "no_speech_prob": 0.08624267578125,
+      "text_raw": "もしもしマネージャーさんお疲れ様です",
+      "flags": []
+    },
+    {
+      "start": 3.58,
+      "end": 8.82,
+      "text": "リズノワの話し合いで夏だしどこか行きましょうって提案してみました",
+      "avg_logprob": -0.09969190062141754,
+      "no_speech_prob": 0.08624267578125,
+      "text_raw": "リズノアの話し合いで夏だしどこか行きましょうって提案してみました",
+      "flags": []
+    },
+    {
+      "start": 8.82,
+      "end": 14.34,
+      "text": "まず夏祭りはそんな余裕はないわって一蹴されまして",
+      "avg_logprob": -0.09969190062141754,
+      "no_speech_prob": 0.08624267578125,
+      "proofread_note": "一周 should be 一蹴 (rejected outright), same reading いっしゅう",
+      "text_raw": "まず夏祭りはそんな余裕はないわって一周されまして",
+      "flags": []
+    },
+    {
+      "start": 14.34,
+      "end": 20.5,
+      "text": "でもアイドルとしての成長につながることならって言質が取れたんです",
+      "avg_logprob": -0.09969190062141754,
+      "no_speech_prob": 0.08624267578125,
+      "proofread_note": "現地が取れた is odd; the intended noun (venue or slot) is unclear",
+      "text_raw": "でもアイドルとしての成長につながることならって現地が取れたんです",
+      "flags": []
+    },
+    {
+      "start": 20.5,
+      "end": 26.78,
+      "text": "それでメンタルを鍛えるためにお化け屋敷はどうでしょうかって提案したら",
+      "avg_logprob": -0.09969190062141754,
+      "no_speech_prob": 0.08624267578125,
+      "text_raw": "それでメンタルを鍛えるためにお化け屋敷はどうでしょうかって提案したら",
+      "flags": []
+    },
+    {
+      "start": 26.88,
+      "end": 29.84,
+      "text": "食い気味でリオさんに腕をつかまれたんです",
+      "avg_logprob": -0.09969190062141754,
+      "no_speech_prob": 0.08624267578125,
+      "text_raw": "食い気味でリオさんに腕をつかまれたんです",
+      "flags": []
+    },
+    {
+      "start": 29.84,
+      "end": 33.08,
+      "text": "瞳からハイライトの消えたリオさんが",
+      "avg_logprob": -0.18935381305419793,
+      "no_speech_prob": 0.0887451171875,
+      "text_raw": "瞳からハイライトの消えたリオさんが",
+      "flags": []
+    },
+    {
+      "start": 33.08,
+      "end": 34.86,
+      "text": "それはダメ",
+      "avg_logprob": -0.18935381305419793,
+      "no_speech_prob": 0.0887451171875,
+      "text_raw": "それはダメ",
+      "flags": []
+    },
+    {
+      "start": 34.86,
+      "end": 39.56,
+      "text": "ってこれってただの怖い話ですよね",
+      "avg_logprob": -0.18935381305419793,
+      "no_speech_prob": 0.0887451171875,
+      "text_raw": "ってこれってただの怖い話ですよね",
+      "flags": []
+    },
+    {
+      "start": 39.56,
+      "end": 44.76,
+      "text": "でもやっぱり遊びに行きたいのでもうちょっと粘ってみます",
+      "avg_logprob": -0.18935381305419793,
+      "no_speech_prob": 0.0887451171875,
+      "text_raw": "でもやっぱり遊びに行きたいのでもうちょっと粘ってみます",
+      "flags": []
+    },
+    {
+      "start": 44.76,
+      "end": 45.92,
+      "text": "ではでは",
+      "avg_logprob": -0.18935381305419793,
+      "no_speech_prob": 0.0887451171875,
+      "text_raw": "ではでは",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

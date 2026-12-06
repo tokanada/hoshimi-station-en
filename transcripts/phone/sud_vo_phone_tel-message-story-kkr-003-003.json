@@ -1,0 +1,84 @@
+{
+  "telephone_id": "tel-message-story-kkr-003-003",
+  "character_id": "char-kkr",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-kkr-003-003",
+  "audio_sha256": "a73b9833811fe22349908aaac27ec2add326e2af3399565921cd3fcd72ef9241",
+  "model": "faster-whisper/large-v3",
+  "duration": 31.717,
+  "processing_seconds": 1.59,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.12,
+      "text": "もしもし?最高ですよ!",
+      "avg_logprob": -0.1809275783007107,
+      "no_speech_prob": 0.0599365234375,
+      "text_raw": "もしもし?最高ですよ!",
+      "flags": []
+    },
+    {
+      "start": 3.8000000000000003,
+      "end": 7.8,
+      "text": "アイと筋トレしてみたり、アオイさんとスイーツ作りしたり、",
+      "avg_logprob": -0.1809275783007107,
+      "no_speech_prob": 0.0599365234375,
+      "text_raw": "アイと筋トレしてみたり、アオイさんとスイーツ作りしたり、",
+      "flags": []
+    },
+    {
+      "start": 8.42,
+      "end": 11.58,
+      "text": "リオさんにパンケーキを連れて行ってもらったりしたんですけど、",
+      "avg_logprob": -0.1809275783007107,
+      "no_speech_prob": 0.0599365234375,
+      "text_raw": "リオさんにパンケーキを連れて行ってもらったりしたんですけど、",
+      "flags": []
+    },
+    {
+      "start": 12.3,
+      "end": 14.96,
+      "text": "す、す、すんごく楽しかったです!",
+      "avg_logprob": -0.1809275783007107,
+      "no_speech_prob": 0.0599365234375,
+      "text_raw": "す、す、すんごく楽しかったです!",
+      "flags": []
+    },
+    {
+      "start": 16.06,
+      "end": 21.96,
+      "text": "いやー、普通アイドルってこんな風にキャッキャしてなきゃダメですよねー。",
+      "avg_logprob": -0.1809275783007107,
+      "no_speech_prob": 0.0599365234375,
+      "text_raw": "いやー、普通アイドルってこんな風にキャッキャしてなきゃダメですよねー。",
+      "flags": []
+    },
+    {
+      "start": 22.56,
+      "end": 27.96,
+      "text": "あとですねー、なんか忘れてる気もするんですがー。",
+      "avg_logprob": -0.1809275783007107,
+      "no_speech_prob": 0.0599365234375,
+      "text_raw": "あとですねー、なんか忘れてる気もするんですがー。",
+      "flags": []
+    },
+    {
+      "start": 27.96,
+      "end": 29.96,
+      "text": "まあ、楽しければOKです。",
+      "avg_logprob": -0.4374999950329463,
+      "no_speech_prob": 0.0062713623046875,
+      "text_raw": "まあ、楽しければOKです。",
+      "flags": []
+    },
+    {
+      "start": 30.580000000000002,
+      "end": 31.64,
+      "text": "ではではー。",
+      "avg_logprob": -0.4374999950329463,
+      "no_speech_prob": 0.0062713623046875,
+      "text_raw": "ではではー。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

@@ -1,0 +1,57 @@
+{
+  "telephone_id": "tel-message-story-chs-003-004",
+  "character_id": "char-chs",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-chs-003-004",
+  "audio_sha256": "edfe14ef08d02bae37f68408dde3b9db563e1ef0774040e3c5b7c35be310bf24",
+  "model": "faster-whisper/large-v3",
+  "duration": 33.948375,
+  "processing_seconds": 1.31,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.24,
+      "text": "え、えっと、今回の衣装、すごく評判が良かったです。",
+      "avg_logprob": -0.13832720062311957,
+      "no_speech_prob": 0.016387939453125,
+      "text_raw": "え、えっと、今回の衣装、すごく評判が良かったです。",
+      "flags": []
+    },
+    {
+      "start": 7.34,
+      "end": 14.120000000000001,
+      "text": "デザイナーさんもたくさん褒めてくれてたって、あの、スタッフさんから聞きました。",
+      "avg_logprob": -0.13832720062311957,
+      "no_speech_prob": 0.016387939453125,
+      "text_raw": "デザイナーさんもたくさん褒めてくれてたって、あの、スタッフさんから聞きました。",
+      "flags": []
+    },
+    {
+      "start": 14.120000000000001,
+      "end": 26.98,
+      "text": "あ、やっぱり、その、本気でぶつかり合うのって、こ、怖いですけど、いい結果になって少し自信もつきました。",
+      "avg_logprob": -0.13832720062311957,
+      "no_speech_prob": 0.016387939453125,
+      "text_raw": "あ、やっぱり、その、本気でぶつかり合うのって、こ、怖いですけど、いい結果になって少し自信もつきました。",
+      "flags": []
+    },
+    {
+      "start": 26.98,
+      "end": 32.1,
+      "text": "もう少し慣れるように頑張りますね",
+      "avg_logprob": -0.14080256020480936,
+      "no_speech_prob": 0.08984375,
+      "text_raw": "もう少し慣れるように頑張りますね",
+      "flags": []
+    },
+    {
+      "start": 32.1,
+      "end": 33.9,
+      "text": "では失礼します",
+      "avg_logprob": -0.14080256020480936,
+      "no_speech_prob": 0.08984375,
+      "text_raw": "では失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

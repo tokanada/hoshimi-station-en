@@ -1,0 +1,169 @@
+{
+  "telephone_id": "tel-message-story-rei-004-003",
+  "character_id": "char-rei",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-rei-004-003",
+  "audio_sha256": "99ba1f87dc4817333bf05d7f5144678e088682dcf19e77b61201d13efe72a313",
+  "model": "faster-whisper/large-v3",
+  "duration": 77.2553125,
+  "processing_seconds": 2.66,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "お疲れ様です。着ぐるみのお仕事、終わりました。",
+      "avg_logprob": -0.1257324288599193,
+      "no_speech_prob": 0.0758056640625,
+      "text_raw": "お疲れ様です。着ぐるみのお仕事、終わりました。",
+      "flags": []
+    },
+    {
+      "start": 6.0,
+      "end": 8.5,
+      "text": "内容ですか?",
+      "avg_logprob": -0.1257324288599193,
+      "no_speech_prob": 0.0758056640625,
+      "text_raw": "内容ですか?",
+      "flags": []
+    },
+    {
+      "start": 8.5,
+      "end": 12.06,
+      "text": "子供と一緒に写真を撮ったりしました。",
+      "avg_logprob": -0.1257324288599193,
+      "no_speech_prob": 0.0758056640625,
+      "text_raw": "子供と一緒に写真を撮ったりしました。",
+      "flags": []
+    },
+    {
+      "start": 12.06,
+      "end": 18.0,
+      "text": "別の自分になったみたいで、少しだけ楽しかったです。",
+      "avg_logprob": -0.1257324288599193,
+      "no_speech_prob": 0.0758056640625,
+      "text_raw": "別の自分になったみたいで、少しだけ楽しかったです。",
+      "flags": []
+    },
+    {
+      "start": 18.0,
+      "end": 26.54,
+      "text": "ただ、ちょうどオフが重なっていたのか、愛とこころに会ってしまって。",
+      "avg_logprob": -0.1257324288599193,
+      "no_speech_prob": 0.0758056640625,
+      "proofread_note": "Idol 赤崎こころ is always hiragana; 心 is not used for her name. Also 愛 is the kanji form of 小美山愛.",
+      "text_raw": "ただ、ちょうどオフが重なっていたのか、愛と心に合ってしまって。",
+      "flags": []
+    },
+    {
+      "start": 26.54,
+      "end": 34.44,
+      "text": "着ぐるみ越しとはいえ、愛に抱きつかれたときはバレるんじゃないかとドキドキしました。",
+      "avg_logprob": -0.19572368483794364,
+      "no_speech_prob": 0.015655517578125,
+      "proofread_note": "Idol name 小美山愛 is written 愛 elsewhere in this file.",
+      "text_raw": "着ぐるみ越しとはいえ、アイに抱きつかれたときはバレるんじゃないかとドキドキしました。",
+      "flags": []
+    },
+    {
+      "start": 34.44,
+      "end": 39.04,
+      "text": "ああ、いいえ、バレませんでしたよ。",
+      "avg_logprob": -0.19572368483794364,
+      "no_speech_prob": 0.015655517578125,
+      "text_raw": "ああ、いいえ、バレませんでしたよ。",
+      "flags": []
+    },
+    {
+      "start": 39.04,
+      "end": 53.44,
+      "text": "むしろこころが、抱きつかないほうがいいんじゃない?中身おじさんだと思うよって、それはそれで腹が立ちましたけどね。",
+      "avg_logprob": -0.19572368483794364,
+      "no_speech_prob": 0.015655517578125,
+      "proofread_note": "Idol 赤崎こころ is always hiragana (never ココロ).",
+      "text_raw": "むしろココロが、抱きつかないほうがいいんじゃない?中身おじさんだと思うよって、それはそれで腹が立ちましたけどね。",
+      "flags": []
+    },
+    {
+      "start": 53.44,
+      "end": 57.0,
+      "text": "とにかく終わったので",
+      "avg_logprob": -0.3220373299214747,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "とにかく終わったので",
+      "flags": []
+    },
+    {
+      "start": 57.0,
+      "end": 58.339999999999996,
+      "text": "へ?",
+      "avg_logprob": -0.3220373299214747,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "へ?",
+      "flags": []
+    },
+    {
+      "start": 58.339999999999996,
+      "end": 61.199999999999996,
+      "text": "愛、こころ?",
+      "avg_logprob": -0.3220373299214747,
+      "no_speech_prob": 0.042633056640625,
+      "proofread_note": "Idol 赤崎こころ is always hiragana (never 心).",
+      "text_raw": "愛、心?",
+      "flags": []
+    },
+    {
+      "start": 61.199999999999996,
+      "end": 63.62,
+      "text": "ぐ、偶然ね",
+      "avg_logprob": -0.3220373299214747,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "ぐ、偶然ね",
+      "flags": []
+    },
+    {
+      "start": 63.62,
+      "end": 68.75999999999999,
+      "text": "ええ、私も買い物に来ていて",
+      "avg_logprob": -0.3220373299214747,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "ええ、私も買い物に来ていて",
+      "flags": []
+    },
+    {
+      "start": 68.75999999999999,
+      "end": 71.28,
+      "text": "電話?",
+      "avg_logprob": -0.3220373299214747,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "電話?",
+      "flags": []
+    },
+    {
+      "start": 71.28,
+      "end": 74.22,
+      "text": "お、お兄ちゃんと話してるの",
+      "avg_logprob": -0.3220373299214747,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "お、お兄ちゃんと話してるの",
+      "flags": []
+    },
+    {
+      "start": 74.22,
+      "end": 76.06,
+      "text": "挨拶なんていいわ",
+      "avg_logprob": -0.3220373299214747,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "挨拶なんていいわ",
+      "flags": []
+    },
+    {
+      "start": 76.06,
+      "end": 77.16,
+      "text": "一度切るわね",
+      "avg_logprob": -0.3220373299214747,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "一度切るわね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

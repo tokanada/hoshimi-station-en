@@ -1,0 +1,112 @@
+{
+  "telephone_id": "tel-card-ngs-05-akma-00",
+  "character_id": "char-ngs",
+  "audio_clip_name": "sud_vo_phone_tel-card-ngs-05-akma-00",
+  "audio_sha256": "a47bed8327b817c160ebd16922c8beb78c2706ed4b512bc0a70dfb4a486046bd",
+  "model": "faster-whisper/large-v3",
+  "duration": 64.8459375,
+  "processing_seconds": 4.61,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.2600000000000002,
+      "text": "もしもし、ちゃんとお礼を言っておきたかったんです。",
+      "avg_logprob": -0.12355324149959618,
+      "no_speech_prob": 0.1531982421875,
+      "text_raw": "もしもし、ちゃんとお礼を言っておきたかったんです。",
+      "flags": []
+    },
+    {
+      "start": 4.7,
+      "end": 9.32,
+      "text": "この間は新しいお仕事のチャンスをいただいてありがとうございました。",
+      "avg_logprob": -0.12355324149959618,
+      "no_speech_prob": 0.1531982421875,
+      "text_raw": "この間は新しいお仕事のチャンスをいただいてありがとうございました。",
+      "flags": []
+    },
+    {
+      "start": 11.9,
+      "end": 18.92,
+      "text": "衣装もセクシーだし、小悪魔っぽくって私には難しいかもって思ってたんですけど、",
+      "avg_logprob": -0.12355324149959618,
+      "no_speech_prob": 0.1531982421875,
+      "text_raw": "衣装もセクシーだし、小悪魔っぽくって私には難しいかもって思ってたんですけど、",
+      "flags": []
+    },
+    {
+      "start": 19.94,
+      "end": 24.88,
+      "text": "マネージャーと一緒に練習して撮影でも褒められて自信がつきました。",
+      "avg_logprob": -0.12355324149959618,
+      "no_speech_prob": 0.1531982421875,
+      "text_raw": "マネージャーと一緒に練習して撮影でも褒められて自信がつきました。",
+      "flags": []
+    },
+    {
+      "start": 24.88,
+      "end": 33.46,
+      "text": "はぁ、やっぱりマネージャーの声を聞くと落ち着くな",
+      "avg_logprob": -0.19780344893966895,
+      "no_speech_prob": 0.26220703125,
+      "text_raw": "はぁ、やっぱりマネージャーの声を聞くと落ち着くな",
+      "flags": []
+    },
+    {
+      "start": 33.46,
+      "end": 37.66,
+      "text": "ずーっとおしゃべりしていたいです",
+      "avg_logprob": -0.19780344893966895,
+      "no_speech_prob": 0.26220703125,
+      "text_raw": "ずーっとおしゃべりしていたいです",
+      "flags": []
+    },
+    {
+      "start": 37.66,
+      "end": 44.239999999999995,
+      "text": "え、様子がおかしい",
+      "avg_logprob": -0.19780344893966895,
+      "no_speech_prob": 0.26220703125,
+      "text_raw": "え、様子がおかしい",
+      "flags": []
+    },
+    {
+      "start": 44.239999999999995,
+      "end": 52.099999999999994,
+      "text": "えへへ、実は小悪魔練習継続中なんです",
+      "avg_logprob": -0.19780344893966895,
+      "no_speech_prob": 0.26220703125,
+      "text_raw": "えへへ、実は小悪魔練習継続中なんです",
+      "flags": []
+    },
+    {
+      "start": 52.1,
+      "end": 59.24,
+      "text": "これもこころちゃんに教えてもらった男性イチコロの電話テクらしいです",
+      "avg_logprob": -0.144531246026357,
+      "no_speech_prob": 0.47802734375,
+      "proofread_note": "Canonical form of 赤崎こころ is always hiragana (こころ), never ココロ. 男性一頃 also looks garbled; check audio",
+      "text_raw": "これもココロちゃんに教えてもらった男性一頃の電話テクらしいです",
+      "flags": []
+    },
+    {
+      "start": 59.24,
+      "end": 62.24,
+      "text": "また練習に付き合ってくださいね",
+      "avg_logprob": -0.144531246026357,
+      "no_speech_prob": 0.47802734375,
+      "text_raw": "また練習に付き合ってくださいね",
+      "flags": []
+    },
+    {
+      "start": 62.24,
+      "end": 64.5,
+      "text": "それでは後ほど",
+      "avg_logprob": -0.144531246026357,
+      "no_speech_prob": 0.47802734375,
+      "text_raw": "それでは後ほど",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

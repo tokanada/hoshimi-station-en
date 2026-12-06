@@ -1,0 +1,70 @@
+{
+  "telephone_id": "tel-hbd-chs-21-1122",
+  "character_id": "char-chs",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-chs-21-1122",
+  "audio_sha256": "bf4bd471df322f2302859ff4e24b713681445e81ec85d7bc67055212bcc1d57e",
+  "model": "faster-whisper/large-v3",
+  "duration": 47.213125,
+  "processing_seconds": 3.53,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.24,
+      "text": "も、もしもし、マネージャーさん。さっきの事務所でのサプライズですけど、ちゃんと怖かったですよ。ニコアでした。",
+      "avg_logprob": -0.13825060704759523,
+      "no_speech_prob": 0.0419921875,
+      "text_raw": "も、もしもし、マネージャーさん。さっきの事務所でのサプライズですけど、ちゃんと怖かったですよ。ニコアでした。",
+      "flags": []
+    },
+    {
+      "start": 12.24,
+      "end": 26.26,
+      "text": "ニコアならそんなに怖くないんじゃないですか?そこは大丈夫です。アマチュアホラーの方でニコアも出せるなんて想像できることじゃありません。胸を張ってください。",
+      "avg_logprob": -0.13825060704759523,
+      "no_speech_prob": 0.0419921875,
+      "proofread_note": "じゃですか is a typo of じゃないですか",
+      "text_raw": "ニコアならそんなに怖くないんじゃですか?そこは大丈夫です。アマチュアホラーの方でニコアも出せるなんて想像できることじゃありません。胸を張ってください。",
+      "flags": []
+    },
+    {
+      "start": 26.26,
+      "end": 31.5,
+      "text": "だから私嬉しくて感動して",
+      "avg_logprob": -0.14030827098601573,
+      "no_speech_prob": 0.130859375,
+      "text_raw": "だから私嬉しくて感動して",
+      "flags": []
+    },
+    {
+      "start": 31.5,
+      "end": 40.5,
+      "text": "そのえっとマネージャーさんのお誕生日には実行のプレゼントを用意しますね",
+      "avg_logprob": -0.14030827098601573,
+      "no_speech_prob": 0.130859375,
+      "proofread_note": "実行のプレゼント is unclear; the intended word is uncertain",
+      "text_raw": "そのえっとマネージャーさんのお誕生日には実行のプレゼントを用意しますね",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 40.5,
+      "end": 44.88,
+      "text": "背筋が凍るくらいの恐怖を楽しみにしていてください",
+      "avg_logprob": -0.14030827098601573,
+      "no_speech_prob": 0.130859375,
+      "text_raw": "背筋が凍るくらいの恐怖を楽しみにしていてください",
+      "flags": []
+    },
+    {
+      "start": 44.88,
+      "end": 47.120000000000005,
+      "text": "それでは失礼します",
+      "avg_logprob": -0.14030827098601573,
+      "no_speech_prob": 0.130859375,
+      "text_raw": "それでは失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

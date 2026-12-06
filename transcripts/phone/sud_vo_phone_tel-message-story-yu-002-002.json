@@ -1,0 +1,66 @@
+{
+  "telephone_id": "tel-message-story-yu-002-002",
+  "character_id": "char-yu",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-yu-002-002",
+  "audio_sha256": "548da9fe9081216e95643aa21efb0b8fa7b23dab60421b08d2eea53e089e0edb",
+  "model": "faster-whisper/large-v3",
+  "duration": 34.912125,
+  "processing_seconds": 2.75,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.78,
+      "text": "もしもし?あ、心配しとる?ちゃうちゃう、インタビューは問題なかったんよ。",
+      "avg_logprob": -0.19148284693559012,
+      "no_speech_prob": 0.043304443359375,
+      "text_raw": "もしもし?あ、心配しとる?ちゃうちゃう、インタビューは問題なかったんよ。",
+      "flags": []
+    },
+    {
+      "start": 9.0,
+      "end": 15.200000000000001,
+      "text": "けど、一流の人に会えば会うほど、自分が中途半端な気がしてきてんな。",
+      "avg_logprob": -0.19148284693559012,
+      "no_speech_prob": 0.043304443359375,
+      "text_raw": "けど、一流の人に会えば会うほど、自分が中途半端な気がしてきてんな。",
+      "flags": []
+    },
+    {
+      "start": 16.66,
+      "end": 19.64,
+      "text": "結局可愛いだけが取り柄なんかなって。",
+      "avg_logprob": -0.19148284693559012,
+      "no_speech_prob": 0.043304443359375,
+      "text_raw": "結局可愛いだけが取り柄なんかなって。",
+      "flags": []
+    },
+    {
+      "start": 21.400000000000002,
+      "end": 24.88,
+      "text": "もしもし?ツッコミどころやで、マネージャーさん。",
+      "avg_logprob": -0.19148284693559012,
+      "no_speech_prob": 0.043304443359375,
+      "text_raw": "もしもし?ツッコミどころやで、マネージャーさん。",
+      "flags": []
+    },
+    {
+      "start": 24.88,
+      "end": 29.84,
+      "text": "なんか調子狂っとるな",
+      "avg_logprob": -0.25237772257431695,
+      "no_speech_prob": 0.296630859375,
+      "text_raw": "なんか調子狂っとるな",
+      "flags": []
+    },
+    {
+      "start": 29.84,
+      "end": 34.7,
+      "text": "ごめんなこの話忘れてほなな",
+      "avg_logprob": -0.25237772257431695,
+      "no_speech_prob": 0.296630859375,
+      "text_raw": "ごめんなこの話忘れてほなな",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

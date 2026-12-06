@@ -1,0 +1,134 @@
+{
+  "telephone_id": "tel-suntory-ai-22-0801",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-suntory-ai-001",
+  "audio_sha256": "9c9e193110133cb15d0e4204f09c426d6f4dc9c9f0a8a1886233adf1139dd19a",
+  "model": "faster-whisper/large-v3",
+  "duration": 46.0,
+  "processing_seconds": 4.39,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.76,
+      "text": "もしもし、お疲れ様です。さっき小耳に挟んだんですけど、マネージャーさんが体を鍛えてるって本当ですか?",
+      "avg_logprob": -0.15624999819057328,
+      "no_speech_prob": 0.302978515625,
+      "text_raw": "もしもし、お疲れ様です。さっき小耳に挟んだんですけど、マネージャーさんが体を鍛えてるって本当ですか?",
+      "flags": []
+    },
+    {
+      "start": 9.38,
+      "end": 11.620000000000001,
+      "text": "ん?鍛えていない?",
+      "avg_logprob": -0.15624999819057328,
+      "no_speech_prob": 0.302978515625,
+      "text_raw": "ん?鍛えていない?",
+      "flags": []
+    },
+    {
+      "start": 12.76,
+      "end": 15.92,
+      "text": "ああ、またこころに騙されました。",
+      "avg_logprob": -0.15624999819057328,
+      "no_speech_prob": 0.302978515625,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "ああ、またココロに騙されました。",
+      "flags": []
+    },
+    {
+      "start": 16.92,
+      "end": 20.46,
+      "text": "なんだかマネージャーさんがマッチョ目指して鍛え始めたから、",
+      "avg_logprob": -0.15624999819057328,
+      "no_speech_prob": 0.302978515625,
+      "proofread_note": "マッチョン is a garbled form of マッチョ (macho), per guidelines",
+      "text_raw": "なんだかマネージャーさんがマッチョン目指して鍛え始めたから、",
+      "flags": []
+    },
+    {
+      "start": 20.78,
+      "end": 25.3,
+      "text": "星見プロにプロテインとか豆乳だけの自販機を置いてくれるって言ってたんです。",
+      "avg_logprob": -0.15624999819057328,
+      "no_speech_prob": 0.302978515625,
+      "text_raw": "星見プロにプロテインとか豆乳だけの自販機を置いてくれるって言ってたんです。",
+      "flags": []
+    },
+    {
+      "start": 26.14,
+      "end": 27.62,
+      "text": "ぬか喜びでした。",
+      "avg_logprob": -0.15624999819057328,
+      "no_speech_prob": 0.302978515625,
+      "text_raw": "ぬか喜びでした。",
+      "flags": []
+    },
+    {
+      "start": 27.62,
+      "end": 32.42,
+      "text": "あ、でもこの機会に本当に鍛えてもいいかもですね",
+      "avg_logprob": -0.14117005432760993,
+      "no_speech_prob": 0.67724609375,
+      "text_raw": "あ、でもこの機会に本当に鍛えてもいいかもですね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 32.42,
+      "end": 35.160000000000004,
+      "text": "嘘から出た誠ってやつです",
+      "avg_logprob": -0.14117005432760993,
+      "no_speech_prob": 0.67724609375,
+      "text_raw": "嘘から出た誠ってやつです",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 35.160000000000004,
+      "end": 37.1,
+      "text": "私も協力するので",
+      "avg_logprob": -0.14117005432760993,
+      "no_speech_prob": 0.67724609375,
+      "text_raw": "私も協力するので",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.1,
+      "end": 40.24,
+      "text": "ナイスバルクで心をびっくりさせましょう",
+      "avg_logprob": -0.14117005432760993,
+      "no_speech_prob": 0.67724609375,
+      "text_raw": "ナイスバルクで心をびっくりさせましょう",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 40.24,
+      "end": 44.620000000000005,
+      "text": "じゃあ早速私おすすめのプロテインをプレゼントしますね",
+      "avg_logprob": -0.14117005432760993,
+      "no_speech_prob": 0.67724609375,
+      "text_raw": "じゃあ早速私おすすめのプロテインをプレゼントしますね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 44.620000000000005,
+      "end": 45.38,
+      "text": "それでは",
+      "avg_logprob": -0.14117005432760993,
+      "no_speech_prob": 0.67724609375,
+      "text_raw": "それでは",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

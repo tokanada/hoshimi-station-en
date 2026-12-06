@@ -1,0 +1,67 @@
+{
+  "telephone_id": "tel-card-ai-05-kait-00",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-card-ai-05-kait-00",
+  "audio_sha256": "964ba67989ca8d6fd24f62ad6a08a11e868d61ff7b8759e78fda9135631843c7",
+  "model": "faster-whisper/large-v3",
+  "duration": 38.186375,
+  "processing_seconds": 3.39,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.700000000000001,
+      "text": "もしもし、ちょっとお相談があるんですけど、私がこないだみたいに一人で突っ走っちゃってたら、教えてくれませんか?",
+      "avg_logprob": -0.11921516811574688,
+      "no_speech_prob": 0.134521484375,
+      "text_raw": "もしもし、ちょっとお相談があるんですけど、私がこないだみたいに一人で突っ走っちゃってたら、教えてくれませんか?",
+      "flags": []
+    },
+    {
+      "start": 9.78,
+      "end": 15.4,
+      "text": "仲間を頼ることは理解できても、切り替えがまだあんまりうまくできないので。",
+      "avg_logprob": -0.11921516811574688,
+      "no_speech_prob": 0.134521484375,
+      "text_raw": "仲間を頼ることは理解できても、切り替えがまだあんまりうまくできないので。",
+      "flags": []
+    },
+    {
+      "start": 17.0,
+      "end": 27.7,
+      "text": "こころは、愛の自主トレが15時間超えたらさすがに止めるかなーって言ってたし、私、このままじゃ15時間踊りっぱなしになるかもしれません。",
+      "avg_logprob": -0.11921516811574688,
+      "no_speech_prob": 0.134521484375,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "ココロは、愛の自主トレが15時間超えたらさすがに止めるかなーって言ってたし、私、このままじゃ15時間踊りっぱなしになるかもしれません。",
+      "flags": []
+    },
+    {
+      "start": 27.7,
+      "end": 33.0,
+      "text": "だからマネージャーさんが私のことしっかり見ててくれると嬉しいです",
+      "avg_logprob": -0.167423686315847,
+      "no_speech_prob": 0.55859375,
+      "text_raw": "だからマネージャーさんが私のことしっかり見ててくれると嬉しいです",
+      "flags": []
+    },
+    {
+      "start": 33.0,
+      "end": 34.78,
+      "text": "頼りにしてますから",
+      "avg_logprob": -0.167423686315847,
+      "no_speech_prob": 0.55859375,
+      "text_raw": "頼りにしてますから",
+      "flags": []
+    },
+    {
+      "start": 34.78,
+      "end": 37.76,
+      "text": "ではよろしくお願いします",
+      "avg_logprob": -0.167423686315847,
+      "no_speech_prob": 0.55859375,
+      "text_raw": "ではよろしくお願いします",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

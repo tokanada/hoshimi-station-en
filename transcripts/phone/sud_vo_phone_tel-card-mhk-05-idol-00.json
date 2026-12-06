@@ -1,0 +1,216 @@
+{
+  "telephone_id": "tel-card-mhk-05-idol-00",
+  "character_id": "char-mhk",
+  "audio_clip_name": "sud_vo_phone_tel-card-mhk-05-idol-00",
+  "audio_sha256": "d4d9725a9535a057daa90a5a0d5cdc83072e3c59914fbe839075ebcc922b5283",
+  "model": "faster-whisper/large-v3",
+  "duration": 57.0483125,
+  "processing_seconds": 3.73,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.92,
+      "text": "もしもし、ごめんなさい、お電話してしまって。",
+      "avg_logprob": -0.13371597950150366,
+      "no_speech_prob": 0.194091796875,
+      "text_raw": "もしもし、ごめんなさい、お電話してしまって。",
+      "flags": []
+    },
+    {
+      "start": 4.4,
+      "end": 6.18,
+      "text": "実は相談したいことがあったんです。",
+      "avg_logprob": -0.13371597950150366,
+      "no_speech_prob": 0.194091796875,
+      "text_raw": "実は相談したいことがあったんです。",
+      "flags": []
+    },
+    {
+      "start": 7.44,
+      "end": 10.120000000000001,
+      "text": "先日私のツテで取ってきたイベントあったじゃないですか。",
+      "avg_logprob": -0.13371597950150366,
+      "no_speech_prob": 0.194091796875,
+      "text_raw": "先日私のツテで取ってきたイベントあったじゃないですか。",
+      "flags": []
+    },
+    {
+      "start": 11.44,
+      "end": 13.8,
+      "text": "ああいうイレギュラーなお仕事のギャラについてです。",
+      "avg_logprob": -0.13371597950150366,
+      "no_speech_prob": 0.194091796875,
+      "text_raw": "ああいうイレギュラーなお仕事のギャラについてです。",
+      "flags": []
+    },
+    {
+      "start": 15.040000000000001,
+      "end": 18.5,
+      "text": "こういうのって最初にお話ししておかないと揉める原因になりますし。",
+      "avg_logprob": -0.13371597950150366,
+      "no_speech_prob": 0.194091796875,
+      "text_raw": "こういうのって最初にお話ししておかないと揉める原因になりますし。",
+      "flags": []
+    },
+    {
+      "start": 20.82,
+      "end": 23.76,
+      "text": "え、明日打ち合わせを入れてくれてる?",
+      "avg_logprob": -0.13371597950150366,
+      "no_speech_prob": 0.194091796875,
+      "text_raw": "え、明日打ち合わせを入れてくれてる?",
+      "flags": []
+    },
+    {
+      "start": 24.84,
+      "end": 25.64,
+      "text": "あら、そうですか。",
+      "avg_logprob": -0.13371597950150366,
+      "no_speech_prob": 0.194091796875,
+      "text_raw": "あら、そうですか。",
+      "flags": []
+    },
+    {
+      "start": 27.060000000000002,
+      "end": 28.68,
+      "text": "さすが熱心なマネージャーですね。",
+      "avg_logprob": -0.13371597950150366,
+      "no_speech_prob": 0.194091796875,
+      "text_raw": "さすが熱心なマネージャーですね。",
+      "flags": []
+    },
+    {
+      "start": 28.68,
+      "end": 30.48,
+      "text": "少し安心しました",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "少し安心しました",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 30.48,
+      "end": 32.46,
+      "text": "その",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "その",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 32.46,
+      "end": 34.98,
+      "text": "正直なところ",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "正直なところ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 34.98,
+      "end": 38.6,
+      "text": "私はそこまで気にしていなかったのですが",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "私はそこまで気にしていなかったのですが",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 38.6,
+      "end": 40.58,
+      "text": "お金の話になると",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "お金の話になると",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 40.58,
+      "end": 42.72,
+      "text": "特にフランはうるさいので",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "特にフランはうるさいので",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 42.72,
+      "end": 46.16,
+      "text": "私に任せるって言ったくせに",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "私に任せるって言ったくせに",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 46.16,
+      "end": 48.2,
+      "text": "丸め込まれないように気をつけなって",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "丸め込まれないように気をつけなって",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 48.2,
+      "end": 50.379999999999995,
+      "text": "ごめんなさい",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "ごめんなさい",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 50.379999999999995,
+      "end": 52.86,
+      "text": "また愚痴っぽくなりましたね",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "また愚痴っぽくなりましたね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 52.86,
+      "end": 56.28,
+      "text": "それでは打ち合わせの時に",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "それでは打ち合わせの時に",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 56.28,
+      "end": 56.980000000000004,
+      "text": "失礼します",
+      "avg_logprob": -0.17578124875823656,
+      "no_speech_prob": 0.7705078125,
+      "text_raw": "失礼します",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

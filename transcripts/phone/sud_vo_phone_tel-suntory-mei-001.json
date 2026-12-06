@@ -1,0 +1,120 @@
+{
+  "telephone_id": "tel-suntory-mei-22-1004",
+  "character_id": "char-mei",
+  "audio_clip_name": "sud_vo_phone_tel-suntory-mei-001",
+  "audio_sha256": "1b59b673fb2f0eb868454282fed810ed69d089effae385ab33045b3fc5ae3f83",
+  "model": "faster-whisper/large-v3",
+  "duration": 46.6964375,
+  "processing_seconds": 4.03,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3000000000000003,
+      "text": "もしもーし!メイだよー!",
+      "avg_logprob": -0.23209134592459751,
+      "no_speech_prob": 0.1204833984375,
+      "text_raw": "もしもーし!メイだよー!",
+      "flags": []
+    },
+    {
+      "start": 3.3000000000000003,
+      "end": 6.88,
+      "text": "マネージャー、今、事務所だよね?",
+      "avg_logprob": -0.23209134592459751,
+      "no_speech_prob": 0.1204833984375,
+      "text_raw": "マネージャー、今、事務所だよね?",
+      "flags": []
+    },
+    {
+      "start": 6.88,
+      "end": 13.44,
+      "text": "メイね、すーっごく元気が出そうな飲み物見つけたんだー!",
+      "avg_logprob": -0.23209134592459751,
+      "no_speech_prob": 0.1204833984375,
+      "text_raw": "メイね、すーっごく元気が出そうな飲み物見つけたんだー!",
+      "flags": []
+    },
+    {
+      "start": 13.44,
+      "end": 15.6,
+      "text": "えっと…",
+      "avg_logprob": -0.23209134592459751,
+      "no_speech_prob": 0.1204833984375,
+      "text_raw": "えっと…",
+      "flags": []
+    },
+    {
+      "start": 15.6,
+      "end": 19.0,
+      "text": "デカビタC!",
+      "avg_logprob": -0.23209134592459751,
+      "no_speech_prob": 0.1204833984375,
+      "text_raw": "デカビタC!",
+      "flags": []
+    },
+    {
+      "start": 19.0,
+      "end": 23.12,
+      "text": "デカくって、ビタミンCが入ってるからこの名前なんだって!",
+      "avg_logprob": -0.23209134592459751,
+      "no_speech_prob": 0.1204833984375,
+      "text_raw": "デカくって、ビタミンCが入ってるからこの名前なんだって!",
+      "flags": []
+    },
+    {
+      "start": 23.12,
+      "end": 25.3,
+      "text": "なんか効きそうでしょ?",
+      "avg_logprob": -0.23209134592459751,
+      "no_speech_prob": 0.1204833984375,
+      "text_raw": "なんか効きそうでしょ?",
+      "flags": []
+    },
+    {
+      "start": 25.3,
+      "end": 29.76,
+      "text": "せっかくだから、マネージャーにプレゼントしようかなーって!",
+      "avg_logprob": -0.23209134592459751,
+      "no_speech_prob": 0.1204833984375,
+      "text_raw": "せっかくだから、マネージャーにプレゼントしようかなーって!",
+      "flags": []
+    },
+    {
+      "start": 30.0,
+      "end": 34.0,
+      "text": "いつも頑張ってるから、メイからのご褒美だよ!",
+      "avg_logprob": -0.26019021220829175,
+      "no_speech_prob": 0.55517578125,
+      "text_raw": "いつも頑張ってるから、メイからのご褒美だよ!",
+      "flags": []
+    },
+    {
+      "start": 36.0,
+      "end": 39.0,
+      "text": "えっ!?マネージャーもなんか買ったの?",
+      "avg_logprob": -0.26019021220829175,
+      "no_speech_prob": 0.55517578125,
+      "text_raw": "えっ!?マネージャーもなんか買ったの?",
+      "flags": []
+    },
+    {
+      "start": 39.0,
+      "end": 44.0,
+      "text": "なんだろう、もしかして同じのだったりして!",
+      "avg_logprob": -0.26019021220829175,
+      "no_speech_prob": 0.55517578125,
+      "text_raw": "なんだろう、もしかして同じのだったりして!",
+      "flags": []
+    },
+    {
+      "start": 44.0,
+      "end": 47.0,
+      "text": "今から行くから待ってて!それじゃね!",
+      "avg_logprob": -0.26019021220829175,
+      "no_speech_prob": 0.55517578125,
+      "text_raw": "今から行くから待ってて!それじゃね!",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

@@ -1,0 +1,67 @@
+{
+  "telephone_id": "tel-message-story-szk-003-004",
+  "character_id": "char-szk",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-szk-003-004",
+  "audio_sha256": "019105f9923b5de1596426564927f07a14e294fed9aeff3aa215546665bdb350",
+  "model": "faster-whisper/large-v3",
+  "duration": 39.5086875,
+  "processing_seconds": 2.92,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.86,
+      "text": "もしもし、この間の釣り放送を見た人が何人かいて、その、声をかけられた。",
+      "avg_logprob": -0.11100543232067772,
+      "no_speech_prob": 0.01540374755859375,
+      "text_raw": "もしもし、この間の釣り放送を見た人が何人かいて、その、声をかけられた。",
+      "flags": []
+    },
+    {
+      "start": 10.02,
+      "end": 22.0,
+      "text": "手ばさ、手さばきとか、釣りに向き合う姿勢とかが気に入ったって、すごく嬉しいけど、ファンの年齢層が上がったかも。",
+      "avg_logprob": -0.11100543232067772,
+      "no_speech_prob": 0.01540374755859375,
+      "text_raw": "手ばさ、手さばきとか、釣りに向き合う姿勢とかが気に入ったって、すごく嬉しいけど、ファンの年齢層が上がったかも。",
+      "flags": []
+    },
+    {
+      "start": 23.240000000000002,
+      "end": 29.38,
+      "text": "でも、M3層にも訴求するアイドル、悪くない、と思う。",
+      "avg_logprob": -0.11100543232067772,
+      "no_speech_prob": 0.01540374755859375,
+      "text_raw": "でも、M3層にも訴求するアイドル、悪くない、と思う。",
+      "flags": []
+    },
+    {
+      "start": 30.0,
+      "end": 34.06,
+      "text": "だからアイドルも釣りも頑張ります",
+      "avg_logprob": -0.25482536326436434,
+      "no_speech_prob": 0.07879638671875,
+      "text_raw": "だからアイドルも釣りも頑張ります",
+      "flags": []
+    },
+    {
+      "start": 34.06,
+      "end": 36.6,
+      "text": "それじゃあね",
+      "avg_logprob": -0.25482536326436434,
+      "no_speech_prob": 0.07879638671875,
+      "text_raw": "それじゃあね",
+      "flags": []
+    },
+    {
+      "start": 36.6,
+      "end": 39.38,
+      "text": "大漁旗掲げて帰る",
+      "avg_logprob": -0.25482536326436434,
+      "no_speech_prob": 0.07879638671875,
+      "proofread_note": "大量期 should be 大漁旗 (a flag raised as a catch-of-the-day joke, fits the fishing theme)",
+      "text_raw": "大量期掲げて帰る",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

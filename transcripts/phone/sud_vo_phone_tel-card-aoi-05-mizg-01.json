@@ -1,0 +1,148 @@
+{
+  "telephone_id": "tel-card-aoi-05-mizg-01",
+  "character_id": "char-aoi",
+  "audio_clip_name": "sud_vo_phone_tel-card-aoi-05-mizg-01",
+  "audio_sha256": "ffad8b24ec987dc89c279164c098408a83ffa5874246b4e7affc1bc8e5a72af5",
+  "model": "faster-whisper/large-v3",
+  "duration": 66.578,
+  "processing_seconds": 3.25,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.04,
+      "text": "もしもし?あれからずっと待ってるんだけど、一体いつ誘ってくれるのかな?",
+      "avg_logprob": -0.13838002291218987,
+      "no_speech_prob": 0.040802001953125,
+      "text_raw": "もしもし?あれからずっと待ってるんだけど、一体いつ誘ってくれるのかな?",
+      "flags": []
+    },
+    {
+      "start": 8.5,
+      "end": 15.46,
+      "text": "え?何の話かって?まさか、僕との約束を忘れたの?",
+      "avg_logprob": -0.13838002291218987,
+      "no_speech_prob": 0.040802001953125,
+      "text_raw": "え?何の話かって?まさか、僕との約束を忘れたの?",
+      "flags": []
+    },
+    {
+      "start": 17.04,
+      "end": 25.54,
+      "text": "やれやれ、君がそんな薄情な人間だとは思わなかったよ。海に行った時に約束したじゃないか。",
+      "avg_logprob": -0.13838002291218987,
+      "no_speech_prob": 0.040802001953125,
+      "proofread_note": "薄情 (cold-hearted); 白情 is not a word",
+      "text_raw": "やれやれ、君がそんな白情な人間だとは思わなかったよ。海に行った時に約束したじゃないか。",
+      "flags": []
+    },
+    {
+      "start": 25.54,
+      "end": 29.6,
+      "text": "今度僕と一緒にゲームセンターに行くって",
+      "avg_logprob": -0.1592548023049648,
+      "no_speech_prob": 0.5693359375,
+      "text_raw": "今度僕と一緒にゲームセンターに行くって",
+      "flags": []
+    },
+    {
+      "start": 29.6,
+      "end": 33.16,
+      "text": "海で体を動かすのも楽しいけど",
+      "avg_logprob": -0.1592548023049648,
+      "no_speech_prob": 0.5693359375,
+      "text_raw": "海で体を動かすのも楽しいけど",
+      "flags": []
+    },
+    {
+      "start": 33.16,
+      "end": 37.42,
+      "text": "冷房の効いた涼しい場所で腰を据えて遊ぶのも",
+      "avg_logprob": -0.1592548023049648,
+      "no_speech_prob": 0.5693359375,
+      "text_raw": "冷房の効いた涼しい場所で腰を据えて遊ぶのも",
+      "flags": []
+    },
+    {
+      "start": 37.42,
+      "end": 38.58,
+      "text": "夏らしくていいだろ",
+      "avg_logprob": -0.1592548023049648,
+      "no_speech_prob": 0.5693359375,
+      "text_raw": "夏らしくていいだろ",
+      "flags": []
+    },
+    {
+      "start": 38.58,
+      "end": 43.120000000000005,
+      "text": "僕は君とダンスゲームをしてみたいんだ",
+      "avg_logprob": -0.1592548023049648,
+      "no_speech_prob": 0.5693359375,
+      "text_raw": "僕は君とダンスゲームをしてみたいんだ",
+      "flags": []
+    },
+    {
+      "start": 43.120000000000005,
+      "end": 46.8,
+      "text": "君がどんな風に踊るのか",
+      "avg_logprob": -0.1592548023049648,
+      "no_speech_prob": 0.5693359375,
+      "text_raw": "君がどんな風に踊るのか",
+      "flags": []
+    },
+    {
+      "start": 46.8,
+      "end": 49.8,
+      "text": "とても興味があるよ",
+      "avg_logprob": -0.1592548023049648,
+      "no_speech_prob": 0.5693359375,
+      "text_raw": "とても興味があるよ",
+      "flags": []
+    },
+    {
+      "start": 49.8,
+      "end": 51.42,
+      "text": "心配しなくても",
+      "avg_logprob": -0.1592548023049648,
+      "no_speech_prob": 0.5693359375,
+      "text_raw": "心配しなくても",
+      "flags": []
+    },
+    {
+      "start": 52.08,
+      "end": 54.78,
+      "text": "一生懸命な人を笑ったりしないから",
+      "avg_logprob": -0.1592548023049648,
+      "no_speech_prob": 0.5693359375,
+      "text_raw": "一生懸命な人を笑ったりしないから",
+      "flags": []
+    },
+    {
+      "start": 54.78,
+      "end": 58.2,
+      "text": "僕と一緒に思い切り踊ろう",
+      "avg_logprob": -0.1148587751847047,
+      "no_speech_prob": 0.463623046875,
+      "text_raw": "僕と一緒に思い切り踊ろう",
+      "flags": []
+    },
+    {
+      "start": 58.2,
+      "end": 62.160000000000004,
+      "text": "それじゃあ予定が決まったら連絡してよね",
+      "avg_logprob": -0.1148587751847047,
+      "no_speech_prob": 0.463623046875,
+      "text_raw": "それじゃあ予定が決まったら連絡してよね",
+      "flags": []
+    },
+    {
+      "start": 62.160000000000004,
+      "end": 66.38,
+      "text": "また一緒に遊べるのを楽しみに待ってるよ",
+      "avg_logprob": -0.1148587751847047,
+      "no_speech_prob": 0.463623046875,
+      "text_raw": "また一緒に遊べるのを楽しみに待ってるよ",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

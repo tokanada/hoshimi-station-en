@@ -1,0 +1,135 @@
+{
+  "telephone_id": "tel-card-mei-05-miku-05",
+  "character_id": "char-mei",
+  "audio_clip_name": "sud_vo_phone_tel-card-mei-05-miku-05",
+  "audio_sha256": "a827c19d63a3d1581ca752ad18e82bd673f3cbda18fbe3b17b3cfce597db40f9",
+  "model": "faster-whisper/large-v3",
+  "duration": 58.3,
+  "processing_seconds": 5.03,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.68,
+      "text": "もしもし?マネージャー?",
+      "avg_logprob": -0.1742187451571226,
+      "no_speech_prob": 0.227294921875,
+      "text_raw": "もしもし?マネージャー?",
+      "flags": []
+    },
+    {
+      "start": 2.52,
+      "end": 7.68,
+      "text": "寮の物置の扉が開かないんだけど、誰が鍵を持ってるか知らないかな?",
+      "avg_logprob": -0.1742187451571226,
+      "no_speech_prob": 0.227294921875,
+      "proofread_note": "'リョウ' here means the dorm (寮, canonical 星見寮 context), not a person",
+      "text_raw": "リョウの物置の扉が開かないんだけど、誰が鍵を持ってるか知らないかな?",
+      "flags": []
+    },
+    {
+      "start": 9.44,
+      "end": 13.34,
+      "text": "え?物置に閉じ込められたのかって?",
+      "avg_logprob": -0.1742187451571226,
+      "no_speech_prob": 0.227294921875,
+      "text_raw": "え?物置に閉じ込められたのかって?",
+      "flags": []
+    },
+    {
+      "start": 14.6,
+      "end": 19.46,
+      "text": "違うよ!この間MVの撮影でプールに行ったでしょ?",
+      "avg_logprob": -0.1742187451571226,
+      "no_speech_prob": 0.227294921875,
+      "text_raw": "違うよ!この間MVの撮影でプールに行ったでしょ?",
+      "flags": []
+    },
+    {
+      "start": 20.42,
+      "end": 25.5,
+      "text": "寮でその話をしたら、サニピのみんなも一緒にプールで遊びたかったって言って。",
+      "avg_logprob": -0.1742187451571226,
+      "no_speech_prob": 0.227294921875,
+      "proofread_note": "'リョウ' is the dorm (寮); the sentence says the topic was raised there",
+      "text_raw": "リョウでその話をしたら、サニピのみんなも一緒にプールで遊びたかったって言って。",
+      "flags": []
+    },
+    {
+      "start": 25.5,
+      "end": 32.66,
+      "text": "それで物置にあるビニールプールを出してみんなで水遊びしようってことになったんだ",
+      "avg_logprob": -0.17329545553065528,
+      "no_speech_prob": 0.73291015625,
+      "text_raw": "それで物置にあるビニールプールを出してみんなで水遊びしようってことになったんだ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 32.66,
+      "end": 38.08,
+      "text": "え?物置の鍵はマネージャーが持ってる?",
+      "avg_logprob": -0.17329545553065528,
+      "no_speech_prob": 0.73291015625,
+      "text_raw": "え?物置の鍵はマネージャーが持ってる?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 39.019999999999996,
+      "end": 41.9,
+      "text": "あ、今から来てくれるの?ありがとう",
+      "avg_logprob": -0.17329545553065528,
+      "no_speech_prob": 0.73291015625,
+      "text_raw": "あ、今から来てくれるの?ありがとう",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 41.9,
+      "end": 47.019999999999996,
+      "text": "だったらせっかくだからマネージャーも一緒に水遊びしようよ",
+      "avg_logprob": -0.17329545553065528,
+      "no_speech_prob": 0.73291015625,
+      "text_raw": "だったらせっかくだからマネージャーも一緒に水遊びしようよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 47.019999999999996,
+      "end": 50.66,
+      "text": "メイたちがマネージャーを美女の群れにさせちゃうよ",
+      "avg_logprob": -0.17329545553065528,
+      "no_speech_prob": 0.73291015625,
+      "proofread_note": "'美女のれ' is probably a garbled '美女の群れ' (a crowd of beauties); guess",
+      "text_raw": "メイたちがマネージャーを美女のれにさせちゃうよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 50.66,
+      "end": 54.6,
+      "text": "楽しみだな",
+      "avg_logprob": -0.17329545553065528,
+      "no_speech_prob": 0.73291015625,
+      "text_raw": "楽しみだな",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 54.6,
+      "end": 58.06,
+      "text": "水鉄砲を準備して待ってるから早く来てね",
+      "avg_logprob": -0.1185980960726738,
+      "no_speech_prob": 0.31982421875,
+      "text_raw": "水鉄砲を準備して待ってるから早く来てね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

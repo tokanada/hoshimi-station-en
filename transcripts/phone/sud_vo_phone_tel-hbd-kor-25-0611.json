@@ -1,0 +1,86 @@
+{
+  "telephone_id": "tel-hbd-kor-25-0611",
+  "character_id": "char-kor",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-kor-25-0611",
+  "audio_sha256": "dd7f002dfa17e43a7146ed466ea01b0933cfbe2c1895b490a16296eccb495454",
+  "model": "faster-whisper/large-v3",
+  "duration": 52.6975,
+  "processing_seconds": 4.23,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.78,
+      "text": "もしもし、マネージャーさん。ちょっと提案があるんですが。来年は、金の延べ棒はどうでしょう。もしくは都内の一等地でも。",
+      "avg_logprob": -0.11821934180158489,
+      "no_speech_prob": 0.09259033203125,
+      "proofread_note": "一等地 (prime location); 一等値 is not a term",
+      "text_raw": "もしもし、マネージャーさん。ちょっと提案があるんですが。来年は、金の延べ棒はどうでしょう。もしくは都内の一等値でも。",
+      "flags": []
+    },
+    {
+      "start": 12.86,
+      "end": 25.92,
+      "text": "え?何って。私の来年の誕生日プレゼントの話です。ほら、本人の希望を聞いた方が、プレゼントを選ぶ時間や手間が省けるじゃないですか。",
+      "avg_logprob": -0.11821934180158489,
+      "no_speech_prob": 0.09259033203125,
+      "text_raw": "え?何って。私の来年の誕生日プレゼントの話です。ほら、本人の希望を聞いた方が、プレゼントを選ぶ時間や手間が省けるじゃないですか。",
+      "flags": []
+    },
+    {
+      "start": 25.92,
+      "end": 31.540000000000003,
+      "text": "マネージャーさんにとっても私にとってもすごく素敵な提案だと思いません?",
+      "avg_logprob": -0.1373697912527455,
+      "no_speech_prob": 0.330810546875,
+      "text_raw": "マネージャーさんにとっても私にとってもすごく素敵な提案だと思いません?",
+      "flags": []
+    },
+    {
+      "start": 32.64,
+      "end": 36.38,
+      "text": "資産価値が高ければ高いほど私は嬉しいんですが",
+      "avg_logprob": -0.1373697912527455,
+      "no_speech_prob": 0.330810546875,
+      "text_raw": "資産価値が高ければ高いほど私は嬉しいんですが",
+      "flags": []
+    },
+    {
+      "start": 36.38,
+      "end": 40.160000000000004,
+      "text": "え、検討する?",
+      "avg_logprob": -0.1373697912527455,
+      "no_speech_prob": 0.330810546875,
+      "text_raw": "え、検討する?",
+      "flags": []
+    },
+    {
+      "start": 41.5,
+      "end": 46.84,
+      "text": "もちろん難しければ少しくらいなら譲歩するつもりなので言ってくださいね",
+      "avg_logprob": -0.1373697912527455,
+      "no_speech_prob": 0.330810546875,
+      "proofread_note": "譲歩する (make concessions); 情報 is homophone",
+      "text_raw": "もちろん難しければ少しくらいなら情報するつもりなので言ってくださいね",
+      "flags": []
+    },
+    {
+      "start": 46.84,
+      "end": 50.06,
+      "text": "私、期待して待ってますから",
+      "avg_logprob": -0.1373697912527455,
+      "no_speech_prob": 0.330810546875,
+      "text_raw": "私、期待して待ってますから",
+      "flags": []
+    },
+    {
+      "start": 50.06,
+      "end": 52.6,
+      "text": "それでは失礼します",
+      "avg_logprob": -0.1373697912527455,
+      "no_speech_prob": 0.330810546875,
+      "text_raw": "それでは失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

@@ -1,0 +1,171 @@
+{
+  "telephone_id": "tel-card-yu-05-jwel-00",
+  "character_id": "char-yu",
+  "audio_clip_name": "sud_vo_phone_tel-card-yu-05-jwel-00",
+  "audio_sha256": "7c883a5e4d31ea3fff0e8fad6011aea76eb922b5ce5ba1e7c4871bb8a902d952",
+  "model": "faster-whisper/large-v3",
+  "duration": 66.6475625,
+  "processing_seconds": 5.05,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.34,
+      "text": "もしもし、今大丈夫ですか?うち困ってるんです。",
+      "avg_logprob": -0.23179767549652414,
+      "no_speech_prob": 0.1326904296875,
+      "text_raw": "もしもし、今大丈夫ですか?うち困ってるんです。",
+      "flags": []
+    },
+    {
+      "start": 5.86,
+      "end": 8.92,
+      "text": "いえ、事件やなくて、落ち着いてください。",
+      "avg_logprob": -0.23179767549652414,
+      "no_speech_prob": 0.1326904296875,
+      "text_raw": "いえ、事件やなくて、落ち着いてください。",
+      "flags": []
+    },
+    {
+      "start": 10.42,
+      "end": 11.82,
+      "text": "落ち着くのはうち?",
+      "avg_logprob": -0.23179767549652414,
+      "no_speech_prob": 0.1326904296875,
+      "text_raw": "落ち着くのはうち?",
+      "flags": []
+    },
+    {
+      "start": 15.040000000000001,
+      "end": 17.12,
+      "text": "そうですね、すみません。",
+      "avg_logprob": -0.23179767549652414,
+      "no_speech_prob": 0.1326904296875,
+      "text_raw": "そうですね、すみません。",
+      "flags": []
+    },
+    {
+      "start": 18.3,
+      "end": 27.68,
+      "text": "その、実は、何は面白号速球のお二人がやってるラジオにゲスト出演しませんかって、ご本人から誘われたんです。",
+      "avg_logprob": -0.23179767549652414,
+      "no_speech_prob": 0.1326904296875,
+      "proofread_note": "Comedy duo name ('何は面白号速球') cannot be determined from text; check audio",
+      "text_raw": "その、実は、何は面白号速球のお二人がやってるラジオにゲスト出演しませんかって、ご本人から誘われたんです。",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 27.68,
+      "end": 29.48,
+      "text": "どないしましょう",
+      "avg_logprob": -0.20792215186775775,
+      "no_speech_prob": 0.1558837890625,
+      "text_raw": "どないしましょう",
+      "flags": []
+    },
+    {
+      "start": 29.48,
+      "end": 33.84,
+      "text": "うちがお笑いコンビのやってはるラジオに出てしもうたら",
+      "avg_logprob": -0.20792215186775775,
+      "no_speech_prob": 0.1558837890625,
+      "text_raw": "うちがお笑いコンビのやってはるラジオに出てしもうたら",
+      "flags": []
+    },
+    {
+      "start": 33.84,
+      "end": 36.18,
+      "text": "出てしもうたら",
+      "avg_logprob": -0.20792215186775775,
+      "no_speech_prob": 0.1558837890625,
+      "text_raw": "出てしもうたら",
+      "flags": []
+    },
+    {
+      "start": 36.18,
+      "end": 40.04,
+      "text": "今度こそスカートが着てしまいます",
+      "avg_logprob": -0.20792215186775775,
+      "no_speech_prob": 0.1558837890625,
+      "proofread_note": "'スカートが着てしまいます' does not parse; likely a garbled word, check audio",
+      "text_raw": "今度こそスカートが着てしまいます",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 40.04,
+      "end": 45.5,
+      "text": "え、なんやのその妙な関西弁",
+      "avg_logprob": -0.20792215186775775,
+      "no_speech_prob": 0.1558837890625,
+      "text_raw": "え、なんやのその妙な関西弁",
+      "flags": []
+    },
+    {
+      "start": 45.5,
+      "end": 48.06,
+      "text": "ツッコミって",
+      "avg_logprob": -0.20792215186775775,
+      "no_speech_prob": 0.1558837890625,
+      "text_raw": "ツッコミって",
+      "flags": []
+    },
+    {
+      "start": 48.06,
+      "end": 52.0,
+      "text": "別にうちツッコミなんて待てへんよ",
+      "avg_logprob": -0.20792215186775775,
+      "no_speech_prob": 0.1558837890625,
+      "text_raw": "別にうちツッコミなんて待てへんよ",
+      "flags": []
+    },
+    {
+      "start": 52.0,
+      "end": 53.9,
+      "text": "変なお人やな",
+      "avg_logprob": -0.20792215186775775,
+      "no_speech_prob": 0.1558837890625,
+      "text_raw": "変なお人やな",
+      "flags": []
+    },
+    {
+      "start": 53.9,
+      "end": 56.9,
+      "text": "とにかく出ていいんですね",
+      "avg_logprob": -0.20792215186775775,
+      "no_speech_prob": 0.1558837890625,
+      "text_raw": "とにかく出ていいんですね",
+      "flags": []
+    },
+    {
+      "start": 56.9,
+      "end": 58.92,
+      "text": "わかりました",
+      "avg_logprob": -0.18898168308981533,
+      "no_speech_prob": 0.1126708984375,
+      "text_raw": "わかりました",
+      "flags": []
+    },
+    {
+      "start": 58.92,
+      "end": 64.53999999999999,
+      "text": "どんな分野でも認めてもらえるのは嬉しいですね",
+      "avg_logprob": -0.18898168308981533,
+      "no_speech_prob": 0.1126708984375,
+      "text_raw": "どんな分野でも認めてもらえるのは嬉しいですね",
+      "flags": []
+    },
+    {
+      "start": 64.53999999999999,
+      "end": 65.9,
+      "text": "ほなほな",
+      "avg_logprob": -0.18898168308981533,
+      "no_speech_prob": 0.1126708984375,
+      "text_raw": "ほなほな",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

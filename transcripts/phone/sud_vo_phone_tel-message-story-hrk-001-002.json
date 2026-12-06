@@ -1,0 +1,76 @@
+{
+  "telephone_id": "tel-message-story-hrk-001-002",
+  "character_id": "char-hrk",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-hrk-001-002",
+  "audio_sha256": "3731cf31ea2b503d50e69d56a93739d080de3a87c62f979a24963f7a32ddb5eb",
+  "model": "faster-whisper/large-v3",
+  "duration": 40.315625,
+  "processing_seconds": 1.61,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.14,
+      "text": "もしもし? あの、あのねー",
+      "avg_logprob": -0.2407594092430607,
+      "no_speech_prob": 0.0849609375,
+      "text_raw": "もしもし? あの、あのねー",
+      "flags": []
+    },
+    {
+      "start": 5.14,
+      "end": 12.96,
+      "text": "マナちゃんやさくらちゃんに対して ちょっと嫉妬みたいな気持ちがあるって話",
+      "avg_logprob": -0.2407594092430607,
+      "no_speech_prob": 0.0849609375,
+      "text_raw": "マナちゃんやさくらちゃんに対して ちょっと嫉妬みたいな気持ちがあるって話",
+      "flags": []
+    },
+    {
+      "start": 12.96,
+      "end": 22.26,
+      "text": "実はレッスン中にさくらちゃんに漏らして気を遣われちゃったの 年下の子に心配させちゃったー",
+      "avg_logprob": -0.2407594092430607,
+      "no_speech_prob": 0.0849609375,
+      "text_raw": "実はレッスン中にさくらちゃんに漏らして気を遣われちゃったの 年下の子に心配させちゃったー",
+      "flags": []
+    },
+    {
+      "start": 22.26,
+      "end": 26.560000000000002,
+      "text": "は、恥ずかしー",
+      "avg_logprob": -0.2407594092430607,
+      "no_speech_prob": 0.0849609375,
+      "text_raw": "は、恥ずかしー",
+      "flags": []
+    },
+    {
+      "start": 26.560000000000002,
+      "end": 32.24,
+      "text": "こんな体たらくで、みんなのお姉さんで居続けられるのか…",
+      "avg_logprob": -0.36117789779718107,
+      "no_speech_prob": 0.0292205810546875,
+      "proofread_note": "手堕落 is likely a mishearing of 体たらく",
+      "text_raw": "こんな手堕落で、みんなのお姉さんで居続けられるのか…",
+      "flags": []
+    },
+    {
+      "start": 32.24,
+      "end": 36.38,
+      "text": "不、不安が…",
+      "avg_logprob": -0.36117789779718107,
+      "no_speech_prob": 0.0292205810546875,
+      "text_raw": "不、不安が…",
+      "flags": []
+    },
+    {
+      "start": 36.38,
+      "end": 42.120000000000005,
+      "text": "それだけ言っときたくて、また事務所でね!",
+      "avg_logprob": -0.36117789779718107,
+      "no_speech_prob": 0.0292205810546875,
+      "text_raw": "それだけ言っときたくて、また事務所でね!",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

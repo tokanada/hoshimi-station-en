@@ -1,0 +1,114 @@
+{
+  "telephone_id": "tel-card-kkr-05-fest-03",
+  "character_id": "char-kkr",
+  "audio_clip_name": "sud_vo_phone_tel-card-kkr-05-fest-03",
+  "audio_sha256": "f5cc91555411e5c8e03fb6ed180fd3090b3f673169c59f391f5e36d59b9037b8",
+  "model": "faster-whisper/large-v3",
+  "duration": 57.715875,
+  "processing_seconds": 2.98,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.1000000000000005,
+      "text": "もしもーし!ビッグフォーのリズノワール、赤崎こころでーす!",
+      "avg_logprob": -0.16188062391839586,
+      "no_speech_prob": 0.04949951171875,
+      "text_raw": "もしもーし!ビッグフォーのリズノワール、赤崎ココロでーす!",
+      "flags": []
+    },
+    {
+      "start": 6.32,
+      "end": 10.16,
+      "text": "え、知ってる?まったくノリが悪いですね。",
+      "avg_logprob": -0.16188062391839586,
+      "no_speech_prob": 0.04949951171875,
+      "text_raw": "え、知ってる?まったくノリが悪いですね。",
+      "flags": []
+    },
+    {
+      "start": 11.22,
+      "end": 19.34,
+      "text": "でも、そんな最強アイドルのこころが今からマネージャーさんに特大ファンサするので、よーく聞いてくださいね。",
+      "avg_logprob": -0.16188062391839586,
+      "no_speech_prob": 0.04949951171875,
+      "proofread_note": "fan service is ファンサ, not ファンさ",
+      "text_raw": "でも、そんな最強アイドルのココロが今からマネージャーさんに特大ファンさするので、よーく聞いてくださいね。",
+      "flags": []
+    },
+    {
+      "start": 21.66,
+      "end": 26.16,
+      "text": "マネージャーさん、今まで本当にありがとうございました。",
+      "avg_logprob": -0.16188062391839586,
+      "no_speech_prob": 0.04949951171875,
+      "text_raw": "マネージャーさん、今まで本当にありがとうございました。",
+      "flags": []
+    },
+    {
+      "start": 26.16,
+      "end": 31.36,
+      "text": "リズノワールが星見プロに入ってからビッグフォーになるまで",
+      "avg_logprob": -0.12040070907002495,
+      "no_speech_prob": 0.85302734375,
+      "text_raw": "リズノワールが星見プロに入ってからビッグフォーになるまで",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 31.36,
+      "end": 36.18,
+      "text": "マネージャーさんがいなかったら成し遂げられなかったと思います",
+      "avg_logprob": -0.12040070907002495,
+      "no_speech_prob": 0.85302734375,
+      "text_raw": "マネージャーさんがいなかったら成し遂げられなかったと思います",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 36.18,
+      "end": 42.28,
+      "text": "マネージャーさんのおかげでリズノワールは最強でい続けられました",
+      "avg_logprob": -0.12040070907002495,
+      "no_speech_prob": 0.85302734375,
+      "text_raw": "マネージャーさんのおかげでリズノワールは最強でい続けられました",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 42.28,
+      "end": 48.3,
+      "text": "これからもリズノワの心をみんなを見守っててくださいね",
+      "avg_logprob": -0.12040070907002495,
+      "no_speech_prob": 0.85302734375,
+      "text_raw": "これからもリズノワの心をみんなを見守っててくださいね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 51.3,
+      "end": 55.980000000000004,
+      "text": "こんなファンサはなかなかないので頭に焼き付けてくださいね",
+      "avg_logprob": -0.12040070907002495,
+      "no_speech_prob": 0.85302734375,
+      "proofread_note": "fan service is ファンサ, not ファンさ",
+      "text_raw": "こんなファンさはなかなかないので頭に焼き付けてくださいね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 55.980000000000004,
+      "end": 57.24,
+      "text": "ではでは",
+      "avg_logprob": -0.35078125,
+      "no_speech_prob": 0.1087646484375,
+      "text_raw": "ではでは",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

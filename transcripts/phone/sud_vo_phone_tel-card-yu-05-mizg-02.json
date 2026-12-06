@@ -1,0 +1,133 @@
+{
+  "telephone_id": "tel-card-yu-05-mizg-02",
+  "character_id": "char-yu",
+  "audio_clip_name": "sud_vo_phone_tel-card-yu-05-mizg-02",
+  "audio_sha256": "7366af20e3b832c63a18d8faee40694fd7b74ec4495266532def024e5d4f0da0",
+  "model": "faster-whisper/large-v3",
+  "duration": 62.8741875,
+  "processing_seconds": 5.69,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5200000000000005,
+      "text": "もしもし、さっきパパと話してたら、マネージャーさんの話になってな。",
+      "avg_logprob": -0.14716880341880342,
+      "no_speech_prob": 0.08868408203125,
+      "text_raw": "もしもし、さっきパパと話してたら、マネージャーさんの話になってな。",
+      "flags": []
+    },
+    {
+      "start": 6.66,
+      "end": 11.44,
+      "text": "ほら、前に京都で白向く来たウチと一緒に写真撮ったやろ?",
+      "avg_logprob": -0.14716880341880342,
+      "no_speech_prob": 0.08868408203125,
+      "proofread_note": "'白向く来た' does not parse; check audio",
+      "text_raw": "ほら、前に京都で白向く来たウチと一緒に写真撮ったやろ?",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 12.5,
+      "end": 17.54,
+      "text": "今回やっと本物のマネージャーさんに会えたし、パパが喜んでしもって。",
+      "avg_logprob": -0.14716880341880342,
+      "no_speech_prob": 0.08868408203125,
+      "text_raw": "今回やっと本物のマネージャーさんに会えたし、パパが喜んでしもって。",
+      "flags": []
+    },
+    {
+      "start": 19.34,
+      "end": 24.0,
+      "text": "ん?親に写真を見せたんは冗談じゃなかったのかって?",
+      "avg_logprob": -0.14716880341880342,
+      "no_speech_prob": 0.08868408203125,
+      "text_raw": "ん?親に写真を見せたんは冗談じゃなかったのかって?",
+      "flags": []
+    },
+    {
+      "start": 24.0,
+      "end": 29.02,
+      "text": "ああ、式の日取りの話は冗談やったけど",
+      "avg_logprob": -0.1629971650739511,
+      "no_speech_prob": 0.36279296875,
+      "proofread_note": "四季 is homophone of 式; context is the wedding-date joke",
+      "text_raw": "ああ、四季の日取りの話は冗談やったけど",
+      "flags": []
+    },
+    {
+      "start": 29.02,
+      "end": 31.86,
+      "text": "写真見せたんは嘘やないですよ",
+      "avg_logprob": -0.1629971650739511,
+      "no_speech_prob": 0.36279296875,
+      "text_raw": "写真見せたんは嘘やないですよ",
+      "flags": []
+    },
+    {
+      "start": 31.86,
+      "end": 36.3,
+      "text": "俺のことなんて言ってたか聞くのが怖い?",
+      "avg_logprob": -0.1629971650739511,
+      "no_speech_prob": 0.36279296875,
+      "text_raw": "俺のことなんて言ってたか聞くのが怖い?",
+      "flags": []
+    },
+    {
+      "start": 37.82,
+      "end": 41.78,
+      "text": "うふふ、パパカツと思われたんは大笑いしとったけど",
+      "avg_logprob": -0.1629971650739511,
+      "no_speech_prob": 0.36279296875,
+      "text_raw": "うふふ、パパカツと思われたんは大笑いしとったけど",
+      "flags": []
+    },
+    {
+      "start": 41.78,
+      "end": 45.04,
+      "text": "アイドルのために一生懸命になってくれる",
+      "avg_logprob": -0.1629971650739511,
+      "no_speech_prob": 0.36279296875,
+      "text_raw": "アイドルのために一生懸命になってくれる",
+      "flags": []
+    },
+    {
+      "start": 45.04,
+      "end": 47.54,
+      "text": "ええ人やなって褒めとったで",
+      "avg_logprob": -0.1629971650739511,
+      "no_speech_prob": 0.36279296875,
+      "text_raw": "ええ人やなって褒めとったで",
+      "flags": []
+    },
+    {
+      "start": 47.54,
+      "end": 52.54,
+      "text": "京都に来たらぜひうちに寄ってってくださいって言うとりました",
+      "avg_logprob": -0.1629971650739511,
+      "no_speech_prob": 0.36279296875,
+      "text_raw": "京都に来たらぜひうちに寄ってってくださいって言うとりました",
+      "flags": []
+    },
+    {
+      "start": 52.54,
+      "end": 57.96,
+      "text": "ああたまには実家に里帰りしたいわ",
+      "avg_logprob": -0.19795495885259964,
+      "no_speech_prob": 0.52587890625,
+      "text_raw": "ああたまには実家に里帰りしたいわ",
+      "flags": []
+    },
+    {
+      "start": 57.96,
+      "end": 62.62,
+      "text": "また京都での仕事待ってますねほなほな",
+      "avg_logprob": -0.19795495885259964,
+      "no_speech_prob": 0.52587890625,
+      "text_raw": "また京都での仕事待ってますねほなほな",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

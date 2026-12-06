@@ -1,0 +1,123 @@
+{
+  "telephone_id": "tel-card-skr-05-anml-00",
+  "character_id": "char-skr",
+  "audio_clip_name": "sud_vo_phone_tel-card-skr-05-anml-00",
+  "audio_sha256": "141edf512e5e4d95826dd4ae9cfe8304c0cc6d757377ee682e4415886cc89842",
+  "model": "faster-whisper/large-v3",
+  "duration": 67.7916875,
+  "processing_seconds": 4.91,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.3,
+      "text": "マネージャーさん、大変です! 今日、衣装のフィッティングだったんですけど…",
+      "avg_logprob": -0.21040655976360284,
+      "no_speech_prob": 0.0872802734375,
+      "text_raw": "マネージャーさん、大変です! 今日、衣装のフィッティングだったんですけど…",
+      "flags": []
+    },
+    {
+      "start": 7.3,
+      "end": 10.24,
+      "text": "ちょっと、その…",
+      "avg_logprob": -0.21040655976360284,
+      "no_speech_prob": 0.0872802734375,
+      "text_raw": "ちょっと、その…",
+      "flags": []
+    },
+    {
+      "start": 10.24,
+      "end": 14.66,
+      "text": "き、きつく乗っちゃってて…",
+      "avg_logprob": -0.21040655976360284,
+      "no_speech_prob": 0.0872802734375,
+      "text_raw": "き、きつく乗っちゃってて…",
+      "flags": []
+    },
+    {
+      "start": 14.66,
+      "end": 17.96,
+      "text": "わ、わかってます!",
+      "avg_logprob": -0.21040655976360284,
+      "no_speech_prob": 0.0872802734375,
+      "text_raw": "わ、わかってます!",
+      "flags": []
+    },
+    {
+      "start": 17.96,
+      "end": 28.1,
+      "text": "CM撮影の後もしばらく、大食いベースとさくらとして調子に乗りすぎちゃってただけだって…",
+      "avg_logprob": -0.21040655976360284,
+      "no_speech_prob": 0.0872802734375,
+      "proofread_note": "'大食いベース' is not clear (possibly a garbled character label); check the audio",
+      "text_raw": "CM撮影の後もしばらく、大食いベースとさくらとして調子に乗りすぎちゃってただけだって…",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 28.1,
+      "end": 32.78,
+      "text": "でも、すっごいショックで、誰かに聞いて欲しかった。",
+      "avg_logprob": -0.20222355110140947,
+      "no_speech_prob": 0.06170654296875,
+      "text_raw": "でも、すっごいショックで、誰かに聞いて欲しかった。",
+      "flags": []
+    },
+    {
+      "start": 34.78,
+      "end": 44.88,
+      "text": "体型が崩れてないのだけはラッキーでしたけど、このままじゃ絶対にまずいので、毎朝ランニングすることをここに宣言します。",
+      "avg_logprob": -0.20222355110140947,
+      "no_speech_prob": 0.06170654296875,
+      "text_raw": "体型が崩れてないのだけはラッキーでしたけど、このままじゃ絶対にまずいので、毎朝ランニングすることをここに宣言します。",
+      "flags": []
+    },
+    {
+      "start": 47.66,
+      "end": 53.36,
+      "text": "あの、そこで相談なんですが…。",
+      "avg_logprob": -0.20222355110140947,
+      "no_speech_prob": 0.06170654296875,
+      "text_raw": "あの、そこで相談なんですが…。",
+      "flags": []
+    },
+    {
+      "start": 53.36,
+      "end": 56.5,
+      "text": "マネージャーさんも一緒に走りませんか?",
+      "avg_logprob": -0.20222355110140947,
+      "no_speech_prob": 0.06170654296875,
+      "text_raw": "マネージャーさんも一緒に走りませんか?",
+      "flags": []
+    },
+    {
+      "start": 56.5,
+      "end": 61.24,
+      "text": "私がサボらないよう監視役として",
+      "avg_logprob": -0.1811383937086378,
+      "no_speech_prob": 0.10345458984375,
+      "text_raw": "私がサボらないよう監視役として",
+      "flags": []
+    },
+    {
+      "start": 61.24,
+      "end": 65.94,
+      "text": "考えておいてくれたら嬉しいです",
+      "avg_logprob": -0.1811383937086378,
+      "no_speech_prob": 0.10345458984375,
+      "text_raw": "考えておいてくれたら嬉しいです",
+      "flags": []
+    },
+    {
+      "start": 65.94,
+      "end": 67.66,
+      "text": "よろしくお願いします",
+      "avg_logprob": -0.1811383937086378,
+      "no_speech_prob": 0.10345458984375,
+      "text_raw": "よろしくお願いします",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

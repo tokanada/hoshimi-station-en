@@ -1,0 +1,67 @@
+{
+  "telephone_id": "tel-card-ai-05-idol-00",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-card-ai-05-idol-00",
+  "audio_sha256": "0b6b49eb3437f6b39006350e5ce3909c8d89c90e4929bb328a58acb9ab6c719c",
+  "model": "faster-whisper/large-v3",
+  "duration": 24.7658125,
+  "processing_seconds": 2.19,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0200000000000005,
+      "text": "もしもしもし?急に電話しちゃってす、すみません。",
+      "avg_logprob": -0.13247282297714896,
+      "no_speech_prob": 0.043212890625,
+      "text_raw": "もしもしもし?急に電話しちゃってす、すみません。",
+      "flags": []
+    },
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "要件を伝えたらすぐ切りますので。",
+      "avg_logprob": -0.13247282297714896,
+      "no_speech_prob": 0.043212890625,
+      "text_raw": "要件を伝えたらすぐ切りますので。",
+      "flags": []
+    },
+    {
+      "start": 7.7,
+      "end": 11.66,
+      "text": "今日のライブ、見てくださって嬉しかったです。ありがとうございました。",
+      "avg_logprob": -0.13247282297714896,
+      "no_speech_prob": 0.043212890625,
+      "text_raw": "今日のライブ、見てくださって嬉しかったです。ありがとうございました。",
+      "flags": []
+    },
+    {
+      "start": 12.98,
+      "end": 17.84,
+      "text": "リズノワールのメンバーとしてはまだまだですけど、こころと頑張っていきますね。",
+      "avg_logprob": -0.13247282297714896,
+      "no_speech_prob": 0.043212890625,
+      "proofread_note": "Group is リズノワール (not リスノワール); idol 赤崎こころ is always hiragana",
+      "text_raw": "リスノワールのメンバーとしてはまだまだですけど、心と頑張っていきますね。",
+      "flags": []
+    },
+    {
+      "start": 19.1,
+      "end": 23.04,
+      "text": "事務所で言えばよかったんですけど、どうしても早く伝えたくて。",
+      "avg_logprob": -0.13247282297714896,
+      "no_speech_prob": 0.043212890625,
+      "text_raw": "事務所で言えばよかったんですけど、どうしても早く伝えたくて。",
+      "flags": []
+    },
+    {
+      "start": 24.12,
+      "end": 24.52,
+      "text": "それでは。",
+      "avg_logprob": -0.13247282297714896,
+      "no_speech_prob": 0.043212890625,
+      "text_raw": "それでは。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

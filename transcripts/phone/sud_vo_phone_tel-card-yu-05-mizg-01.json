@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-yu-05-mizg-01",
+  "character_id": "char-yu",
+  "audio_clip_name": "sud_vo_phone_tel-card-yu-05-mizg-01",
+  "audio_sha256": "822f1f86c9821925602b8ff59f47e353c4c3d9974c3da3deb6e426f817fbd0db",
+  "model": "faster-whisper/large-v3",
+  "duration": 31.872,
+  "processing_seconds": 2.61,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.2,
+      "text": "もしもし、ウチやで。なあなあ、いつ作るん?",
+      "avg_logprob": -0.24025973561522249,
+      "no_speech_prob": 0.06451416015625,
+      "text_raw": "もしもし、ウチやで。なあなあ、いつ作るん?",
+      "flags": []
+    },
+    {
+      "start": 6.2,
+      "end": 17.92,
+      "text": "なんのことって?いややわ、マネージャーさん。二人の沖縄旅行の思い出に決まってるよ。ウチはいつでもええんよ。",
+      "avg_logprob": -0.24025973561522249,
+      "no_speech_prob": 0.06451416015625,
+      "text_raw": "なんのことって?いややわ、マネージャーさん。二人の沖縄旅行の思い出に決まってるよ。ウチはいつでもええんよ。",
+      "flags": []
+    },
+    {
+      "start": 17.92,
+      "end": 21.12,
+      "text": "ん?忙しい?",
+      "avg_logprob": -0.24025973561522249,
+      "no_speech_prob": 0.06451416015625,
+      "text_raw": "ん?忙しい?",
+      "flags": []
+    },
+    {
+      "start": 21.12,
+      "end": 31.6,
+      "text": "ふぅ、焦らしますなぁ、もう。じゃあ、おとなしく待っとくけど、忘れんといてな。またちょいちょい催促するわ。ほなねー。",
+      "avg_logprob": -0.2817187434434891,
+      "no_speech_prob": 0.01149749755859375,
+      "text_raw": "ふぅ、焦らしますなぁ、もう。じゃあ、おとなしく待っとくけど、忘れんといてな。またちょいちょい催促するわ。ほなねー。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

@@ -1,0 +1,132 @@
+{
+  "telephone_id": "tel-card-szk-05-rock-00",
+  "character_id": "char-szk",
+  "audio_clip_name": "sud_vo_phone_tel-card-szk-05-rock-00",
+  "audio_sha256": "05fb5129710f205353eeacae6dddfc9c9edc19d736abf4839ed8d1840d8d265f",
+  "model": "faster-whisper/large-v3",
+  "duration": 65.4224375,
+  "processing_seconds": 4.52,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.2800000000000002,
+      "text": "もしもし、お話、いい?",
+      "avg_logprob": -0.1838942336348387,
+      "no_speech_prob": 0.060821533203125,
+      "text_raw": "もしもし、お話、いい?",
+      "flags": []
+    },
+    {
+      "start": 4.62,
+      "end": 7.140000000000001,
+      "text": "かっこいい広告のお仕事のこと。",
+      "avg_logprob": -0.1838942336348387,
+      "no_speech_prob": 0.060821533203125,
+      "text_raw": "かっこいい広告のお仕事のこと。",
+      "flags": []
+    },
+    {
+      "start": 9.44,
+      "end": 15.9,
+      "text": "かっこよくなれたのがきっかけで、フランさんに声かけられて、褒められた。",
+      "avg_logprob": -0.1838942336348387,
+      "no_speech_prob": 0.060821533203125,
+      "text_raw": "かっこよくなれたのがきっかけで、フランさんに声かけられて、褒められた。",
+      "flags": []
+    },
+    {
+      "start": 17.240000000000002,
+      "end": 20.66,
+      "text": "これもマネージャーのおかげ、ありがとう。",
+      "avg_logprob": -0.1838942336348387,
+      "no_speech_prob": 0.060821533203125,
+      "text_raw": "これもマネージャーのおかげ、ありがとう。",
+      "flags": []
+    },
+    {
+      "start": 22.36,
+      "end": 24.72,
+      "text": "でもね、まだ終わりじゃない。",
+      "avg_logprob": -0.1838942336348387,
+      "no_speech_prob": 0.060821533203125,
+      "text_raw": "でもね、まだ終わりじゃない。",
+      "flags": []
+    },
+    {
+      "start": 25.560000000000002,
+      "end": 27.16,
+      "text": "大きい目標が残ってる。",
+      "avg_logprob": -0.1838942336348387,
+      "no_speech_prob": 0.060821533203125,
+      "text_raw": "大きい目標が残ってる。",
+      "flags": []
+    },
+    {
+      "start": 27.16,
+      "end": 33.86,
+      "text": "勇気を足して今からサインくださいってお願いしてくる",
+      "avg_logprob": -0.2264660523261553,
+      "no_speech_prob": 0.50634765625,
+      "text_raw": "勇気を足して今からサインくださいってお願いしてくる",
+      "flags": []
+    },
+    {
+      "start": 33.86,
+      "end": 41.42,
+      "text": "ひときでもかっこよくなれた私ならきっとクールにサインをお願いできるはず",
+      "avg_logprob": -0.2264660523261553,
+      "no_speech_prob": 0.50634765625,
+      "proofread_note": "ひときで does not parse (perhaps ひときわ or ひとつ); audio check needed",
+      "text_raw": "ひときでもかっこよくなれた私ならきっとクールにサインをお願いできるはず",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 41.42,
+      "end": 46.44,
+      "text": "私の勇姿最後まで見届けてね",
+      "avg_logprob": -0.2264660523261553,
+      "no_speech_prob": 0.50634765625,
+      "text_raw": "私の勇姿最後まで見届けてね",
+      "flags": []
+    },
+    {
+      "start": 46.44,
+      "end": 55.06,
+      "text": "あ、やっぱりついてきてくれてもいいよ",
+      "avg_logprob": -0.2264660523261553,
+      "no_speech_prob": 0.50634765625,
+      "text_raw": "あ、やっぱりついてきてくれてもいいよ",
+      "flags": []
+    },
+    {
+      "start": 55.06,
+      "end": 59.24,
+      "text": "機嫌が悪いかもしれないから",
+      "avg_logprob": -0.19203628743848494,
+      "no_speech_prob": 0.07122802734375,
+      "text_raw": "機嫌が悪いかもしれないから",
+      "flags": []
+    },
+    {
+      "start": 59.24,
+      "end": 63.18000000000001,
+      "text": "じゃ、エントランスで待ってるね",
+      "avg_logprob": -0.19203628743848494,
+      "no_speech_prob": 0.07122802734375,
+      "text_raw": "じゃ、エントランスで待ってるね",
+      "flags": []
+    },
+    {
+      "start": 63.18000000000001,
+      "end": 65.24000000000001,
+      "text": "よろしくです",
+      "avg_logprob": -0.19203628743848494,
+      "no_speech_prob": 0.07122802734375,
+      "text_raw": "よろしくです",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

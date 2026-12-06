@@ -1,0 +1,168 @@
+{
+  "telephone_id": "tel-card-mei-05-xmas-00",
+  "character_id": "char-mei",
+  "audio_clip_name": "sud_vo_phone_tel-card-mei-05-xmas-00",
+  "audio_sha256": "cfc299716ad0e22d8ba5df6c71480370ebaf47db4a16a609e429ab5e86c7be6c",
+  "model": "faster-whisper/large-v3",
+  "duration": 58.271625,
+  "processing_seconds": 4.3,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3200000000000003,
+      "text": "もしもーし!やっほー!メイだよー!",
+      "avg_logprob": -0.22085083858305668,
+      "no_speech_prob": 0.10198974609375,
+      "text_raw": "もしもーし!やっほー!メイだよー!",
+      "flags": []
+    },
+    {
+      "start": 4.82,
+      "end": 5.98,
+      "text": "そんなのわかってる?",
+      "avg_logprob": -0.22085083858305668,
+      "no_speech_prob": 0.10198974609375,
+      "text_raw": "そんなのわかってる?",
+      "flags": []
+    },
+    {
+      "start": 6.8,
+      "end": 11.0,
+      "text": "あははは、そうだよね、ごめんごめん",
+      "avg_logprob": -0.22085083858305668,
+      "no_speech_prob": 0.10198974609375,
+      "text_raw": "あははは、そうだよね、ごめんごめん",
+      "flags": []
+    },
+    {
+      "start": 11.0,
+      "end": 13.94,
+      "text": "今ちょうど思い出したから電話したの",
+      "avg_logprob": -0.22085083858305668,
+      "no_speech_prob": 0.10198974609375,
+      "text_raw": "今ちょうど思い出したから電話したの",
+      "flags": []
+    },
+    {
+      "start": 13.94,
+      "end": 19.96,
+      "text": "この前福引で当たったアタミ旅行のチケットね",
+      "avg_logprob": -0.22085083858305668,
+      "no_speech_prob": 0.10198974609375,
+      "proofread_note": "'吹くべきで' is a garbled '福引で' (from a lottery draw), which seg 9 later refers to",
+      "text_raw": "この前吹くべきで当たったアタミ旅行のチケットね",
+      "flags": []
+    },
+    {
+      "start": 19.96,
+      "end": 24.54,
+      "text": "お父さんとお母さんにあげたらすっごい喜んでくれたんだ",
+      "avg_logprob": -0.22085083858305668,
+      "no_speech_prob": 0.10198974609375,
+      "text_raw": "お父さんとお母さんにあげたらすっごい喜んでくれたんだ",
+      "flags": []
+    },
+    {
+      "start": 24.54,
+      "end": 28.32,
+      "text": "だからね、メイも嬉しくなっちゃって",
+      "avg_logprob": -0.22085083858305668,
+      "no_speech_prob": 0.10198974609375,
+      "text_raw": "だからね、メイも嬉しくなっちゃって",
+      "flags": []
+    },
+    {
+      "start": 28.32,
+      "end": 32.14,
+      "text": "今度は日本一周旅行をプレゼントするって言っちゃった",
+      "avg_logprob": -0.21376616674764404,
+      "no_speech_prob": 0.394775390625,
+      "text_raw": "今度は日本一周旅行をプレゼントするって言っちゃった",
+      "flags": []
+    },
+    {
+      "start": 32.14,
+      "end": 34.26,
+      "text": "だからさ",
+      "avg_logprob": -0.21376616674764404,
+      "no_speech_prob": 0.394775390625,
+      "text_raw": "だからさ",
+      "flags": []
+    },
+    {
+      "start": 34.26,
+      "end": 38.56,
+      "text": "どこかに日本一周旅行が当たる福引ないかな",
+      "avg_logprob": -0.21376616674764404,
+      "no_speech_prob": 0.394775390625,
+      "text_raw": "どこかに日本一周旅行が当たる福引ないかな",
+      "flags": []
+    },
+    {
+      "start": 38.56,
+      "end": 44.7,
+      "text": "え、そんなに簡単にない?",
+      "avg_logprob": -0.21376616674764404,
+      "no_speech_prob": 0.394775390625,
+      "text_raw": "え、そんなに簡単にない?",
+      "flags": []
+    },
+    {
+      "start": 45.760000000000005,
+      "end": 46.54,
+      "text": "そっか",
+      "avg_logprob": -0.21376616674764404,
+      "no_speech_prob": 0.394775390625,
+      "text_raw": "そっか",
+      "flags": []
+    },
+    {
+      "start": 46.54,
+      "end": 50.18,
+      "text": "じゃあメイが自分でプレゼントしないとだね",
+      "avg_logprob": -0.21376616674764404,
+      "no_speech_prob": 0.394775390625,
+      "text_raw": "じゃあメイが自分でプレゼントしないとだね",
+      "flags": []
+    },
+    {
+      "start": 50.18,
+      "end": 54.480000000000004,
+      "text": "じゃあもっともっとお仕事頑張るから",
+      "avg_logprob": -0.21376616674764404,
+      "no_speech_prob": 0.394775390625,
+      "text_raw": "じゃあもっともっとお仕事頑張るから",
+      "flags": []
+    },
+    {
+      "start": 54.480000000000004,
+      "end": 56.1,
+      "text": "たくさん入れちゃっていいよ",
+      "avg_logprob": -0.21376616674764404,
+      "no_speech_prob": 0.394775390625,
+      "text_raw": "たくさん入れちゃっていいよ",
+      "flags": []
+    },
+    {
+      "start": 56.1,
+      "end": 57.92,
+      "text": "じゃあよろしくね",
+      "avg_logprob": -0.21376616674764404,
+      "no_speech_prob": 0.394775390625,
+      "text_raw": "じゃあよろしくね",
+      "flags": []
+    },
+    {
+      "start": 57.92,
+      "end": 87.9,
+      "text": "またね。",
+      "avg_logprob": -0.955078105131785,
+      "no_speech_prob": 0.92919921875,
+      "text_raw": "またね。",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

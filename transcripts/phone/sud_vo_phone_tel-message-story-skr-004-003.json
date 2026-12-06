@@ -1,0 +1,130 @@
+{
+  "telephone_id": "tel-message-story-skr-004-003",
+  "character_id": "char-skr",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-skr-004-003",
+  "audio_sha256": "4168c13e5e926b83dca12f22e4414c3f6fe31c51cacd6f2c9a61cdc746177d52",
+  "model": "faster-whisper/large-v3",
+  "duration": 44.337375,
+  "processing_seconds": 3.56,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "もしもし!お疲れ様です!",
+      "avg_logprob": -0.26533018024462574,
+      "no_speech_prob": 0.09503173828125,
+      "text_raw": "もしもし!お疲れ様です!",
+      "flags": []
+    },
+    {
+      "start": 3.0,
+      "end": 6.8,
+      "text": "では、さっそくですが、始めちゃいましょう!",
+      "avg_logprob": -0.26533018024462574,
+      "no_speech_prob": 0.09503173828125,
+      "text_raw": "では、さっそくですが、始めちゃいましょう!",
+      "flags": []
+    },
+    {
+      "start": 6.8,
+      "end": 11.6,
+      "text": "古今東西、琴乃ちゃんの好きなところ!",
+      "avg_logprob": -0.26533018024462574,
+      "no_speech_prob": 0.09503173828125,
+      "text_raw": "古今東西、琴乃ちゃんの好きなところ!",
+      "flags": []
+    },
+    {
+      "start": 11.6,
+      "end": 14.14,
+      "text": "はいはい!かっこいい!",
+      "avg_logprob": -0.26533018024462574,
+      "no_speech_prob": 0.09503173828125,
+      "text_raw": "はいはい!かっこいい!",
+      "flags": []
+    },
+    {
+      "start": 14.14,
+      "end": 16.68,
+      "text": "はいはい!どうぞ!",
+      "avg_logprob": -0.26533018024462574,
+      "no_speech_prob": 0.09503173828125,
+      "text_raw": "はいはい!どうぞ!",
+      "flags": []
+    },
+    {
+      "start": 16.68,
+      "end": 19.3,
+      "text": "はいはい!照れると可愛い!",
+      "avg_logprob": -0.26533018024462574,
+      "no_speech_prob": 0.09503173828125,
+      "text_raw": "はいはい!照れると可愛い!",
+      "flags": []
+    },
+    {
+      "start": 19.3,
+      "end": 22.0,
+      "text": "はいはい!照れなくても可愛い!",
+      "avg_logprob": -0.26533018024462574,
+      "no_speech_prob": 0.09503173828125,
+      "text_raw": "はいはい!照れなくても可愛い!",
+      "flags": []
+    },
+    {
+      "start": 22.0,
+      "end": 25.44,
+      "text": "はいはい!いつでも可愛い!",
+      "avg_logprob": -0.26533018024462574,
+      "no_speech_prob": 0.09503173828125,
+      "text_raw": "はいはい!いつでも可愛い!",
+      "flags": []
+    },
+    {
+      "start": 25.44,
+      "end": 28.0,
+      "text": "あれ?あれ?",
+      "avg_logprob": -0.26533018024462574,
+      "no_speech_prob": 0.09503173828125,
+      "text_raw": "あれ?あれ?",
+      "flags": []
+    },
+    {
+      "start": 28.0,
+      "end": 33.6,
+      "text": "うわー!すみません!私も渚ちゃんみたいに盛り上がっちゃいましたー!",
+      "avg_logprob": -0.3703613234683871,
+      "no_speech_prob": 0.01403045654296875,
+      "text_raw": "うわー!すみません!私も渚ちゃんみたいに盛り上がっちゃいましたー!",
+      "flags": []
+    },
+    {
+      "start": 36.0,
+      "end": 40.1,
+      "text": "でも、それだけ琴乃ちゃんが魅力的っていうことですよね!",
+      "avg_logprob": -0.3703613234683871,
+      "no_speech_prob": 0.01403045654296875,
+      "proofread_note": "The call is about 琴乃's good points (seg 2); '小殿' is a garbled 琴乃",
+      "text_raw": "でも、それだけ小殿ちゃんが魅力的っていうことですよね!",
+      "flags": []
+    },
+    {
+      "start": 40.8,
+      "end": 43.1,
+      "text": "また今度、じっくり遊びましょう!",
+      "avg_logprob": -0.3703613234683871,
+      "no_speech_prob": 0.01403045654296875,
+      "text_raw": "また今度、じっくり遊びましょう!",
+      "flags": []
+    },
+    {
+      "start": 43.5,
+      "end": 44.3,
+      "text": "それでは!",
+      "avg_logprob": -0.3703613234683871,
+      "no_speech_prob": 0.01403045654296875,
+      "text_raw": "それでは!",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

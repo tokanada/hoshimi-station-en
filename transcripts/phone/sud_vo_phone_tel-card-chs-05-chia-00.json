@@ -1,0 +1,123 @@
+{
+  "telephone_id": "tel-card-chs-05-chia-00",
+  "character_id": "char-chs",
+  "audio_clip_name": "sud_vo_phone_tel-card-chs-05-chia-00",
+  "audio_sha256": "abc58b56fc06b77189fe664061b4eb2b29aac9d36033bfd656f282cb60e74532",
+  "model": "faster-whisper/large-v3",
+  "duration": 62.9719375,
+  "processing_seconds": 2.91,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.68,
+      "text": "もしもし。この前はダンスレッスンの練習に付き合ってくれてありがとうございました。",
+      "avg_logprob": -0.13660714739844912,
+      "no_speech_prob": 0.03839111328125,
+      "text_raw": "もしもし。この前はダンスレッスンの練習に付き合ってくれてありがとうございました。",
+      "flags": []
+    },
+    {
+      "start": 8.540000000000001,
+      "end": 15.06,
+      "text": "聞きそびれていたんですけど、マネージャーさんはダンスを踊ってみてどうでしたか?",
+      "avg_logprob": -0.13660714739844912,
+      "no_speech_prob": 0.03839111328125,
+      "text_raw": "聞きそびれていたんですけど、マネージャーさんはダンスを踊ってみてどうでしたか?",
+      "flags": []
+    },
+    {
+      "start": 16.16,
+      "end": 18.3,
+      "text": "楽しかった…ですか?",
+      "avg_logprob": -0.13660714739844912,
+      "no_speech_prob": 0.03839111328125,
+      "text_raw": "楽しかった…ですか?",
+      "flags": []
+    },
+    {
+      "start": 19.56,
+      "end": 28.34,
+      "text": "よかった。うまくなるのも大事ですけど、まずは楽しさを伝えられたらいいなって思っていたので。",
+      "avg_logprob": -0.13660714739844912,
+      "no_speech_prob": 0.03839111328125,
+      "text_raw": "よかった。うまくなるのも大事ですけど、まずは楽しさを伝えられたらいいなって思っていたので。",
+      "flags": []
+    },
+    {
+      "start": 28.34,
+      "end": 32.68,
+      "text": "良ければまた一緒に踊りませんか?",
+      "avg_logprob": -0.20928485763187593,
+      "no_speech_prob": 0.3447265625,
+      "text_raw": "良ければまた一緒に踊りませんか?",
+      "flags": []
+    },
+    {
+      "start": 33.519999999999996,
+      "end": 39.68,
+      "text": "あ、ただ次はもっと動きやすい格好の方がいいかもですね",
+      "avg_logprob": -0.20928485763187593,
+      "no_speech_prob": 0.3447265625,
+      "text_raw": "あ、ただ次はもっと動きやすい格好の方がいいかもですね",
+      "flags": []
+    },
+    {
+      "start": 39.68,
+      "end": 42.8,
+      "text": "ジャージがきつすぎたのか",
+      "avg_logprob": -0.20928485763187593,
+      "no_speech_prob": 0.3447265625,
+      "text_raw": "ジャージがきつすぎたのか",
+      "flags": []
+    },
+    {
+      "start": 42.8,
+      "end": 48.8,
+      "text": "そのホラー映画の資料の潮干狩りを彷彿とさせる",
+      "avg_logprob": -0.20928485763187593,
+      "no_speech_prob": 0.3447265625,
+      "proofread_note": "資料 in this sentence is unclear; the intended noun is uncertain",
+      "text_raw": "そのホラー映画の資料の潮干狩りを彷彿とさせる",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 48.8,
+      "end": 50.879999999999995,
+      "text": "妙な動きになっていたので",
+      "avg_logprob": -0.20928485763187593,
+      "no_speech_prob": 0.3447265625,
+      "text_raw": "妙な動きになっていたので",
+      "flags": []
+    },
+    {
+      "start": 50.879999999999995,
+      "end": 54.78,
+      "text": "え?分かりづらいですか?",
+      "avg_logprob": -0.20928485763187593,
+      "no_speech_prob": 0.3447265625,
+      "text_raw": "え?分かりづらいですか?",
+      "flags": []
+    },
+    {
+      "start": 54.78,
+      "end": 60.56,
+      "text": "次までにもっといい例えを考えておきます",
+      "avg_logprob": -0.11396059782608696,
+      "no_speech_prob": 0.2275390625,
+      "text_raw": "次までにもっといい例えを考えておきます",
+      "flags": []
+    },
+    {
+      "start": 60.56,
+      "end": 62.760000000000005,
+      "text": "それでは失礼します",
+      "avg_logprob": -0.11396059782608696,
+      "no_speech_prob": 0.2275390625,
+      "text_raw": "それでは失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

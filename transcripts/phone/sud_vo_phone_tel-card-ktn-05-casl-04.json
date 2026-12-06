@@ -1,0 +1,134 @@
+{
+  "telephone_id": "tel-card-ktn-05-casl-04",
+  "character_id": "char-ktn",
+  "audio_clip_name": "sud_vo_phone_tel-card-ktn-05-casl-04",
+  "audio_sha256": "f437b101311fec5504ad7bbbd68bf716260e5029b609d1feba0f485922d3b82b",
+  "model": "faster-whisper/large-v3",
+  "duration": 53.2995,
+  "processing_seconds": 2.47,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.24,
+      "text": "もしもし、実は相談したいことがあって。",
+      "avg_logprob": -0.12038934701046006,
+      "no_speech_prob": 0.0849609375,
+      "text_raw": "もしもし、実は相談したいことがあって。",
+      "flags": []
+    },
+    {
+      "start": 4.5,
+      "end": 8.74,
+      "text": "星見市の頃の事務所って、まだテナント募集中なんですよね。",
+      "avg_logprob": -0.12038934701046006,
+      "no_speech_prob": 0.0849609375,
+      "text_raw": "星見市の頃の事務所って、まだテナント募集中なんですよね。",
+      "flags": []
+    },
+    {
+      "start": 10.46,
+      "end": 13.18,
+      "text": "月ストのみんなには前から話していたんですけど、",
+      "avg_logprob": -0.12038934701046006,
+      "no_speech_prob": 0.0849609375,
+      "text_raw": "ツキストのみんなには前から話していたんですけど、",
+      "flags": []
+    },
+    {
+      "start": 14.22,
+      "end": 17.86,
+      "text": "お姉ちゃんの思い出を残しておける場所を作れたりしないでしょうか。",
+      "avg_logprob": -0.12038934701046006,
+      "no_speech_prob": 0.0849609375,
+      "text_raw": "お姉ちゃんの思い出を残しておける場所を作れたりしないでしょうか。",
+      "flags": []
+    },
+    {
+      "start": 19.52,
+      "end": 25.82,
+      "text": "星見プロのファンの方々は、ありがたいことによく星見市に足を運んでくれるそうなので、",
+      "avg_logprob": -0.12038934701046006,
+      "no_speech_prob": 0.0849609375,
+      "text_raw": "星見プロのファンの方々は、ありがたいことによく星見市に足を運んでくれるそうなので、",
+      "flags": []
+    },
+    {
+      "start": 25.82,
+      "end": 31.64,
+      "text": "聖地を巡る中で昔の事務所やお姉ちゃんのことに触れられたら",
+      "avg_logprob": -0.13212316066903226,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "聖地を巡る中で昔の事務所やお姉ちゃんのことに触れられたら",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 31.64,
+      "end": 36.36,
+      "text": "私たちもファンの人たちも嬉しいんじゃないかなって思うんです",
+      "avg_logprob": -0.13212316066903226,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "私たちもファンの人たちも嬉しいんじゃないかなって思うんです",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 36.36,
+      "end": 41.14,
+      "text": "費用のこととか難しいと思うんですが",
+      "avg_logprob": -0.13212316066903226,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "費用のこととか難しいと思うんですが",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 41.14,
+      "end": 45.78,
+      "text": "サキはお姉ちゃんや私たちの今までの歩みをまとめた",
+      "avg_logprob": -0.13212316066903226,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "サキはお姉ちゃんや私たちの今までの歩みをまとめた",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 45.78,
+      "end": 50.0,
+      "text": "メモリアルブックを販売しようなんてアイデアを出してくれてます",
+      "avg_logprob": -0.13212316066903226,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "メモリアルブックを販売しようなんてアイデアを出してくれてます",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 50.0,
+      "end": 52.0,
+      "text": "検討してみてください",
+      "avg_logprob": -0.13212316066903226,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "検討してみてください",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 52.0,
+      "end": 53.04,
+      "text": "では",
+      "avg_logprob": -0.13212316066903226,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "では",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

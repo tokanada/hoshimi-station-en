@@ -1,0 +1,139 @@
+{
+  "telephone_id": "tel-card-chs-05-flow-00",
+  "character_id": "char-chs",
+  "audio_clip_name": "sud_vo_phone_tel-card-chs-05-flow-00",
+  "audio_sha256": "30f8ed8aa733cb0789b74794ffde063ac6236e02ead7ef7f072a4fcf779d9e70",
+  "model": "faster-whisper/large-v3",
+  "duration": 65.3745,
+  "processing_seconds": 2.77,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.26,
+      "text": "もしもし。あの、寮のみんなで食事を作ったので、よかったら食べに来ませんか?",
+      "avg_logprob": -0.1450407540668612,
+      "no_speech_prob": 0.04327392578125,
+      "proofread_note": "りょう should be 寮 (dormitory), as in 寮のみんな",
+      "text_raw": "もしもし。あの、りょうのみんなで食事を作ったので、よかったら食べに来ませんか?",
+      "flags": []
+    },
+    {
+      "start": 9.32,
+      "end": 17.02,
+      "text": "あ、別に深い意味はなくて、日頃お世話になってるお礼にご馳走したいなーって。",
+      "avg_logprob": -0.1450407540668612,
+      "no_speech_prob": 0.04327392578125,
+      "text_raw": "あ、別に深い意味はなくて、日頃お世話になってるお礼にご馳走したいなーって。",
+      "flags": []
+    },
+    {
+      "start": 18.48,
+      "end": 24.78,
+      "text": "え?はい、私が出たドッキリ番組は今日放送されました。",
+      "avg_logprob": -0.1450407540668612,
+      "no_speech_prob": 0.04327392578125,
+      "text_raw": "え?はい、私が出たドッキリ番組は今日放送されました。",
+      "flags": []
+    },
+    {
+      "start": 24.78,
+      "end": 28.580000000000002,
+      "text": "みんなと一緒に見て楽しかったんですけど",
+      "avg_logprob": -0.1639178260057061,
+      "no_speech_prob": 0.268310546875,
+      "text_raw": "みんなと一緒に見て楽しかったんですけど",
+      "flags": []
+    },
+    {
+      "start": 28.580000000000002,
+      "end": 33.52,
+      "text": "鈴ちゃんが私もドッキリをしてみたいですわーって言い出して",
+      "avg_logprob": -0.1639178260057061,
+      "no_speech_prob": 0.268310546875,
+      "text_raw": "鈴ちゃんが私もドッキリをしてみたいですわーって言い出して",
+      "flags": []
+    },
+    {
+      "start": 33.52,
+      "end": 34.32,
+      "text": "それって",
+      "avg_logprob": -0.1639178260057061,
+      "no_speech_prob": 0.268310546875,
+      "text_raw": "それって",
+      "flags": []
+    },
+    {
+      "start": 34.32,
+      "end": 37.32,
+      "text": "あ、すみません",
+      "avg_logprob": -0.1639178260057061,
+      "no_speech_prob": 0.268310546875,
+      "text_raw": "あ、すみません",
+      "flags": []
+    },
+    {
+      "start": 37.32,
+      "end": 39.42,
+      "text": "今のは忘れてください",
+      "avg_logprob": -0.1639178260057061,
+      "no_speech_prob": 0.268310546875,
+      "text_raw": "今のは忘れてください",
+      "flags": []
+    },
+    {
+      "start": 39.42,
+      "end": 43.02,
+      "text": "本当に全然関係ないので",
+      "avg_logprob": -0.1639178260057061,
+      "no_speech_prob": 0.268310546875,
+      "text_raw": "本当に全然関係ないので",
+      "flags": []
+    },
+    {
+      "start": 43.02,
+      "end": 46.7,
+      "text": "とにかく寮に来てください",
+      "avg_logprob": -0.1639178260057061,
+      "no_speech_prob": 0.268310546875,
+      "text_raw": "とにかく寮に来てください",
+      "flags": []
+    },
+    {
+      "start": 46.7,
+      "end": 49.58,
+      "text": "鈴ちゃんもマネージャーさんを待ち構えて",
+      "avg_logprob": -0.1639178260057061,
+      "no_speech_prob": 0.268310546875,
+      "text_raw": "鈴ちゃんもマネージャーさんを待ち構えて",
+      "flags": []
+    },
+    {
+      "start": 49.58,
+      "end": 53.16,
+      "text": "いえ、そうじゃなくて",
+      "avg_logprob": -0.1639178260057061,
+      "no_speech_prob": 0.268310546875,
+      "text_raw": "いえ、そうじゃなくて",
+      "flags": []
+    },
+    {
+      "start": 53.160000000000004,
+      "end": 59.5,
+      "text": "私ってドッキリ向いてないのかな",
+      "avg_logprob": -0.1820023203337634,
+      "no_speech_prob": 0.07891845703125,
+      "text_raw": "私ってドッキリ向いてないのかな",
+      "flags": []
+    },
+    {
+      "start": 59.5,
+      "end": 65.16,
+      "text": "あのじゃあ一応寮で待ってますね",
+      "avg_logprob": -0.1820023203337634,
+      "no_speech_prob": 0.07891845703125,
+      "text_raw": "あのじゃあ一応寮で待ってますね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

@@ -1,0 +1,57 @@
+{
+  "telephone_id": "tel-message-story-rei-001-004",
+  "character_id": "char-rei",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-rei-001-004",
+  "audio_sha256": "befb61aace28a44f3c363dc30f279cdf07cc089e1593af006dc3c7e145f57ce0",
+  "model": "faster-whisper/large-v3",
+  "duration": 30.37325,
+  "processing_seconds": 1.22,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 13.36,
+      "text": "あ、もしもし。この前のダンスレッスン、アドバイス通りに伝えてみたらうまくいきました。それだけマネージャーの心配りが的確…ということなんでしょうね。",
+      "avg_logprob": -0.15497159145095132,
+      "no_speech_prob": 0.00638580322265625,
+      "text_raw": "あ、もしもし。この前のダンスレッスン、アドバイス通りに伝えてみたらうまくいきました。それだけマネージャーの心配りが的確…ということなんでしょうね。",
+      "flags": []
+    },
+    {
+      "start": 13.36,
+      "end": 22.32,
+      "text": "ダンスが、アイドルが奥深いように、マネージャーの道も奥が深いんだなって感心しました。",
+      "avg_logprob": -0.15497159145095132,
+      "no_speech_prob": 0.00638580322265625,
+      "text_raw": "ダンスが、アイドルが奥深いように、マネージャーの道も奥が深いんだなって感心しました。",
+      "flags": []
+    },
+    {
+      "start": 23.98,
+      "end": 26.72,
+      "text": "あの、ありがとうございました。",
+      "avg_logprob": -0.15497159145095132,
+      "no_speech_prob": 0.00638580322265625,
+      "text_raw": "あの、ありがとうございました。",
+      "flags": []
+    },
+    {
+      "start": 28.52,
+      "end": 29.3,
+      "text": "それだけです。",
+      "avg_logprob": -0.15497159145095132,
+      "no_speech_prob": 0.00638580322265625,
+      "text_raw": "それだけです。",
+      "flags": []
+    },
+    {
+      "start": 30.0,
+      "end": 30.24,
+      "text": "では。",
+      "avg_logprob": -0.3978515625,
+      "no_speech_prob": 0.02398681640625,
+      "text_raw": "では。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

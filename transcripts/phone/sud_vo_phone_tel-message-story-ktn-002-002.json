@@ -1,0 +1,69 @@
+{
+  "telephone_id": "tel-message-story-ktn-002-002",
+  "character_id": "char-ktn",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-ktn-002-002",
+  "audio_sha256": "60e3af290f9d1ca694ffc3cd06b1d15363ff61a436b2ead9c24032ca4361577e",
+  "model": "faster-whisper/large-v3",
+  "duration": 30.2375,
+  "processing_seconds": 1.3,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.64,
+      "text": "もしもし。その、この間話したリーダーとしてみんなをまとめる件。",
+      "avg_logprob": -0.18315972167032737,
+      "no_speech_prob": 0.2012939453125,
+      "text_raw": "もしもし。その、この間話したリーダーとしてみんなをまとめる件。",
+      "flags": []
+    },
+    {
+      "start": 6.86,
+      "end": 11.18,
+      "text": "意識すれば意識するほど、スズやメイに注意することが増えて。",
+      "avg_logprob": -0.18315972167032737,
+      "no_speech_prob": 0.2012939453125,
+      "text_raw": "意識すれば意識するほど、スズやメイに注意することが増えて。",
+      "flags": []
+    },
+    {
+      "start": 12.68,
+      "end": 19.6,
+      "text": "と、とうとうスズが、ホコゴトウマさんですの?って爆発したんです。",
+      "avg_logprob": -0.18315972167032737,
+      "no_speech_prob": 0.2012939453125,
+      "proofread_note": "Quoted phrase does not parse; check audio",
+      "text_raw": "と、とうとうスズが、ホコゴトウマさんですの?って爆発したんです。",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 19.6,
+      "end": 25.78,
+      "text": "スズ、正直裏目に出ちゃって困ってます。それだけ伝えたくて。",
+      "avg_logprob": -0.18315972167032737,
+      "no_speech_prob": 0.2012939453125,
+      "text_raw": "スズ、正直裏目に出ちゃって困ってます。それだけ伝えたくて。",
+      "flags": []
+    },
+    {
+      "start": 25.78,
+      "end": 28.8,
+      "text": "また相談させてください",
+      "avg_logprob": -0.20703124379118285,
+      "no_speech_prob": 0.046630859375,
+      "text_raw": "また相談させてください",
+      "flags": []
+    },
+    {
+      "start": 28.8,
+      "end": 29.98,
+      "text": "では",
+      "avg_logprob": -0.20703124379118285,
+      "no_speech_prob": 0.046630859375,
+      "text_raw": "では",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

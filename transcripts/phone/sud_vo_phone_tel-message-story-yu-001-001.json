@@ -1,0 +1,66 @@
+{
+  "telephone_id": "tel-message-story-yu-001-001",
+  "character_id": "char-yu",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-yu-001-001",
+  "audio_sha256": "b924711d7604c5e0450de86a65b62b0cad981bfaeb11bc9cba261086f3bdcb8d",
+  "model": "faster-whisper/large-v3",
+  "duration": 32.01825,
+  "processing_seconds": 3.06,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 20.0,
+      "text": "もしもーし、ちょっと聞いてもらえるかなー。さっき取材受けてんけど、インタビュアーさんが、やっぱ鈴村さんは毎日たこ焼きとかイカ焼きとか、こんなもん食べられるんですか?とか、それじゃあ最後に一発ボケてもらって締めましょう、なんて言い張るんよ。",
+      "avg_logprob": -0.11997767788719158,
+      "no_speech_prob": 0.1439208984375,
+      "text_raw": "もしもーし、ちょっと聞いてもらえるかなー。さっき取材受けてんけど、インタビュアーさんが、やっぱ鈴村さんは毎日たこ焼きとかイカ焼きとか、こんなもん食べられるんですか?とか、それじゃあ最後に一発ボケてもらって締めましょう、なんて言い張るんよ。",
+      "flags": []
+    },
+    {
+      "start": 20.0,
+      "end": 22.9,
+      "text": "それって大阪やんか",
+      "avg_logprob": -0.190257354109895,
+      "no_speech_prob": 0.201416015625,
+      "text_raw": "それって大阪やんか",
+      "flags": []
+    },
+    {
+      "start": 22.9,
+      "end": 25.4,
+      "text": "京都とは少し違うんよね",
+      "avg_logprob": -0.190257354109895,
+      "no_speech_prob": 0.201416015625,
+      "text_raw": "京都とは少し違うんよね",
+      "flags": []
+    },
+    {
+      "start": 25.4,
+      "end": 28.04,
+      "text": "よく勘違いされるから",
+      "avg_logprob": -0.190257354109895,
+      "no_speech_prob": 0.201416015625,
+      "text_raw": "よく勘違いされるから",
+      "flags": []
+    },
+    {
+      "start": 28.04,
+      "end": 30.759999999999998,
+      "text": "今度対策会議させてほしいわ",
+      "avg_logprob": -0.190257354109895,
+      "no_speech_prob": 0.201416015625,
+      "text_raw": "今度対策会議させてほしいわ",
+      "flags": []
+    },
+    {
+      "start": 30.759999999999998,
+      "end": 31.68,
+      "text": "ほな",
+      "avg_logprob": -0.190257354109895,
+      "no_speech_prob": 0.201416015625,
+      "text_raw": "ほな",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

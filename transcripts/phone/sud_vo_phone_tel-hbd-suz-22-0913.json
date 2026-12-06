@@ -1,0 +1,104 @@
+{
+  "telephone_id": "tel-hbd-suz-22-0913",
+  "character_id": "char-suz",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-suz-22-0913",
+  "audio_sha256": "e6556c69897cdbe61c668346aad5fb158c2d707c68c2824d264f5e7dc0cbe1a2",
+  "model": "faster-whisper/large-v3",
+  "duration": 47.7255,
+  "processing_seconds": 1.92,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.66,
+      "text": "もしもし。いただいた焼肉のお食事券、ペアですわね。それで困っているんですの。",
+      "avg_logprob": -0.21315789881505465,
+      "no_speech_prob": 0.12060546875,
+      "text_raw": "もしもし。いただいた焼肉のお食事券、ペアですわね。それで困っているんですの。",
+      "flags": []
+    },
+    {
+      "start": 8.72,
+      "end": 14.120000000000001,
+      "text": "芽衣やら琴乃やらに声をかけたのですが、しばらくオフが合いそうにないんですの。",
+      "avg_logprob": -0.21315789881505465,
+      "no_speech_prob": 0.12060546875,
+      "proofread_note": "list of idol names garbled into 名/事 (芽衣, 琴乃 readings めい, ことの)",
+      "text_raw": "名やら事のやらに声をかけたのですが、しばらくオフが合いそうにないんですの。",
+      "flags": []
+    },
+    {
+      "start": 15.0,
+      "end": 18.82,
+      "text": "私は今すぐにでも舌鼓を打ちたいというのに。",
+      "avg_logprob": -0.21315789881505465,
+      "no_speech_prob": 0.12060546875,
+      "proofread_note": "下包み makes no sense in context; audio check needed",
+      "text_raw": "私は今すぐにでも下包みを打ちたいというのに。",
+      "flags": []
+    },
+    {
+      "start": 22.44,
+      "end": 23.88,
+      "text": "待つしかない?",
+      "avg_logprob": -0.21315789881505465,
+      "no_speech_prob": 0.12060546875,
+      "text_raw": "待つしかない?",
+      "flags": []
+    },
+    {
+      "start": 23.88,
+      "end": 27.7,
+      "text": "もう相変わらずですわ",
+      "avg_logprob": -0.13166360381771536,
+      "no_speech_prob": 0.587890625,
+      "text_raw": "もう相変わらずですわ",
+      "flags": []
+    },
+    {
+      "start": 27.7,
+      "end": 30.96,
+      "text": "わざわざ鈍感力でも鍛えているんですの",
+      "avg_logprob": -0.13166360381771536,
+      "no_speech_prob": 0.587890625,
+      "text_raw": "わざわざ鈍感力でも鍛えているんですの",
+      "flags": []
+    },
+    {
+      "start": 30.96,
+      "end": 38.2,
+      "text": "心優しい私がひもじいマネージャーを連れて行ってもよろしくってよってことですわ",
+      "avg_logprob": -0.13166360381771536,
+      "no_speech_prob": 0.587890625,
+      "text_raw": "心優しい私がひもじいマネージャーを連れて行ってもよろしくってよってことですわ",
+      "flags": []
+    },
+    {
+      "start": 38.2,
+      "end": 41.04,
+      "text": "レディーに皆まで言わせないでくださいまし",
+      "avg_logprob": -0.13166360381771536,
+      "no_speech_prob": 0.587890625,
+      "text_raw": "レディーに皆まで言わせないでくださいまし",
+      "flags": []
+    },
+    {
+      "start": 41.04,
+      "end": 46.04,
+      "text": "それでは近日中のお暇な日をご連絡いただきますわね",
+      "avg_logprob": -0.13166360381771536,
+      "no_speech_prob": 0.587890625,
+      "text_raw": "それでは近日中のお暇な日をご連絡いただきますわね",
+      "flags": []
+    },
+    {
+      "start": 46.04,
+      "end": 47.5,
+      "text": "よろしくですわ",
+      "avg_logprob": -0.13166360381771536,
+      "no_speech_prob": 0.587890625,
+      "text_raw": "よろしくですわ",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

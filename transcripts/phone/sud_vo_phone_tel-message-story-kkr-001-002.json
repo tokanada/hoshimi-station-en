@@ -1,0 +1,85 @@
+{
+  "telephone_id": "tel-message-story-kkr-001-002",
+  "character_id": "char-kkr",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-kkr-001-002",
+  "audio_sha256": "a34d36766f1517f4e7c716ab6373a34e6d0e6b8113128db41f0349c6dc477275",
+  "model": "faster-whisper/large-v3",
+  "duration": 24.15,
+  "processing_seconds": 1.11,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.66,
+      "text": "あ、もしもし? 聞いてくださいよ!",
+      "avg_logprob": -0.2621681458127182,
+      "no_speech_prob": 0.032989501953125,
+      "text_raw": "あ、もしもし? 聞いてくださいよ!",
+      "flags": []
+    },
+    {
+      "start": 3.66,
+      "end": 6.66,
+      "text": "今日のライブで昔からのリジュニョ…",
+      "avg_logprob": -0.2621681458127182,
+      "no_speech_prob": 0.032989501953125,
+      "text_raw": "今日のライブで昔からのリジュニョ…",
+      "flags": []
+    },
+    {
+      "start": 6.66,
+      "end": 8.42,
+      "text": "リズノワのお客さんに",
+      "avg_logprob": -0.2621681458127182,
+      "no_speech_prob": 0.032989501953125,
+      "text_raw": "リズノアのお客さんに",
+      "flags": []
+    },
+    {
+      "start": 8.42,
+      "end": 11.58,
+      "text": "前に出過ぎだって言われたんですよ!",
+      "avg_logprob": -0.2621681458127182,
+      "no_speech_prob": 0.032989501953125,
+      "text_raw": "前に出過ぎだって言われたんですよ!",
+      "flags": []
+    },
+    {
+      "start": 11.58,
+      "end": 15.120000000000001,
+      "text": "リオさんたちの前では気にしてないふりしたんですけど",
+      "avg_logprob": -0.2621681458127182,
+      "no_speech_prob": 0.032989501953125,
+      "text_raw": "リオさんたちの前では気にしてないふりしたんですけど",
+      "flags": []
+    },
+    {
+      "start": 15.120000000000001,
+      "end": 19.080000000000002,
+      "text": "こういうの地味にしょげ返りますよね",
+      "avg_logprob": -0.2621681458127182,
+      "no_speech_prob": 0.032989501953125,
+      "text_raw": "こういうの地味にしょげ返りますよね",
+      "flags": []
+    },
+    {
+      "start": 19.080000000000002,
+      "end": 22.38,
+      "text": "消沈の心を癒してくださーい",
+      "avg_logprob": -0.2621681458127182,
+      "no_speech_prob": 0.032989501953125,
+      "proofread_note": "昇進 is likely 消沈 (dejected), which fits the context of being downcast",
+      "text_raw": "昇進の心を癒してくださーい",
+      "flags": []
+    },
+    {
+      "start": 22.38,
+      "end": 24.16,
+      "text": "それでは、後ほどー!",
+      "avg_logprob": -0.2621681458127182,
+      "no_speech_prob": 0.032989501953125,
+      "text_raw": "それでは、後ほどー!",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

@@ -1,0 +1,146 @@
+{
+  "telephone_id": "tel-hbd-skr-22-0403",
+  "character_id": "char-skr",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-skr-22-0403",
+  "audio_sha256": "8cf65dc77471cc1cb6c80f1e471056692ca8fca9f549dc2aed0b679cdc2f441f",
+  "model": "faster-whisper/large-v3",
+  "duration": 52.7345625,
+  "processing_seconds": 2.27,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.54,
+      "text": "もしもし!ビビビビー!",
+      "avg_logprob": -0.21233042635658914,
+      "no_speech_prob": 0.135986328125,
+      "text_raw": "もしもし!ビビビビー!",
+      "flags": []
+    },
+    {
+      "start": 3.3200000000000003,
+      "end": 6.5600000000000005,
+      "text": "マネージャーさん、私の感動は伝わってますか?",
+      "avg_logprob": -0.21233042635658914,
+      "no_speech_prob": 0.135986328125,
+      "text_raw": "マネージャーさん、私の感動は伝わってますか?",
+      "flags": []
+    },
+    {
+      "start": 8.02,
+      "end": 12.6,
+      "text": "わぁ、よかったー。しっかり伝わってたんですね。",
+      "avg_logprob": -0.21233042635658914,
+      "no_speech_prob": 0.135986328125,
+      "text_raw": "わぁ、よかったー。しっかり伝わってたんですね。",
+      "flags": []
+    },
+    {
+      "start": 13.700000000000001,
+      "end": 18.22,
+      "text": "改めて、お誕生日のプレゼント、本当にありがとうございました。",
+      "avg_logprob": -0.21233042635658914,
+      "no_speech_prob": 0.135986328125,
+      "text_raw": "改めて、お誕生日のプレゼント、本当にありがとうございました。",
+      "flags": []
+    },
+    {
+      "start": 19.580000000000002,
+      "end": 22.48,
+      "text": "そこで、一つご相談なんですけど、",
+      "avg_logprob": -0.21233042635658914,
+      "no_speech_prob": 0.135986328125,
+      "text_raw": "そこで、一つご相談なんですけど、",
+      "flags": []
+    },
+    {
+      "start": 23.52,
+      "end": 28.64,
+      "text": "ヨギョットさんの食べ歩きツアー、マネージャーさんも一緒に来てくれないかなーって。",
+      "avg_logprob": -0.21233042635658914,
+      "no_speech_prob": 0.135986328125,
+      "proofread_note": "Mascot name is ギョギョット, used consistently elsewhere in this character's calls",
+      "text_raw": "ヨギョットさんの食べ歩きツアー、マネージャーさんも一緒に来てくれないかなーって。",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 28.64,
+      "end": 32.94,
+      "text": "その一人で行くのもちょっと寂しいですし",
+      "avg_logprob": -0.16727940986553827,
+      "no_speech_prob": 0.60498046875,
+      "text_raw": "その一人で行くのもちょっと寂しいですし",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 32.94,
+      "end": 36.980000000000004,
+      "text": "みんなとオフを合わせるのも難しいですし",
+      "avg_logprob": -0.16727940986553827,
+      "no_speech_prob": 0.60498046875,
+      "text_raw": "みんなとオフを合わせるのも難しいですし",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 36.980000000000004,
+      "end": 40.9,
+      "text": "ああそんなに考え込まなくて大丈夫です",
+      "avg_logprob": -0.16727940986553827,
+      "no_speech_prob": 0.60498046875,
+      "text_raw": "ああそんなに考え込まなくて大丈夫です",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 40.9,
+      "end": 44.2,
+      "text": "忙しかったら一人でも全然楽しむので",
+      "avg_logprob": -0.16727940986553827,
+      "no_speech_prob": 0.60498046875,
+      "text_raw": "忙しかったら一人でも全然楽しむので",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 44.2,
+      "end": 49.019999999999996,
+      "text": "ほんのちょびーっと考えておいてもらえたら嬉しいです",
+      "avg_logprob": -0.16727940986553827,
+      "no_speech_prob": 0.60498046875,
+      "text_raw": "ほんのちょびーっと考えておいてもらえたら嬉しいです",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 49.019999999999996,
+      "end": 50.68,
+      "text": "またお聞きしますね",
+      "avg_logprob": -0.16727940986553827,
+      "no_speech_prob": 0.60498046875,
+      "text_raw": "またお聞きしますね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 50.68,
+      "end": 52.64,
+      "text": "それでは失礼します",
+      "avg_logprob": -0.16727940986553827,
+      "no_speech_prob": 0.60498046875,
+      "text_raw": "それでは失礼します",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

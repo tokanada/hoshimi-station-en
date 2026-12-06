@@ -1,0 +1,68 @@
+{
+  "telephone_id": "tel-message-story-aoi-002-001",
+  "character_id": "char-aoi",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-aoi-002-001",
+  "audio_sha256": "3aa16ab5e50a29b96bec120d26dc775a2e9adc846ebcd53ea47f01352057c41d",
+  "model": "faster-whisper/large-v3",
+  "duration": 30.15375,
+  "processing_seconds": 1.39,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.5600000000000005,
+      "text": "やあやあ、なんかさ、僕のダンスがリズノワの輪を乱しているんじゃないかってネット記事があったんだ。",
+      "avg_logprob": -0.10368749904632568,
+      "no_speech_prob": 0.05413818359375,
+      "proofread_note": "Refers to the LizNoir unit, written as リズの輪",
+      "text_raw": "やあやあ、なんかさ、僕のダンスがリズの輪の輪を乱しているんじゃないかってネット記事があったんだ。",
+      "flags": []
+    },
+    {
+      "start": 9.3,
+      "end": 13.56,
+      "text": "僕は気にしてないんだけど、愛と心が怒ってるんだよね。",
+      "avg_logprob": -0.10368749904632568,
+      "no_speech_prob": 0.05413818359375,
+      "proofread_note": "起こってる is homophone of 怒ってる (angry); idiom is 'おこ'",
+      "text_raw": "僕は気にしてないんだけど、愛と心が起こってるんだよね。",
+      "flags": []
+    },
+    {
+      "start": 14.620000000000001,
+      "end": 21.2,
+      "text": "リオと一緒に今は落ち着かせてるけど、なかなかあの二人も導火線が短いからさ。",
+      "avg_logprob": -0.10368749904632568,
+      "no_speech_prob": 0.05413818359375,
+      "text_raw": "リオと一緒に今は落ち着かせてるけど、なかなかあの二人も導火線が短いからさ。",
+      "flags": []
+    },
+    {
+      "start": 22.66,
+      "end": 27.240000000000002,
+      "text": "もし大爆発しそうだったら、君も水をぶっかけてほしいな。",
+      "avg_logprob": -0.10368749904632568,
+      "no_speech_prob": 0.05413818359375,
+      "text_raw": "もし大爆発しそうだったら、君も水をぶっかけてほしいな。",
+      "flags": []
+    },
+    {
+      "start": 27.240000000000002,
+      "end": 29.3,
+      "text": "よろしくね",
+      "avg_logprob": -0.4322916666666667,
+      "no_speech_prob": 0.0247650146484375,
+      "text_raw": "よろしくね",
+      "flags": []
+    },
+    {
+      "start": 29.3,
+      "end": 30.080000000000002,
+      "text": "じゃあね",
+      "avg_logprob": -0.4322916666666667,
+      "no_speech_prob": 0.0247650146484375,
+      "text_raw": "じゃあね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

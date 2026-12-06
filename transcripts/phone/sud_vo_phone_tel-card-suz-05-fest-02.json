@@ -1,0 +1,114 @@
+{
+  "telephone_id": "tel-card-suz-05-fest-02",
+  "character_id": "char-suz",
+  "audio_clip_name": "sud_vo_phone_tel-card-suz-05-fest-02",
+  "audio_sha256": "340f57cd7e5caa49bd14ba5a7d4ecf0910990b93bdc5fb89ae49f25cfffbd465",
+  "model": "faster-whisper/large-v3",
+  "duration": 53.9309375,
+  "processing_seconds": 5.08,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.54,
+      "text": "もしもし、マネージャー?この間、フランさんにセンターとしての心得を聞いたんですが、",
+      "avg_logprob": -0.12355769207844368,
+      "no_speech_prob": 0.1458740234375,
+      "text_raw": "もしもし、マネージャー?この間、フランさんにセンターとしての心得を聞いたんですが、",
+      "flags": []
+    },
+    {
+      "start": 7.6000000000000005,
+      "end": 13.66,
+      "text": "スズと私じゃ身長もスタイルも違いすぎて参考にならないわよ、と言われてしまって、",
+      "avg_logprob": -0.12355769207844368,
+      "no_speech_prob": 0.1458740234375,
+      "text_raw": "スズと私じゃ身長もスタイルも違いすぎて参考にならないわよ、と言われてしまって、",
+      "flags": []
+    },
+    {
+      "start": 14.72,
+      "end": 20.72,
+      "text": "仕方がないので何かヒントがないかと、こっそりフランさんを尾行いたしましたの。",
+      "avg_logprob": -0.12355769207844368,
+      "no_speech_prob": 0.1458740234375,
+      "text_raw": "仕方がないので何かヒントがないかと、こっそりフランさんを尾行いたしましたの。",
+      "flags": []
+    },
+    {
+      "start": 21.56,
+      "end": 26.34,
+      "text": "そうしたら、激安スーパーでもやしを買い込んでいました。",
+      "avg_logprob": -0.12355769207844368,
+      "no_speech_prob": 0.1458740234375,
+      "text_raw": "そうしたら、激安スーパーでもやしを買い込んでいました。",
+      "flags": []
+    },
+    {
+      "start": 26.34,
+      "end": 31.44,
+      "text": "あのもやしに何かセンターのヒントが隠されているんでしょうか",
+      "avg_logprob": -0.15507075654448205,
+      "no_speech_prob": 0.7451171875,
+      "text_raw": "あのもやしに何かセンターのヒントが隠されているんでしょうか",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 31.44,
+      "end": 38.78,
+      "text": "え?好き嫌いせず野菜を食べるのが大事なのかも",
+      "avg_logprob": -0.15507075654448205,
+      "no_speech_prob": 0.7451171875,
+      "text_raw": "え?好き嫌いせず野菜を食べるのが大事なのかも",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 38.78,
+      "end": 43.36,
+      "text": "わ、私だってちゃんと食べてますわよ",
+      "avg_logprob": -0.15507075654448205,
+      "no_speech_prob": 0.7451171875,
+      "text_raw": "わ、私だってちゃんと食べてますわよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 43.36,
+      "end": 46.9,
+      "text": "まあ答えはわかりませんでしたが",
+      "avg_logprob": -0.15507075654448205,
+      "no_speech_prob": 0.7451171875,
+      "text_raw": "まあ答えはわかりませんでしたが",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 46.9,
+      "end": 50.980000000000004,
+      "text": "引き続き絶対的センターの座を狙っていきますわよ",
+      "avg_logprob": -0.15507075654448205,
+      "no_speech_prob": 0.7451171875,
+      "text_raw": "引き続き絶対的センターの座を狙っていきますわよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 50.980000000000004,
+      "end": 53.72,
+      "text": "それでは失礼いたします",
+      "avg_logprob": -0.15507075654448205,
+      "no_speech_prob": 0.7451171875,
+      "text_raw": "それでは失礼いたします",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

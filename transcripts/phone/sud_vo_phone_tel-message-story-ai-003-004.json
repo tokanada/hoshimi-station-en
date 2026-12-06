@@ -1,0 +1,58 @@
+{
+  "telephone_id": "tel-message-story-ai-003-004",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-ai-003-004",
+  "audio_sha256": "2cd0e83b2e3b9eda20beee0dd63e8ef556b369d9179a9b3f97123511c2db0a56",
+  "model": "faster-whisper/large-v3",
+  "duration": 35.45,
+  "processing_seconds": 1.7,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.640000000000001,
+      "text": "もしもしもし?お話しした通り、えっと、私らしい距離感でファンの方と接しました。",
+      "avg_logprob": -0.10931396816158667,
+      "no_speech_prob": 0.2012939453125,
+      "text_raw": "もしもしもし?お話しした通り、えっと、私らしい距離感でファンの方と接しました。",
+      "flags": []
+    },
+    {
+      "start": 7.78,
+      "end": 14.38,
+      "text": "あ、でも、ちゃんとこころの成分を一つまみ取り入れてみたら、親しみやすさが増したって言われたんです。",
+      "avg_logprob": -0.10931396816158667,
+      "no_speech_prob": 0.2012939453125,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "あ、でも、ちゃんとココロの成分を一つまみ取り入れてみたら、親しみやすさが増したって言われたんです。",
+      "flags": []
+    },
+    {
+      "start": 14.38,
+      "end": 23.98,
+      "text": "え、やっぱり何事もバランスですよね。ラーメンも胡椒一振り、ニンニク一つまみで味のパンチが変わりますし。",
+      "avg_logprob": -0.10931396816158667,
+      "no_speech_prob": 0.2012939453125,
+      "text_raw": "え、やっぱり何事もバランスですよね。ラーメンも胡椒一振り、ニンニク一つまみで味のパンチが変わりますし。",
+      "flags": []
+    },
+    {
+      "start": 23.98,
+      "end": 31.580000000000002,
+      "text": "違いますか?私的にはすっごく腑に落ちたんだけどな",
+      "avg_logprob": -0.16631155303030304,
+      "no_speech_prob": 0.13427734375,
+      "text_raw": "違いますか?私的にはすっごく腑に落ちたんだけどな",
+      "flags": []
+    },
+    {
+      "start": 31.580000000000002,
+      "end": 35.16,
+      "text": "ではこれからも頑張ります",
+      "avg_logprob": -0.16631155303030304,
+      "no_speech_prob": 0.13427734375,
+      "text_raw": "ではこれからも頑張ります",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

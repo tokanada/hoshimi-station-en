@@ -1,0 +1,143 @@
+{
+  "telephone_id": "tel-hbd-ai-26-0209",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-ai-26-0209",
+  "audio_sha256": "de5e952139460f0710057b58fd16863c9c444d7aad65567af02e72bd814bf496",
+  "model": "faster-whisper/large-v3",
+  "duration": 50.54275,
+  "processing_seconds": 4.39,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.84,
+      "text": "もしもし、マネージャーさん。さっき思いついたんですが、お仕事でお世話になったダンク岡本さんをリズノワのライブに招待できないでしょうか。",
+      "avg_logprob": -0.16429455268501056,
+      "no_speech_prob": 0.2139892578125,
+      "proofread_note": "Wrestler name is ダンク岡本 (high); group is LizNoir (リズノワ), リズノア is not a known form",
+      "text_raw": "もしもし、マネージャーさん。さっき思いついたんですが、お仕事でお世話になったタンク岡本さんをリズノアのライブに招待できないでしょうか。",
+      "flags": []
+    },
+    {
+      "start": 10.84,
+      "end": 15.02,
+      "text": "アイドル小宮山愛の姿を一番近くで見てもらおうと思って。",
+      "avg_logprob": -0.16429455268501056,
+      "no_speech_prob": 0.2139892578125,
+      "text_raw": "アイドル小宮山愛の姿を一番近くで見てもらおうと思って。",
+      "flags": []
+    },
+    {
+      "start": 16.32,
+      "end": 19.7,
+      "text": "え?どうせならゲスト出演を脱信?",
+      "avg_logprob": -0.16429455268501056,
+      "no_speech_prob": 0.2139892578125,
+      "proofread_note": "脱信 does not fit; the intended word is unclear",
+      "text_raw": "え?どうせならゲスト出演を脱信?",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 19.7,
+      "end": 23.919999999999998,
+      "text": "それすっごくいいと思います",
+      "avg_logprob": -0.14989406994338764,
+      "no_speech_prob": 0.6572265625,
+      "text_raw": "それすっごくいいと思います",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 23.919999999999998,
+      "end": 27.34,
+      "text": "会場が盛り上がること間違いなしですし",
+      "avg_logprob": -0.14989406994338764,
+      "no_speech_prob": 0.6572265625,
+      "text_raw": "会場が盛り上がること間違いなしですし",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 27.34,
+      "end": 32.86,
+      "text": "リオさんや葵さんこころにもお世話になった人をちゃんと紹介できますから",
+      "avg_logprob": -0.14989406994338764,
+      "no_speech_prob": 0.6572265625,
+      "proofread_note": "心 here is the idol 赤崎こころ (hiragana); LOWCONF line",
+      "text_raw": "リオさんや葵さん心にもお世話になった人をちゃんと紹介できますから",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 32.86,
+      "end": 37.08,
+      "text": "うんその方向で進めてもらえると嬉しいです",
+      "avg_logprob": -0.14989406994338764,
+      "no_speech_prob": 0.6572265625,
+      "text_raw": "うんその方向で進めてもらえると嬉しいです",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.08,
+      "end": 39.980000000000004,
+      "text": "ありがとうございますマネージャーさん",
+      "avg_logprob": -0.14989406994338764,
+      "no_speech_prob": 0.6572265625,
+      "text_raw": "ありがとうございますマネージャーさん",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 39.980000000000004,
+      "end": 42.64,
+      "text": "やっぱり相談して正解でした",
+      "avg_logprob": -0.14989406994338764,
+      "no_speech_prob": 0.6572265625,
+      "text_raw": "やっぱり相談して正解でした",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 43.56,
+      "end": 47.120000000000005,
+      "text": "これからも頼ってしまうことがたくさんあると思いますけど",
+      "avg_logprob": -0.14989406994338764,
+      "no_speech_prob": 0.6572265625,
+      "text_raw": "これからも頼ってしまうことがたくさんあると思いますけど",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 47.120000000000005,
+      "end": 49.3,
+      "text": "よろしくお願いしますね",
+      "avg_logprob": -0.14989406994338764,
+      "no_speech_prob": 0.6572265625,
+      "text_raw": "よろしくお願いしますね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 49.300000000000004,
+      "end": 50.14000000000001,
+      "text": "それでは",
+      "avg_logprob": -0.5253906100988388,
+      "no_speech_prob": 0.4208984375,
+      "text_raw": "それでは",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

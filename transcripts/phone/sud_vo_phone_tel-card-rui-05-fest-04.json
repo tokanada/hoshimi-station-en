@@ -1,0 +1,78 @@
+{
+  "telephone_id": "tel-card-rui-05-fest-04",
+  "character_id": "char-rui",
+  "audio_clip_name": "sud_vo_phone_tel-card-rui-05-fest-04",
+  "audio_sha256": "2dc6cd74fad41fb8f317ee9b7af25086268f35a23892cd6af12db98f6f8bedd0",
+  "model": "faster-whisper/large-v3",
+  "duration": 53.9660625,
+  "processing_seconds": 4.48,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.6,
+      "text": "もしもし、急にすみません。さっきまでのメッセのことで、どうしても気になって。",
+      "avg_logprob": -0.1168870203770124,
+      "no_speech_prob": 0.11260986328125,
+      "text_raw": "もしもし、急にすみません。さっきまでのメッセのことで、どうしても気になって。",
+      "flags": []
+    },
+    {
+      "start": 8.6,
+      "end": 20.84,
+      "text": "キスについて、大切な儀式というわけじゃないって認識されてるってことだと思うんですけど、もしかして、経験が終わりなんですか?",
+      "avg_logprob": -0.1168870203770124,
+      "no_speech_prob": 0.11260986328125,
+      "proofread_note": "'経験が終わり' does not read naturally; the intended wording (likely 経験がない/あるのか) cannot be determined from the text alone, so check the audio",
+      "text_raw": "キスについて、大切な儀式というわけじゃないって認識されてるってことだと思うんですけど、もしかして、経験が終わりなんですか?",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 20.84,
+      "end": 26.8,
+      "text": "じゃないと、儀式じゃないかどうかを正確に判断できないですよね。",
+      "avg_logprob": -0.1168870203770124,
+      "no_speech_prob": 0.11260986328125,
+      "text_raw": "じゃないと、儀式じゃないかどうかを正確に判断できないですよね。",
+      "flags": []
+    },
+    {
+      "start": 26.8,
+      "end": 34.6,
+      "text": "い、いえ、別にマネージャーさんがキス経験者かどうかは気にしていなくて、いえ、気にはなりますけど。",
+      "avg_logprob": -0.09830216734897433,
+      "no_speech_prob": 0.097900390625,
+      "text_raw": "い、いえ、別にマネージャーさんがキス経験者かどうかは気にしていなくて、いえ、気にはなりますけど。",
+      "flags": []
+    },
+    {
+      "start": 35.94,
+      "end": 43.8,
+      "text": "とにかく、どういう基準で、キスは大切な儀式ではないという結論に至ったのか、理由を聞いてもいいですか?",
+      "avg_logprob": -0.09830216734897433,
+      "no_speech_prob": 0.097900390625,
+      "text_raw": "とにかく、どういう基準で、キスは大切な儀式ではないという結論に至ったのか、理由を聞いてもいいですか?",
+      "flags": []
+    },
+    {
+      "start": 45.019999999999996,
+      "end": 52.120000000000005,
+      "text": "言葉で説明が難しければ、文章でもいいです。作詞の参考にしたいので、よろしくお願いします。",
+      "avg_logprob": -0.09830216734897433,
+      "no_speech_prob": 0.097900390625,
+      "text_raw": "言葉で説明が難しければ、文章でもいいです。作詞の参考にしたいので、よろしくお願いします。",
+      "flags": []
+    },
+    {
+      "start": 53.3,
+      "end": 53.64,
+      "text": "それでは。",
+      "avg_logprob": -0.09830216734897433,
+      "no_speech_prob": 0.097900390625,
+      "text_raw": "それでは。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

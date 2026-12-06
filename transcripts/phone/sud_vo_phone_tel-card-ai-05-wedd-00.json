@@ -1,0 +1,114 @@
+{
+  "telephone_id": "tel-card-ai-05-wedd-00",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-card-ai-05-wedd-00",
+  "audio_sha256": "306b1685a94595ea9c15ea918e0483fdc1cb0571a0fb443a213d58f09f2bac05",
+  "model": "faster-whisper/large-v3",
+  "duration": 50.924,
+  "processing_seconds": 4.12,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0200000000000005,
+      "text": "もしもしえーとすみませんこの後うちのラーメン屋に来てもらえませんか",
+      "avg_logprob": -0.15396635303130515,
+      "no_speech_prob": 0.391357421875,
+      "text_raw": "もしもしえーとすみませんこの後うちのラーメン屋に来てもらえませんか",
+      "flags": []
+    },
+    {
+      "start": 6.0200000000000005,
+      "end": 10.96,
+      "text": "この間私がドレスを着て撮った晩成写真あるじゃないですか",
+      "avg_logprob": -0.15396635303130515,
+      "no_speech_prob": 0.391357421875,
+      "proofread_note": "晩成 does not fit; the intended word (possibly 挙式/婚礼) is unclear",
+      "text_raw": "この間私がドレスを着て撮った晩成写真あるじゃないですか",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 10.96,
+      "end": 15.040000000000001,
+      "text": "あれをお父さんが見てもう大変で",
+      "avg_logprob": -0.15396635303130515,
+      "no_speech_prob": 0.391357421875,
+      "text_raw": "あれをお父さんが見てもう大変で",
+      "flags": []
+    },
+    {
+      "start": 15.040000000000001,
+      "end": 20.14,
+      "text": "この男はマネージャーさんだったな結婚する気なのかってカンカンで",
+      "avg_logprob": -0.15396635303130515,
+      "no_speech_prob": 0.391357421875,
+      "text_raw": "この男はマネージャーさんだったな結婚する気なのかってカンカンで",
+      "flags": []
+    },
+    {
+      "start": 20.14,
+      "end": 24.18,
+      "text": "全然私の話を聞いてくれないんですよ",
+      "avg_logprob": -0.15396635303130515,
+      "no_speech_prob": 0.391357421875,
+      "text_raw": "全然私の話を聞いてくれないんですよ",
+      "flags": []
+    },
+    {
+      "start": 24.18,
+      "end": 28.12,
+      "text": "だから一緒にお父さんに説明してもらえませんか",
+      "avg_logprob": -0.15396635303130515,
+      "no_speech_prob": 0.391357421875,
+      "text_raw": "だから一緒にお父さんに説明してもらえませんか",
+      "flags": []
+    },
+    {
+      "start": 28.12,
+      "end": 32.26,
+      "text": "えお父さんに殴られるかもしれない",
+      "avg_logprob": -0.12721835831065237,
+      "no_speech_prob": 0.5068359375,
+      "text_raw": "えお父さんに殴られるかもしれない",
+      "flags": []
+    },
+    {
+      "start": 32.26,
+      "end": 36.88,
+      "text": "うちのお父さんはさすがにそんなことしませんよ",
+      "avg_logprob": -0.12721835831065237,
+      "no_speech_prob": 0.5068359375,
+      "text_raw": "うちのお父さんはさすがにそんなことしませんよ",
+      "flags": []
+    },
+    {
+      "start": 36.88,
+      "end": 41.06,
+      "text": "それに代わりに許してもらえるかもしれませんよ結婚",
+      "avg_logprob": -0.12721835831065237,
+      "no_speech_prob": 0.5068359375,
+      "text_raw": "それに代わりに許してもらえるかもしれませんよ結婚",
+      "flags": []
+    },
+    {
+      "start": 41.06,
+      "end": 45.18,
+      "text": "って違いました結婚はしないんでした",
+      "avg_logprob": -0.12721835831065237,
+      "no_speech_prob": 0.5068359375,
+      "text_raw": "って違いました結婚はしないんでした",
+      "flags": []
+    },
+    {
+      "start": 45.18,
+      "end": 50.260000000000005,
+      "text": "とにかく私を助けてください待ってますから",
+      "avg_logprob": -0.12721835831065237,
+      "no_speech_prob": 0.5068359375,
+      "text_raw": "とにかく私を助けてください待ってますから",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

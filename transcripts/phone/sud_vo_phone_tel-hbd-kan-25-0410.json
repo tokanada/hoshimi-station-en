@@ -1,0 +1,148 @@
+{
+  "telephone_id": "tel-hbd-kan-25-0410",
+  "character_id": "char-kan",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-kan-25-0410",
+  "audio_sha256": "75c9c1f0495a223d101098477629562fd9b06b4fd1d36853a28f1460691231b4",
+  "model": "faster-whisper/large-v3",
+  "duration": 50.6726875,
+  "processing_seconds": 4.09,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "もしもーし。お礼の電話だと思った?",
+      "avg_logprob": -0.19453721647044175,
+      "no_speech_prob": 0.129150390625,
+      "text_raw": "もしもーし。お礼の電話だと思った?",
+      "flags": []
+    },
+    {
+      "start": 4.0,
+      "end": 7.16,
+      "text": "はい、残念でした。そんなわけないじゃん。",
+      "avg_logprob": -0.19453721647044175,
+      "no_speech_prob": 0.129150390625,
+      "text_raw": "はい、残念でした。そんなわけないじゃん。",
+      "flags": []
+    },
+    {
+      "start": 8.74,
+      "end": 11.98,
+      "text": "でさ、今日のカナのSNS見た?",
+      "avg_logprob": -0.19453721647044175,
+      "no_speech_prob": 0.129150390625,
+      "text_raw": "でさ、今日のカナのSNS見た?",
+      "flags": []
+    },
+    {
+      "start": 13.08,
+      "end": 14.06,
+      "text": "まだ見てない?",
+      "avg_logprob": -0.19453721647044175,
+      "no_speech_prob": 0.129150390625,
+      "text_raw": "まだ見てない?",
+      "flags": []
+    },
+    {
+      "start": 14.700000000000001,
+      "end": 17.26,
+      "text": "見ろよ!お前の担当アイドルだろ!",
+      "avg_logprob": -0.19453721647044175,
+      "no_speech_prob": 0.129150390625,
+      "proofread_note": "いろよ should be 見ろよ (look at the SNS post)",
+      "text_raw": "いろよ!お前の担当アイドルだろ!",
+      "flags": []
+    },
+    {
+      "start": 18.72,
+      "end": 22.94,
+      "text": "まあいいや。とにかくすごい数のお祝いコメント来てて。",
+      "avg_logprob": -0.19453721647044175,
+      "no_speech_prob": 0.129150390625,
+      "text_raw": "まあいいや。とにかくすごい数のお祝いコメント来てて。",
+      "flags": []
+    },
+    {
+      "start": 23.66,
+      "end": 28.94,
+      "text": "それで、明日事務所でお礼コメント動画とかSNS向けにたくさん撮りたいから。",
+      "avg_logprob": -0.19453721647044175,
+      "no_speech_prob": 0.129150390625,
+      "text_raw": "それで、明日事務所でお礼コメント動画とかSNS向けにたくさん撮りたいから。",
+      "flags": []
+    },
+    {
+      "start": 28.94,
+      "end": 32.120000000000005,
+      "text": "アシスタントとしてちょっと付き合ってよ",
+      "avg_logprob": -0.28741775374663503,
+      "no_speech_prob": 0.103515625,
+      "text_raw": "アシスタントとしてちょっと付き合ってよ",
+      "flags": []
+    },
+    {
+      "start": 32.120000000000005,
+      "end": 34.68,
+      "text": "は?",
+      "avg_logprob": -0.28741775374663503,
+      "no_speech_prob": 0.103515625,
+      "text_raw": "は?",
+      "flags": []
+    },
+    {
+      "start": 36.34,
+      "end": 38.2,
+      "text": "何感動してんの",
+      "avg_logprob": -0.28741775374663503,
+      "no_speech_prob": 0.103515625,
+      "text_raw": "何感動してんの",
+      "flags": []
+    },
+    {
+      "start": 38.2,
+      "end": 41.32,
+      "text": "カナのプロ意識に驚いた?",
+      "avg_logprob": -0.28741775374663503,
+      "no_speech_prob": 0.103515625,
+      "text_raw": "カナのプロ意識に驚いた?",
+      "flags": []
+    },
+    {
+      "start": 42.14,
+      "end": 43.8,
+      "text": "意味わかんないんですけど",
+      "avg_logprob": -0.28741775374663503,
+      "no_speech_prob": 0.103515625,
+      "text_raw": "意味わかんないんですけど",
+      "flags": []
+    },
+    {
+      "start": 43.8,
+      "end": 47.540000000000006,
+      "text": "とにかくそういうことだから",
+      "avg_logprob": -0.28741775374663503,
+      "no_speech_prob": 0.103515625,
+      "text_raw": "とにかくそういうことだから",
+      "flags": []
+    },
+    {
+      "start": 47.540000000000006,
+      "end": 49.78,
+      "text": "明日はカナに付き合えよ",
+      "avg_logprob": -0.28741775374663503,
+      "no_speech_prob": 0.103515625,
+      "text_raw": "明日はカナに付き合えよ",
+      "flags": []
+    },
+    {
+      "start": 49.78,
+      "end": 50.34,
+      "text": "以上",
+      "avg_logprob": -0.28741775374663503,
+      "no_speech_prob": 0.103515625,
+      "text_raw": "以上",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

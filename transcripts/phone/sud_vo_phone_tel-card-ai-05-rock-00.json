@@ -1,0 +1,110 @@
+{
+  "telephone_id": "tel-card-ai-05-rock-00",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-card-ai-05-rock-00",
+  "audio_sha256": "30e6705671cc40af93cb2e198c7c94976248d8f46b6e1808ef3879bd24c40cda",
+  "model": "faster-whisper/large-v3",
+  "duration": 45.2438125,
+  "processing_seconds": 4.28,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.46,
+      "text": "あ、マネージャーさん、お疲れ様です!",
+      "avg_logprob": -0.1465725867978988,
+      "no_speech_prob": 0.1865234375,
+      "text_raw": "あ、マネージャーさん、お疲れ様です!",
+      "flags": []
+    },
+    {
+      "start": 3.18,
+      "end": 8.76,
+      "text": "実はウェブ番組のスタッフさんが、アピールタイムの時に何枚か写真を撮ってくれてたんです!",
+      "avg_logprob": -0.1465725867978988,
+      "no_speech_prob": 0.1865234375,
+      "text_raw": "実はウェブ番組のスタッフさんが、アピールタイムの時に何枚か写真を撮ってくれてたんです!",
+      "flags": []
+    },
+    {
+      "start": 9.58,
+      "end": 13.14,
+      "text": "データでいただいたんですけど、リオさんに見てもらったら、",
+      "avg_logprob": -0.1465725867978988,
+      "no_speech_prob": 0.1865234375,
+      "text_raw": "データでいただいたんですけど、リオさんに見てもらったら、",
+      "flags": []
+    },
+    {
+      "start": 13.84,
+      "end": 16.5,
+      "text": "いい表情ね、って褒めてもらえて!",
+      "avg_logprob": -0.1465725867978988,
+      "no_speech_prob": 0.1865234375,
+      "text_raw": "いい表情ね、って褒めてもらえて!",
+      "flags": []
+    },
+    {
+      "start": 17.36,
+      "end": 20.2,
+      "text": "良ければ今度、マネージャーさんにもお送りしますね!",
+      "avg_logprob": -0.1465725867978988,
+      "no_speech_prob": 0.1865234375,
+      "text_raw": "良ければ今度、マネージャーさんにもお送りしますね!",
+      "flags": []
+    },
+    {
+      "start": 20.2,
+      "end": 22.82,
+      "text": "え?私の写真を見てもらいたいです!",
+      "avg_logprob": -0.1465725867978988,
+      "no_speech_prob": 0.1865234375,
+      "proofread_note": "融資 is likely a mishearing of 写真 (photos)",
+      "text_raw": "え?私の融資を見てもらいたいです!",
+      "flags": []
+    },
+    {
+      "start": 24.18,
+      "end": 27.88,
+      "text": "え?もうスタッフさんからもらってる?",
+      "avg_logprob": -0.1465725867978988,
+      "no_speech_prob": 0.1865234375,
+      "text_raw": "え?もうスタッフさんからもらってる?",
+      "flags": []
+    },
+    {
+      "start": 27.88,
+      "end": 35.98,
+      "text": "あのもしかして大あくびしてるのとかロケ弁どか食いしてる写真とかももらってたりしますか",
+      "avg_logprob": -0.20110887313081371,
+      "no_speech_prob": 0.6083984375,
+      "proofread_note": "ロケメン is a mishearing of ロケ弁 (location bento)",
+      "text_raw": "あのもしかして大あくびしてるのとかロケメンどか食いしてる写真とかももらってたりしますか",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 35.98,
+      "end": 41.14,
+      "text": "だめです消してください今度厳選して送り直しますから",
+      "avg_logprob": -0.20110887313081371,
+      "no_speech_prob": 0.6083984375,
+      "text_raw": "だめです消してください今度厳選して送り直しますから",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 41.14,
+      "end": 44.8,
+      "text": "よろしくお願いしますねそれでは",
+      "avg_logprob": -0.20110887313081371,
+      "no_speech_prob": 0.6083984375,
+      "text_raw": "よろしくお願いしますねそれでは",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

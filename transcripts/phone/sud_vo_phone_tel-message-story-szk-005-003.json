@@ -1,0 +1,193 @@
+{
+  "telephone_id": "tel-message-story-szk-005-003",
+  "character_id": "char-szk",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-szk-005-003",
+  "audio_sha256": "d731bfd4697ceb094180eadd2457db23d7441603a5af9121d36adf10280745dd",
+  "model": "faster-whisper/large-v3",
+  "duration": 61.04,
+  "processing_seconds": 4.94,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "マネージャー、お疲れ様です。",
+      "avg_logprob": -0.15111825396032894,
+      "no_speech_prob": 0.0144805908203125,
+      "text_raw": "マネージャー、お疲れ様です。",
+      "flags": []
+    },
+    {
+      "start": 4.08,
+      "end": 7.62,
+      "text": "今、現場近くの釣り堀に来てます。",
+      "avg_logprob": -0.15111825396032894,
+      "no_speech_prob": 0.0144805908203125,
+      "text_raw": "今、現場近くの釣り堀に来てます。",
+      "flags": []
+    },
+    {
+      "start": 9.120000000000001,
+      "end": 12.200000000000001,
+      "text": "お仕事の時間まで釣りの修行じゃ。",
+      "avg_logprob": -0.15111825396032894,
+      "no_speech_prob": 0.0144805908203125,
+      "text_raw": "お仕事の時間まで釣りの修行じゃ。",
+      "flags": []
+    },
+    {
+      "start": 13.540000000000001,
+      "end": 18.14,
+      "text": "海釣りが多いから、淡水魚を釣るの、いい練習になる。",
+      "avg_logprob": -0.15111825396032894,
+      "no_speech_prob": 0.0144805908203125,
+      "text_raw": "海釣りが多いから、淡水魚を釣るの、いい練習になる。",
+      "flags": []
+    },
+    {
+      "start": 19.72,
+      "end": 24.38,
+      "text": "あ、でも、そろそろ終わりにした方がいいかな。",
+      "avg_logprob": -0.15111825396032894,
+      "no_speech_prob": 0.0144805908203125,
+      "text_raw": "あ、でも、そろそろ終わりにした方がいいかな。",
+      "flags": []
+    },
+    {
+      "start": 24.38,
+      "end": 28.08,
+      "text": "エリがギリギリになってもいけない",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "エリがギリギリになってもいけない",
+      "flags": []
+    },
+    {
+      "start": 28.08,
+      "end": 29.759999999999998,
+      "text": "余裕を持って",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "余裕を持って",
+      "flags": []
+    },
+    {
+      "start": 29.759999999999998,
+      "end": 31.02,
+      "text": "あ",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "あ",
+      "flags": []
+    },
+    {
+      "start": 31.02,
+      "end": 35.1,
+      "text": "話してる間に魚かかっちゃった",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "話してる間に魚かかっちゃった",
+      "flags": []
+    },
+    {
+      "start": 35.1,
+      "end": 37.08,
+      "text": "えっとごめんなさい",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "えっとごめんなさい",
+      "flags": []
+    },
+    {
+      "start": 37.08,
+      "end": 38.6,
+      "text": "一度電話を",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "一度電話を",
+      "flags": []
+    },
+    {
+      "start": 38.6,
+      "end": 39.739999999999995,
+      "text": "切れない",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "切れない",
+      "flags": []
+    },
+    {
+      "start": 39.739999999999995,
+      "end": 41.82,
+      "text": "片手塞がってるんだった",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "片手塞がってるんだった",
+      "flags": []
+    },
+    {
+      "start": 41.82,
+      "end": 44.64,
+      "text": "そう言ってるしどうしよう",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "そう言ってるしどうしよう",
+      "flags": []
+    },
+    {
+      "start": 44.64,
+      "end": 46.66,
+      "text": "だ、大丈夫",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "だ、大丈夫",
+      "flags": []
+    },
+    {
+      "start": 46.66,
+      "end": 48.68,
+      "text": "釣り番組に出るなら",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "釣り番組に出るなら",
+      "flags": []
+    },
+    {
+      "start": 48.68,
+      "end": 50.3,
+      "text": "これくらいのハプニング",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "これくらいのハプニング",
+      "flags": []
+    },
+    {
+      "start": 50.3,
+      "end": 52.0,
+      "text": "対処できないと",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "対処できないと",
+      "flags": []
+    },
+    {
+      "start": 52.0,
+      "end": 53.980000000000004,
+      "text": "う、む",
+      "avg_logprob": -0.21888130903244019,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "う、む",
+      "flags": []
+    },
+    {
+      "start": 54.38,
+      "end": 61.02,
+      "text": "無理かも、マネージャー、ヘルプ",
+      "avg_logprob": -0.46640625447034834,
+      "no_speech_prob": 0.0672607421875,
+      "proofread_note": "ヘルブー should be ヘルプ (help)",
+      "text_raw": "無理かも、マネージャー、ヘルブー",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

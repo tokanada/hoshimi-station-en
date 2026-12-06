@@ -1,0 +1,89 @@
+{
+  "telephone_id": "tel-message-story-ngs-004-002",
+  "character_id": "char-ngs",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-ngs-004-002",
+  "audio_sha256": "d8afc60c0c5add20b3285e8a3bf657f47144b6409ff53076120bd214de1c4797",
+  "model": "faster-whisper/large-v3",
+  "duration": 56.07675,
+  "processing_seconds": 2.67,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.24,
+      "text": "あ、お疲れ様です。では早速、私のおすすめの小説をご紹介しますね。",
+      "avg_logprob": -0.12734375533958275,
+      "no_speech_prob": 0.2064208984375,
+      "text_raw": "あ、お疲れ様です。では早速、私のおすすめの小説をご紹介しますね。",
+      "flags": []
+    },
+    {
+      "start": 7.3,
+      "end": 11.84,
+      "text": "恋愛小説なんですけど、ヒロインがすごくかっこいいんですよ。",
+      "avg_logprob": -0.12734375533958275,
+      "no_speech_prob": 0.2064208984375,
+      "text_raw": "恋愛小説なんですけど、ヒロインがすごくかっこいいんですよ。",
+      "flags": []
+    },
+    {
+      "start": 13.02,
+      "end": 19.52,
+      "text": "レオさんみたいな感じかな。相手役は、葵さんみたいにクールなキャラで、",
+      "avg_logprob": -0.12734375533958275,
+      "no_speech_prob": 0.2064208984375,
+      "text_raw": "レオさんみたいな感じかな。相手役は、葵さんみたいにクールなキャラで、",
+      "flags": []
+    },
+    {
+      "start": 20.54,
+      "end": 25.36,
+      "text": "最初は仲が悪いんですけど、互いに惹かれていってラブラブになるんです。",
+      "avg_logprob": -0.12734375533958275,
+      "no_speech_prob": 0.2064208984375,
+      "text_raw": "最初は仲が悪いんですけど、互いに惹かれていってラブラブになるんです。",
+      "flags": []
+    },
+    {
+      "start": 25.36,
+      "end": 39.4,
+      "text": "リオさんの方、普段はツンツンしてるけど、二人きりになると葵さんに甘えちゃったりして、ギャップが可愛すぎるんですよね。初めてのキスなんてドキドキでした。",
+      "avg_logprob": -0.15389554141318962,
+      "no_speech_prob": 0.83642578125,
+      "proofread_note": "ギャップ (gap, contrast) is meant; キャップ is a garble",
+      "text_raw": "リオさんの方、普段はツンツンしてるけど、二人きりになると葵さんに甘えちゃったりして、キャップが可愛すぎるんですよね。初めてのキスなんてドキドキでした。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 40.92,
+      "end": 43.44,
+      "text": "え?何の話って?",
+      "avg_logprob": -0.15389554141318962,
+      "no_speech_prob": 0.83642578125,
+      "text_raw": "え?何の話って?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 43.44,
+      "end": 53.42,
+      "text": "わあリオさん違います今のは例え話ですみませんマネージャーリオさんが聞いてたみたいで",
+      "avg_logprob": -0.18489583155938558,
+      "no_speech_prob": 0.560546875,
+      "text_raw": "わあリオさん違います今のは例え話ですみませんマネージャーリオさんが聞いてたみたいで",
+      "flags": []
+    },
+    {
+      "start": 53.42,
+      "end": 55.92,
+      "text": "えっと説明してきます",
+      "avg_logprob": -0.18489583155938558,
+      "no_speech_prob": 0.560546875,
+      "text_raw": "えっと説明してきます",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

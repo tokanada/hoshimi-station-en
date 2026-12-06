@@ -1,0 +1,66 @@
+{
+  "telephone_id": "tel-message-story-chs-002-001",
+  "character_id": "char-chs",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-chs-002-001",
+  "audio_sha256": "21e13aa21a7ab5c59d59c90fdd9bc97e212f186073f1d857ae5e8e2e28528380",
+  "model": "faster-whisper/large-v3",
+  "duration": 34.8433125,
+  "processing_seconds": 1.38,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.94,
+      "text": "もしもし、あ、あの、ごめんなさい。直接お伝えしたくて。",
+      "avg_logprob": -0.2024872514362238,
+      "no_speech_prob": 0.0582275390625,
+      "text_raw": "もしもし、あ、あの、ごめんなさい。直接お伝えしたくて。",
+      "flags": []
+    },
+    {
+      "start": 8.2,
+      "end": 12.36,
+      "text": "えっと、私、か、書くの遅くて。",
+      "avg_logprob": -0.2024872514362238,
+      "no_speech_prob": 0.0582275390625,
+      "text_raw": "えっと、私、か、書くの遅くて。",
+      "flags": []
+    },
+    {
+      "start": 13.3,
+      "end": 16.78,
+      "text": "それで書き上げた枚数がみんなより少なくて。",
+      "avg_logprob": -0.2024872514362238,
+      "no_speech_prob": 0.0582275390625,
+      "text_raw": "それで書き上げた枚数がみんなより少なくて。",
+      "flags": []
+    },
+    {
+      "start": 17.62,
+      "end": 21.78,
+      "text": "で、でもでも、なんとか締め切りには間に合わせます。",
+      "avg_logprob": -0.2024872514362238,
+      "no_speech_prob": 0.0582275390625,
+      "text_raw": "で、でもでも、なんとか締め切りには間に合わせます。",
+      "flags": []
+    },
+    {
+      "start": 21.78,
+      "end": 25.7,
+      "text": "はぁ、間に合うといいなぁ。",
+      "avg_logprob": -0.2024872514362238,
+      "no_speech_prob": 0.0582275390625,
+      "text_raw": "はぁ、間に合うといいなぁ。",
+      "flags": []
+    },
+    {
+      "start": 25.7,
+      "end": 34.76,
+      "text": "間に合う未来に向かってゴー!です、です、が、が、頑張りますから、それでは続けます",
+      "avg_logprob": -0.2653952205882353,
+      "no_speech_prob": 0.1904296875,
+      "text_raw": "間に合う未来に向かってゴー!です、です、が、が、頑張りますから、それでは続けます",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

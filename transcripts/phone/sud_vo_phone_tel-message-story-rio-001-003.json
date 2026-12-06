@@ -1,0 +1,57 @@
+{
+  "telephone_id": "tel-message-story-rio-001-003",
+  "character_id": "char-rio",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-rio-001-003",
+  "audio_sha256": "e049c73ae81f47aa12f97ffd593b7c57a3cbed36cdd3e50106d6a917431df6fe",
+  "model": "faster-whisper/large-v3",
+  "duration": 22.9411875,
+  "processing_seconds": 2.42,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.14,
+      "text": "もしもし、インタビューが掲載されたウェブマガジンを読んだわ。",
+      "avg_logprob": -0.12500000201047412,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "もしもし、インタビューが掲載されたウェブマガジンを読んだわ。",
+      "flags": []
+    },
+    {
+      "start": 5.32,
+      "end": 13.5,
+      "text": "どういう書き方になっているか気になったけれど、家庭的に寄せすぎないで、ちゃんとイメージが損なわれないように注意してくれたようね。",
+      "avg_logprob": -0.12500000201047412,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "どういう書き方になっているか気になったけれど、家庭的に寄せすぎないで、ちゃんとイメージが損なわれないように注意してくれたようね。",
+      "flags": []
+    },
+    {
+      "start": 14.92,
+      "end": 18.76,
+      "text": "とりあえず週刊誌は来なさそうで一安心、といったところかしら。",
+      "avg_logprob": -0.12500000201047412,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "とりあえず週刊誌は来なさそうで一安心、といったところかしら。",
+      "flags": []
+    },
+    {
+      "start": 20.16,
+      "end": 21.56,
+      "text": "記者の技量に感謝ね。",
+      "avg_logprob": -0.12500000201047412,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "記者の技量に感謝ね。",
+      "flags": []
+    },
+    {
+      "start": 22.52,
+      "end": 22.86,
+      "text": "じゃあね。",
+      "avg_logprob": -0.12500000201047412,
+      "no_speech_prob": 0.042633056640625,
+      "text_raw": "じゃあね。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

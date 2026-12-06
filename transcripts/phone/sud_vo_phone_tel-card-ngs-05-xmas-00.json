@@ -1,0 +1,165 @@
+{
+  "telephone_id": "tel-card-ngs-05-xmas-00",
+  "character_id": "char-ngs",
+  "audio_clip_name": "sud_vo_phone_tel-card-ngs-05-xmas-00",
+  "audio_sha256": "327a0d00dc3b152d81252c547652d521bd4dd233854b21a932c19f0cad17f376",
+  "model": "faster-whisper/large-v3",
+  "duration": 55.1343125,
+  "processing_seconds": 4.83,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.46,
+      "text": "もしもし、あ、私です。渚です。",
+      "avg_logprob": -0.15663110482983472,
+      "no_speech_prob": 0.2998046875,
+      "text_raw": "もしもし、あ、私です。渚です。",
+      "flags": []
+    },
+    {
+      "start": 4.32,
+      "end": 6.78,
+      "text": "この間の雑誌の取材のことなんですけど、",
+      "avg_logprob": -0.15663110482983472,
+      "no_speech_prob": 0.2998046875,
+      "text_raw": "この間の雑誌の取材のことなんですけど、",
+      "flags": []
+    },
+    {
+      "start": 7.94,
+      "end": 12.16,
+      "text": "そうです、私と一緒に手を繋いでもらったあの特集です。",
+      "avg_logprob": -0.15663110482983472,
+      "no_speech_prob": 0.2998046875,
+      "text_raw": "そうです、私と一緒に手を繋いでもらったあの特集です。",
+      "flags": []
+    },
+    {
+      "start": 13.4,
+      "end": 18.54,
+      "text": "みんなには、なんでもないんだよ、ただの仕事だよって説明したんですけど、",
+      "avg_logprob": -0.15663110482983472,
+      "no_speech_prob": 0.2998046875,
+      "text_raw": "みんなには、なんでもないんだよ、ただの仕事だよって説明したんですけど、",
+      "flags": []
+    },
+    {
+      "start": 19.48,
+      "end": 21.56,
+      "text": "なかなか納得してくれないんです。",
+      "avg_logprob": -0.15663110482983472,
+      "no_speech_prob": 0.2998046875,
+      "text_raw": "なかなか納得してくれないんです。",
+      "flags": []
+    },
+    {
+      "start": 23.04,
+      "end": 27.8,
+      "text": "その前に、私がマネージャーの手が意外と男らしいとか、",
+      "avg_logprob": -0.15663110482983472,
+      "no_speech_prob": 0.2998046875,
+      "text_raw": "その前に、私がマネージャーの手が意外と男らしいとか、",
+      "flags": []
+    },
+    {
+      "start": 27.8,
+      "end": 30.400000000000002,
+      "text": "勝手なこと言っちゃったせいかな",
+      "avg_logprob": -0.18487278761061948,
+      "no_speech_prob": 0.67138671875,
+      "text_raw": "勝手なこと言っちゃったせいかな",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 30.400000000000002,
+      "end": 33.28,
+      "text": "あ、あとですね",
+      "avg_logprob": -0.18487278761061948,
+      "no_speech_prob": 0.67138671875,
+      "text_raw": "あ、あとですね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 33.28,
+      "end": 37.18,
+      "text": "琴乃ちゃんは私だってああいうのやってみたかったって",
+      "avg_logprob": -0.18487278761061948,
+      "no_speech_prob": 0.67138671875,
+      "text_raw": "琴乃ちゃんは私だってああいうのやってみたかったって",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.18,
+      "end": 38.9,
+      "text": "ちょっと拗ねてるんですよ",
+      "avg_logprob": -0.18487278761061948,
+      "no_speech_prob": 0.67138671875,
+      "text_raw": "ちょっと拗ねてるんですよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 38.9,
+      "end": 42.88,
+      "text": "そんな琴乃ちゃんも可愛いんですけどね",
+      "avg_logprob": -0.18487278761061948,
+      "no_speech_prob": 0.67138671875,
+      "text_raw": "そんな琴乃ちゃんも可愛いんですけどね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 42.88,
+      "end": 47.88,
+      "text": "あ、喜んでる場合じゃないですよね",
+      "avg_logprob": -0.18487278761061948,
+      "no_speech_prob": 0.67138671875,
+      "text_raw": "あ、喜んでる場合じゃないですよね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 47.88,
+      "end": 51.42,
+      "text": "とにかくマネージャーからもみんなにフォローお願いします",
+      "avg_logprob": -0.18487278761061948,
+      "no_speech_prob": 0.67138671875,
+      "text_raw": "とにかくマネージャーからもみんなにフォローお願いします",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 51.42,
+      "end": 53.84,
+      "text": "調子に乗っちゃってごめんなさい",
+      "avg_logprob": -0.18487278761061948,
+      "no_speech_prob": 0.67138671875,
+      "text_raw": "調子に乗っちゃってごめんなさい",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 53.84,
+      "end": 54.8,
+      "text": "それでは",
+      "avg_logprob": -0.18487278761061948,
+      "no_speech_prob": 0.67138671875,
+      "text_raw": "それでは",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

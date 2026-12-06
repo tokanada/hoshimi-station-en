@@ -1,0 +1,93 @@
+{
+  "telephone_id": "tel-card-mna-05-idol-00",
+  "character_id": "char-mna",
+  "audio_clip_name": "sud_vo_phone_tel-card-mna-05-idol-00",
+  "audio_sha256": "be282c1f7426e51c68a7efe42b5e23d8695d2e41915ae9139abd3219920b02f4",
+  "model": "faster-whisper/large-v3",
+  "duration": 36.4955625,
+  "processing_seconds": 3.2,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8000000000000003,
+      "text": "もしもーし?ねえ、あのね?",
+      "avg_logprob": -0.2911057749619851,
+      "no_speech_prob": 0.3798828125,
+      "text_raw": "もしもーし?ねえ、あのね?",
+      "flags": []
+    },
+    {
+      "start": 2.8000000000000003,
+      "end": 5.34,
+      "text": "ん、おれ?聞いてる?",
+      "avg_logprob": -0.2911057749619851,
+      "no_speech_prob": 0.3798828125,
+      "text_raw": "ん、おれ?聞いてる?",
+      "flags": []
+    },
+    {
+      "start": 5.34,
+      "end": 9.36,
+      "text": "ああ、よかった。聞こえてるならすぐ返事!",
+      "avg_logprob": -0.2911057749619851,
+      "no_speech_prob": 0.3798828125,
+      "text_raw": "ああ、よかった。聞こえてるならすぐ返事!",
+      "flags": []
+    },
+    {
+      "start": 9.36,
+      "end": 11.92,
+      "text": "えーっと、なんだっけ?",
+      "avg_logprob": -0.2911057749619851,
+      "no_speech_prob": 0.3798828125,
+      "text_raw": "えーっと、なんだっけ?",
+      "flags": []
+    },
+    {
+      "start": 11.92,
+      "end": 17.0,
+      "text": "ああ、そうそう!君、最近例のやつ忘れてない?",
+      "avg_logprob": -0.2911057749619851,
+      "no_speech_prob": 0.3798828125,
+      "text_raw": "ああ、そうそう!君、最近例のやつ忘れてない?",
+      "flags": []
+    },
+    {
+      "start": 17.0,
+      "end": 20.22,
+      "text": "え?もしかして本当に忘れてる?",
+      "avg_logprob": -0.2911057749619851,
+      "no_speech_prob": 0.3798828125,
+      "text_raw": "え?もしかして本当に忘れてる?",
+      "flags": []
+    },
+    {
+      "start": 20.22,
+      "end": 26.68,
+      "text": "ひどい!ライブ前のおまじない!背中をポンって押してくれるやつだよ!",
+      "avg_logprob": -0.2911057749619851,
+      "no_speech_prob": 0.3798828125,
+      "text_raw": "ひどい!ライブ前のおまじない!背中をポンって押してくれるやつだよ!",
+      "flags": []
+    },
+    {
+      "start": 26.68,
+      "end": 29.78,
+      "text": "あれやってもらわないと困るんだからね?",
+      "avg_logprob": -0.2911057749619851,
+      "no_speech_prob": 0.3798828125,
+      "text_raw": "あれやってもらわないと困るんだからね?",
+      "flags": []
+    },
+    {
+      "start": 29.78,
+      "end": 36.38,
+      "text": "とにかくお願いだよ。じゃあ次のライブはよろしくね。それだけ。じゃあまた事務所でね。",
+      "avg_logprob": -0.16532258160652652,
+      "no_speech_prob": 0.10467529296875,
+      "text_raw": "とにかくお願いだよ。じゃあ次のライブはよろしくね。それだけ。じゃあまた事務所でね。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

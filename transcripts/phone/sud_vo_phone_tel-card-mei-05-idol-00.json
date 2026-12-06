@@ -1,0 +1,84 @@
+{
+  "telephone_id": "tel-card-mei-05-idol-00",
+  "character_id": "char-mei",
+  "audio_clip_name": "sud_vo_phone_tel-card-mei-05-idol-00",
+  "audio_sha256": "d14e5f5423f1cf22618272d5b28bae3c316f7701270e660a74a6cdac3e4c0db6",
+  "model": "faster-whisper/large-v3",
+  "duration": 48.025375,
+  "processing_seconds": 2.97,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.48,
+      "text": "もしもしマネージャー?メイを助けて",
+      "avg_logprob": -0.2656250015481726,
+      "no_speech_prob": 0.125244140625,
+      "text_raw": "もしもしマネージャー?メイを助けて",
+      "flags": []
+    },
+    {
+      "start": 5.48,
+      "end": 11.74,
+      "text": "メイこのままだとアイドル続けられなくなっちゃうかも",
+      "avg_logprob": -0.2656250015481726,
+      "no_speech_prob": 0.125244140625,
+      "text_raw": "メイこのままだとアイドル続けられなくなっちゃうかも",
+      "flags": []
+    },
+    {
+      "start": 11.74,
+      "end": 17.2,
+      "text": "宿題が終わらないの",
+      "avg_logprob": -0.2656250015481726,
+      "no_speech_prob": 0.125244140625,
+      "text_raw": "宿題が終わらないの",
+      "flags": []
+    },
+    {
+      "start": 17.2,
+      "end": 21.62,
+      "text": "ねえ助けて宿題手伝って",
+      "avg_logprob": -0.2656250015481726,
+      "no_speech_prob": 0.125244140625,
+      "text_raw": "ねえ助けて宿題手伝って",
+      "flags": []
+    },
+    {
+      "start": 21.62,
+      "end": 27.98,
+      "text": "あれ?なんか前もこんなことなかったっけ",
+      "avg_logprob": -0.2656250015481726,
+      "no_speech_prob": 0.125244140625,
+      "text_raw": "あれ?なんか前もこんなことなかったっけ",
+      "flags": []
+    },
+    {
+      "start": 27.98,
+      "end": 37.42,
+      "text": "あそうだその時はマネージャー頑張ったらドーナツ食べ放題って言ってくれたよね",
+      "avg_logprob": -0.13110351422801614,
+      "no_speech_prob": 0.045135498046875,
+      "text_raw": "あそうだその時はマネージャー頑張ったらドーナツ食べ放題って言ってくれたよね",
+      "flags": []
+    },
+    {
+      "start": 37.42,
+      "end": 43.66,
+      "text": "決まりだねなんだか元気が湧いてきたよ",
+      "avg_logprob": -0.13110351422801614,
+      "no_speech_prob": 0.045135498046875,
+      "text_raw": "決まりだねなんだか元気が湧いてきたよ",
+      "flags": []
+    },
+    {
+      "start": 43.66,
+      "end": 47.74,
+      "text": "ありがとうマネージャーまた電話するねバイバイ",
+      "avg_logprob": -0.13110351422801614,
+      "no_speech_prob": 0.045135498046875,
+      "text_raw": "ありがとうマネージャーまた電話するねバイバイ",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

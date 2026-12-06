@@ -1,0 +1,93 @@
+{
+  "telephone_id": "tel-card-ktn-05-mizg-01",
+  "character_id": "char-ktn",
+  "audio_clip_name": "sud_vo_phone_tel-card-ktn-05-mizg-01",
+  "audio_sha256": "0b7c4ae67ac5def2a798186923a9748d5be50f374d4cb57abea3304c8358a1d1",
+  "model": "faster-whisper/large-v3",
+  "duration": 40.35,
+  "processing_seconds": 1.49,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.72,
+      "text": "もしもし、マネージャー、お疲れ様です。",
+      "avg_logprob": -0.19456130366485852,
+      "no_speech_prob": 0.13818359375,
+      "text_raw": "もしもし、マネージャー、お疲れ様です。",
+      "flags": []
+    },
+    {
+      "start": 5.22,
+      "end": 9.94,
+      "text": "えっと、その、変なことを聞いてもいいでしょうか。",
+      "avg_logprob": -0.19456130366485852,
+      "no_speech_prob": 0.13818359375,
+      "text_raw": "えっと、その、変なことを聞いてもいいでしょうか。",
+      "flags": []
+    },
+    {
+      "start": 11.38,
+      "end": 13.64,
+      "text": "新曲の歌詞のイメージなんですけど、",
+      "avg_logprob": -0.19456130366485852,
+      "no_speech_prob": 0.13818359375,
+      "text_raw": "新曲の歌詞のイメージなんですけど、",
+      "flags": []
+    },
+    {
+      "start": 14.98,
+      "end": 18.7,
+      "text": "その、女の子から告白するって、",
+      "avg_logprob": -0.19456130366485852,
+      "no_speech_prob": 0.13818359375,
+      "text_raw": "その、女の子から告白するって、",
+      "flags": []
+    },
+    {
+      "start": 19.84,
+      "end": 22.26,
+      "text": "ど、どう思いますか?",
+      "avg_logprob": -0.19456130366485852,
+      "no_speech_prob": 0.13818359375,
+      "text_raw": "ど、どう思いますか?",
+      "flags": []
+    },
+    {
+      "start": 23.94,
+      "end": 29.76,
+      "text": "渚とこういう話をしていると、渚がずっとニヤニヤしてて変な感じなので、",
+      "avg_logprob": -0.19456130366485852,
+      "no_speech_prob": 0.13818359375,
+      "text_raw": "渚とこういう話をしていると、渚がずっとニヤニヤしてて変な感じなので、",
+      "flags": []
+    },
+    {
+      "start": 30.0,
+      "end": 34.12,
+      "text": "ちょっとマネージャーの意見も聞きたくて",
+      "avg_logprob": -0.22532895089764343,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "ちょっとマネージャーの意見も聞きたくて",
+      "flags": []
+    },
+    {
+      "start": 34.12,
+      "end": 38.019999999999996,
+      "text": "いえあのやっぱり大丈夫です",
+      "avg_logprob": -0.22532895089764343,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "いえあのやっぱり大丈夫です",
+      "flags": []
+    },
+    {
+      "start": 38.019999999999996,
+      "end": 40.3,
+      "text": "すみませんでした失礼します",
+      "avg_logprob": -0.22532895089764343,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "すみませんでした失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

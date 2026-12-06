@@ -1,0 +1,166 @@
+{
+  "telephone_id": "tel-card-mhk-05-poli-00",
+  "character_id": "char-mhk",
+  "audio_clip_name": "sud_vo_phone_tel-card-mhk-05-poli-00",
+  "audio_sha256": "f21940cbca3fdbcc4ddd09c1d77af7dde5bd8196a4fb248f64c649adfd9c0105",
+  "model": "faster-whisper/large-v3",
+  "duration": 59.4749375,
+  "processing_seconds": 5.83,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8000000000000003,
+      "text": "もしもし、美穂です。お疲れ様です。",
+      "avg_logprob": -0.1046875,
+      "no_speech_prob": 0.1439208984375,
+      "text_raw": "もしもし、美穂です。お疲れ様です。",
+      "flags": []
+    },
+    {
+      "start": 4.6000000000000005,
+      "end": 8.42,
+      "text": "ええ、今移動中です。一応連絡しておこうかと。",
+      "avg_logprob": -0.1046875,
+      "no_speech_prob": 0.1439208984375,
+      "text_raw": "ええ、今移動中です。一応連絡しておこうかと。",
+      "flags": []
+    },
+    {
+      "start": 10.18,
+      "end": 14.92,
+      "text": "以前の事務所の知り合いから久しぶりに会おうと連絡が来まして、向かっているところです。",
+      "avg_logprob": -0.1046875,
+      "no_speech_prob": 0.1439208984375,
+      "text_raw": "以前の事務所の知り合いから久しぶりに会おうと連絡が来まして、向かっているところです。",
+      "flags": []
+    },
+    {
+      "start": 16.34,
+      "end": 19.1,
+      "text": "うまく仕事に繋がりそうならちゃんと報告はしますので。",
+      "avg_logprob": -0.1046875,
+      "no_speech_prob": 0.1439208984375,
+      "text_raw": "うまく仕事に繋がりそうならちゃんと報告はしますので。",
+      "flags": []
+    },
+    {
+      "start": 21.34,
+      "end": 28.84,
+      "text": "え?飲みすぎないように?酔っ払うと私が暴れる?誰ですかそんなこと言ったの?",
+      "avg_logprob": -0.1046875,
+      "no_speech_prob": 0.1439208984375,
+      "text_raw": "え?飲みすぎないように?酔っ払うと私が暴れる?誰ですかそんなこと言ったの?",
+      "flags": []
+    },
+    {
+      "start": 28.84,
+      "end": 30.66,
+      "text": "え、かな?",
+      "avg_logprob": -0.2056656472566651,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "え、かな?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 32.02,
+      "end": 35.82,
+      "text": "あの子ったら、また人が覚えていないのをいいことに好き勝手言って",
+      "avg_logprob": -0.2056656472566651,
+      "no_speech_prob": 0.63623046875,
+      "proofread_note": "好き勝手 (do as one pleases) was garbled to 好きかって",
+      "text_raw": "あの子ったら、また人が覚えていないのをいいことに好きかって",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 35.82,
+      "end": 37.96,
+      "text": "ええ、わかってます",
+      "avg_logprob": -0.2056656472566651,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "ええ、わかってます",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.96,
+      "end": 41.28,
+      "text": "私だって、二日酔いはもう懲りました",
+      "avg_logprob": -0.2056656472566651,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "私だって、二日酔いはもう懲りました",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 41.28,
+      "end": 44.64,
+      "text": "かなじゃあるまいし、暴飲暴食なんてしませんってば",
+      "avg_logprob": -0.2056656472566651,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "かなじゃあるまいし、暴飲暴食なんてしませんってば",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 44.64,
+      "end": 48.34,
+      "text": "え?あんまり遅くならないように?",
+      "avg_logprob": -0.2056656472566651,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "え?あんまり遅くならないように?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 49.04,
+      "end": 50.34,
+      "text": "だからわかってますってば",
+      "avg_logprob": -0.2056656472566651,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "だからわかってますってば",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 50.34,
+      "end": 52.3,
+      "text": "子供じゃないんですから",
+      "avg_logprob": -0.2056656472566651,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "子供じゃないんですから",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 52.3,
+      "end": 55.84,
+      "text": "ちょっとマネージャーさん、父親みたいですよ",
+      "avg_logprob": -0.2056656472566651,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "ちょっとマネージャーさん、父親みたいですよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 55.84,
+      "end": 59.260000000000005,
+      "text": "それではまた明日事務所で失礼します",
+      "avg_logprob": -0.1589843769868215,
+      "no_speech_prob": 0.34814453125,
+      "text_raw": "それではまた明日事務所で失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

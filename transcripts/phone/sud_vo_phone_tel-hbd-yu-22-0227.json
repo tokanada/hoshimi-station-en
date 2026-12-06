@@ -1,0 +1,139 @@
+{
+  "telephone_id": "tel-hbd-yu-22-0227",
+  "character_id": "char-yu",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-yu-22-0227",
+  "audio_sha256": "ca2adcbf37c6f6e1f0a815191f7ef7a2178d9207e4c5700f7758a1259d78963d",
+  "model": "faster-whisper/large-v3",
+  "duration": 50.2440625,
+  "processing_seconds": 2.42,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.02,
+      "text": "もしもし、とっぴなこと言いはるからびっくりして電話してもうたわ。こんなほっこりはんなりなうちがふいつかれて驚いてんのに、どこをどう見たらそう思うん?",
+      "avg_logprob": -0.2196085158285204,
+      "no_speech_prob": 0.03253173828125,
+      "text_raw": "もしもし、とっぴなこと言いはるからびっくりして電話してもうたわ。こんなほっこりはんなりなうちがふいつかれて驚いてんのに、どこをどう見たらそう思うん?",
+      "flags": []
+    },
+    {
+      "start": 13.700000000000001,
+      "end": 14.620000000000001,
+      "text": "うんうん。",
+      "avg_logprob": -0.2196085158285204,
+      "no_speech_prob": 0.03253173828125,
+      "text_raw": "うんうん。",
+      "flags": []
+    },
+    {
+      "start": 15.64,
+      "end": 20.22,
+      "text": "おー、一人で早めに事務所に来たのが珍しい?",
+      "avg_logprob": -0.2196085158285204,
+      "no_speech_prob": 0.03253173828125,
+      "text_raw": "おー、一人で早めに事務所に来たのが珍しい?",
+      "flags": []
+    },
+    {
+      "start": 20.22,
+      "end": 26.52,
+      "text": "もうマネージャーさんあんま疑心暗鬼になるんもようないよ",
+      "avg_logprob": -0.16433954238891602,
+      "no_speech_prob": 0.71435546875,
+      "text_raw": "もうマネージャーさんあんま疑心暗鬼になるんもようないよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 26.52,
+      "end": 31.46,
+      "text": "マネージャーさんはみんなが集まる前にサプライズできて",
+      "avg_logprob": -0.16433954238891602,
+      "no_speech_prob": 0.71435546875,
+      "text_raw": "マネージャーさんはみんなが集まる前にサプライズできて",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 31.46,
+      "end": 33.86,
+      "text": "しかも大成功で嬉しい",
+      "avg_logprob": -0.16433954238891602,
+      "no_speech_prob": 0.71435546875,
+      "text_raw": "しかも大成功で嬉しい",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 33.86,
+      "end": 39.4,
+      "text": "うちは二人きりで祝われた上にご飯まで連れてってもらって嬉しい",
+      "avg_logprob": -0.16433954238891602,
+      "no_speech_prob": 0.71435546875,
+      "text_raw": "うちは二人きりで祝われた上にご飯まで連れてってもらって嬉しい",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 39.4,
+      "end": 41.5,
+      "text": "ウィンウィンいうやつやね",
+      "avg_logprob": -0.16433954238891602,
+      "no_speech_prob": 0.71435546875,
+      "text_raw": "ウィンウィンいうやつやね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 41.5,
+      "end": 44.120000000000005,
+      "text": "そう思っとくのが大人やんか",
+      "avg_logprob": -0.16433954238891602,
+      "no_speech_prob": 0.71435546875,
+      "text_raw": "そう思っとくのが大人やんか",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 44.120000000000005,
+      "end": 45.16,
+      "text": "わかった?",
+      "avg_logprob": -0.16433954238891602,
+      "no_speech_prob": 0.71435546875,
+      "text_raw": "わかった?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 46.379999999999995,
+      "end": 48.72,
+      "text": "もう変なことはいいっこなしやで",
+      "avg_logprob": -0.16433954238891602,
+      "no_speech_prob": 0.71435546875,
+      "proofread_note": "いいっこなし idiom, not いい子なし",
+      "text_raw": "もう変なことはいい子なしやで",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 48.72,
+      "end": 50.019999999999996,
+      "text": "ほなね",
+      "avg_logprob": -0.16433954238891602,
+      "no_speech_prob": 0.71435546875,
+      "text_raw": "ほなね",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

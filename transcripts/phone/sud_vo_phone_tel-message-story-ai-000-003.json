@@ -1,0 +1,84 @@
+{
+  "telephone_id": "tel-message-story-ai-000-003",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-ai-000-003",
+  "audio_sha256": "e2836a0343686432c3fcd2c99215704df3d45d424c7201df04fa54b34b4ffd41",
+  "model": "faster-whisper/large-v3",
+  "duration": 37.8178125,
+  "processing_seconds": 1.67,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.9,
+      "text": "もしもし、お疲れ様です。突然すみません。この前の話、リオさんに相談してみたんです。",
+      "avg_logprob": -0.09403722497689374,
+      "no_speech_prob": 0.38720703125,
+      "text_raw": "もしもし、お疲れ様です。突然すみません。この前の話、リオさんに相談してみたんです。",
+      "flags": []
+    },
+    {
+      "start": 7.58,
+      "end": 15.68,
+      "text": "そしたら、マネージャーさんが言ってた通り、そこに気を配れるようになったのは成長だって言ってくれたんです。",
+      "avg_logprob": -0.09403722497689374,
+      "no_speech_prob": 0.38720703125,
+      "text_raw": "そしたら、マネージャーさんが言ってた通り、そこに気を配れるようになったのは成長だって言ってくれたんです。",
+      "flags": []
+    },
+    {
+      "start": 16.38,
+      "end": 22.740000000000002,
+      "text": "それでそれで、表情についても考えすぎないでいつも通りで大丈夫だって言われました。",
+      "avg_logprob": -0.09403722497689374,
+      "no_speech_prob": 0.38720703125,
+      "text_raw": "それでそれで、表情についても考えすぎないでいつも通りで大丈夫だって言われました。",
+      "flags": []
+    },
+    {
+      "start": 23.7,
+      "end": 28.16,
+      "text": "変に作り込むより自分の感情をストレートに伝えればいいって。",
+      "avg_logprob": -0.09403722497689374,
+      "no_speech_prob": 0.38720703125,
+      "text_raw": "変に作り込むより自分の感情をストレートに伝えればいいって。",
+      "flags": []
+    },
+    {
+      "start": 28.16,
+      "end": 30.52,
+      "text": "ほっとしました",
+      "avg_logprob": -0.23878528706489072,
+      "no_speech_prob": 0.17919921875,
+      "text_raw": "ほっとしました",
+      "flags": []
+    },
+    {
+      "start": 30.52,
+      "end": 34.84,
+      "text": "次のライブバトル楽しみにしていてください",
+      "avg_logprob": -0.23878528706489072,
+      "no_speech_prob": 0.17919921875,
+      "text_raw": "次のライブバトル楽しみにしていてください",
+      "flags": []
+    },
+    {
+      "start": 34.84,
+      "end": 36.56,
+      "text": "見せますよ",
+      "avg_logprob": -0.23878528706489072,
+      "no_speech_prob": 0.17919921875,
+      "text_raw": "見せますよ",
+      "flags": []
+    },
+    {
+      "start": 36.56,
+      "end": 37.5,
+      "text": "それでは",
+      "avg_logprob": -0.23878528706489072,
+      "no_speech_prob": 0.17919921875,
+      "text_raw": "それでは",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

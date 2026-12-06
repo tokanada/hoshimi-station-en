@@ -1,0 +1,93 @@
+{
+  "telephone_id": "tel-message-story-kor-002-003",
+  "character_id": "char-kor",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-kor-002-003",
+  "audio_sha256": "21054eb97670b44b76879c53864108a2005d3adc796fdd0e839af9ecb256a8ab",
+  "model": "faster-whisper/large-v3",
+  "duration": 46.2335625,
+  "processing_seconds": 1.86,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.9,
+      "text": "お疲れ様です。食費の件ですけど、あれからとりあえず近所のスーパーに行ってみたんですよ。",
+      "avg_logprob": -0.10243055261211631,
+      "no_speech_prob": 0.373046875,
+      "text_raw": "お疲れ様です。食費の件ですけど、あれからとりあえず近所のスーパーに行ってみたんですよ。",
+      "flags": []
+    },
+    {
+      "start": 7.76,
+      "end": 16.18,
+      "text": "そしたら予想以上に野菜が高くって。調べてみたら、気候とか輸入の影響が大きいようなんです。",
+      "avg_logprob": -0.10243055261211631,
+      "no_speech_prob": 0.373046875,
+      "text_raw": "そしたら予想以上に野菜が高くって。調べてみたら、気候とか輸入の影響が大きいようなんです。",
+      "flags": []
+    },
+    {
+      "start": 16.18,
+      "end": 22.740000000000002,
+      "text": "今までニュース番組とかネットで情報としては知っていたけれど",
+      "avg_logprob": -0.20010653984817592,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "今までニュース番組とかネットで情報としては知っていたけれど",
+      "flags": []
+    },
+    {
+      "start": 22.740000000000002,
+      "end": 26.16,
+      "text": "実物を見ると違うっていうか",
+      "avg_logprob": -0.20010653984817592,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "実物を見ると違うっていうか",
+      "flags": []
+    },
+    {
+      "start": 26.16,
+      "end": 31.82,
+      "text": "数字や文字だけじゃなく肌で感じることができた気がします",
+      "avg_logprob": -0.20010653984817592,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "数字や文字だけじゃなく肌で感じることができた気がします",
+      "flags": []
+    },
+    {
+      "start": 31.82,
+      "end": 36.08,
+      "text": "今回はいい勉強になりました",
+      "avg_logprob": -0.20010653984817592,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "今回はいい勉強になりました",
+      "flags": []
+    },
+    {
+      "start": 36.08,
+      "end": 39.86,
+      "text": "はい?",
+      "avg_logprob": -0.20010653984817592,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "はい?",
+      "flags": []
+    },
+    {
+      "start": 41.08,
+      "end": 42.24,
+      "text": "それだけですけど",
+      "avg_logprob": -0.20010653984817592,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "それだけですけど",
+      "flags": []
+    },
+    {
+      "start": 42.24,
+      "end": 46.16,
+      "text": "はい、では失礼します",
+      "avg_logprob": -0.20010653984817592,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "はい、では失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

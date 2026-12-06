@@ -1,0 +1,159 @@
+{
+  "telephone_id": "tel-card-ai-05-arab-00",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-card-ai-05-arab-00",
+  "audio_sha256": "9b089ab3b72330b48930b351dfdb6fcb0e6c1d90614db0c4ad0ed2679c240453",
+  "model": "faster-whisper/large-v3",
+  "duration": 56.618,
+  "processing_seconds": 5.06,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.68,
+      "text": "マネージャーさん、聞いてくださいよ。こころがひどいんです。",
+      "avg_logprob": -0.14651638672488634,
+      "no_speech_prob": 0.143798828125,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "マネージャーさん、聞いてくださいよ。心がひどいんです。",
+      "flags": []
+    },
+    {
+      "start": 5.42,
+      "end": 10.48,
+      "text": "先日の世界のお祭り突撃号の応援を見てくれたのは良かったんですけど、",
+      "avg_logprob": -0.14651638672488634,
+      "no_speech_prob": 0.143798828125,
+      "text_raw": "先日の世界のお祭り突撃号の応援を見てくれたのは良かったんですけど、",
+      "flags": []
+    },
+    {
+      "start": 11.200000000000001,
+      "end": 15.16,
+      "text": "あの番組で私が食べていた魚の見た目がショックだったらしくて、",
+      "avg_logprob": -0.14651638672488634,
+      "no_speech_prob": 0.143798828125,
+      "text_raw": "あの番組で私が食べていた魚の見た目がショックだったらしくて、",
+      "flags": []
+    },
+    {
+      "start": 15.76,
+      "end": 22.72,
+      "text": "あれ以来たまに下手物愛好家のアイちゃんって呼ぶんですよ。ひどくはありませんか?",
+      "avg_logprob": -0.14651638672488634,
+      "no_speech_prob": 0.143798828125,
+      "proofread_note": "下手者 is likely 下手物 (げてもの, a person who likes odd food)",
+      "text_raw": "あれ以来たまに下手者愛好家のアイちゃんって呼ぶんですよ。ひどくはありませんか?",
+      "flags": []
+    },
+    {
+      "start": 24.16,
+      "end": 26.46,
+      "text": "え?こころなりに心配?",
+      "avg_logprob": -0.14651638672488634,
+      "no_speech_prob": 0.143798828125,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "え?心なりに心配?",
+      "flags": []
+    },
+    {
+      "start": 26.46,
+      "end": 31.36,
+      "text": "うーんよく考えたら確かに",
+      "avg_logprob": -0.12958232499659061,
+      "no_speech_prob": 0.75927734375,
+      "text_raw": "うーんよく考えたら確かに",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 31.36,
+      "end": 35.260000000000005,
+      "text": "日本では美味しそうな魚だけ食べるんですよとか",
+      "avg_logprob": -0.12958232499659061,
+      "no_speech_prob": 0.75927734375,
+      "text_raw": "日本では美味しそうな魚だけ食べるんですよとか",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 35.260000000000005,
+      "end": 37.94,
+      "text": "賞味期限には気をつけてとか",
+      "avg_logprob": -0.12958232499659061,
+      "no_speech_prob": 0.75927734375,
+      "text_raw": "賞味期限には気をつけてとか",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.94,
+      "end": 40.92,
+      "text": "変なこと言うなって思ってたんです",
+      "avg_logprob": -0.12958232499659061,
+      "no_speech_prob": 0.75927734375,
+      "text_raw": "変なこと言うなって思ってたんです",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 40.92,
+      "end": 45.88,
+      "text": "そっかこころなりに心配してたんですね",
+      "avg_logprob": -0.12958232499659061,
+      "no_speech_prob": 0.75927734375,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "そっか心なりに心配してたんですね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 45.88,
+      "end": 49.44,
+      "text": "私こころに話してきます",
+      "avg_logprob": -0.12958232499659061,
+      "no_speech_prob": 0.75927734375,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana; LOWCONF line",
+      "text_raw": "私心に話してきます",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 49.44,
+      "end": 53.38,
+      "text": "私が一番好きなのはお魚料理じゃないよ",
+      "avg_logprob": -0.12958232499659061,
+      "no_speech_prob": 0.75927734375,
+      "text_raw": "私が一番好きなのはお魚料理じゃないよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 53.38,
+      "end": 54.52,
+      "text": "ラーメンだよって",
+      "avg_logprob": -0.12958232499659061,
+      "no_speech_prob": 0.75927734375,
+      "text_raw": "ラーメンだよって",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 54.52,
+      "end": 56.52,
+      "text": "では失礼します",
+      "avg_logprob": -0.18591308407485485,
+      "no_speech_prob": 0.455078125,
+      "text_raw": "では失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

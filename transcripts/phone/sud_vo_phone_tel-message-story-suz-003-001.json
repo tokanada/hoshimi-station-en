@@ -1,0 +1,78 @@
+{
+  "telephone_id": "tel-message-story-suz-003-001",
+  "character_id": "char-suz",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-suz-003-001",
+  "audio_sha256": "6966afd2d611879b0a0e677cdad62494912b017ccbaaf8706754e0750d6b14ab",
+  "model": "faster-whisper/large-v3",
+  "duration": 36.2655,
+  "processing_seconds": 3.12,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.9,
+      "text": "あの、もしもし?そのですね、実はコトノに怒られてしまいまして。",
+      "avg_logprob": -0.16853632886185604,
+      "no_speech_prob": 0.2039794921875,
+      "text_raw": "あの、もしもし?そのですね、実はコトノに怒られてしまいまして。",
+      "flags": []
+    },
+    {
+      "start": 7.1000000000000005,
+      "end": 17.28,
+      "text": "えっとその、最近目立とうといろいろしていたのですが、それがどうして良くないのか、反論の余地がないくらい詰められてしまいましたの。",
+      "avg_logprob": -0.16853632886185604,
+      "no_speech_prob": 0.2039794921875,
+      "text_raw": "えっとその、最近目立とうといろいろしていたのですが、それがどうして良くないのか、反論の余地がないくらい詰められてしまいましたの。",
+      "flags": []
+    },
+    {
+      "start": 18.2,
+      "end": 22.38,
+      "text": "いつもゴーコとすると、キュウオコは言ってましたわ。",
+      "avg_logprob": -0.16853632886185604,
+      "no_speech_prob": 0.2039794921875,
+      "proofread_note": "ゴーコ / キュウオコ do not parse; possibly names or a phrase garbled, audio check needed",
+      "text_raw": "いつもゴーコとすると、キュウオコは言ってましたわ。",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 23.240000000000002,
+      "end": 28.02,
+      "text": "恐ろしい、星見に鬼が、鬼が出ましたわ。",
+      "avg_logprob": -0.16853632886185604,
+      "no_speech_prob": 0.2039794921875,
+      "text_raw": "恐ろしい、星見に鬼が、鬼が出ましたわ。",
+      "flags": []
+    },
+    {
+      "start": 28.02,
+      "end": 32.74,
+      "text": "これは今後グループの圧力を生む事件かもしれませんので",
+      "avg_logprob": -0.10519621989061666,
+      "no_speech_prob": 0.29638671875,
+      "text_raw": "これは今後グループの圧力を生む事件かもしれませんので",
+      "flags": []
+    },
+    {
+      "start": 32.74,
+      "end": 34.88,
+      "text": "先にお伝えしておきますわ",
+      "avg_logprob": -0.10519621989061666,
+      "no_speech_prob": 0.29638671875,
+      "text_raw": "先にお伝えしておきますわ",
+      "flags": []
+    },
+    {
+      "start": 34.88,
+      "end": 36.1,
+      "text": "ごきげんよう",
+      "avg_logprob": -0.10519621989061666,
+      "no_speech_prob": 0.29638671875,
+      "text_raw": "ごきげんよう",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

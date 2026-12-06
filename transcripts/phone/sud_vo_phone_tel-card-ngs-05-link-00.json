@@ -1,0 +1,124 @@
+{
+  "telephone_id": "tel-card-ngs-05-link-00",
+  "character_id": "char-ngs",
+  "audio_clip_name": "sud_vo_phone_tel-card-ngs-05-link-00",
+  "audio_sha256": "7204ce16c397ac105d50451c70b7e999abda36996d9813d445b15c9d21f8909a",
+  "model": "faster-whisper/large-v3",
+  "duration": 57.6099375,
+  "processing_seconds": 4.42,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.04,
+      "text": "もしもしマネージャーお疲れ様です",
+      "avg_logprob": -0.13448118845235954,
+      "no_speech_prob": 0.151611328125,
+      "text_raw": "もしもしマネージャーお疲れ様です",
+      "flags": []
+    },
+    {
+      "start": 3.04,
+      "end": 9.98,
+      "text": "この前コトノちゃんが体調を崩した時スケジュールを組み直してくれてありがとうございました",
+      "avg_logprob": -0.13448118845235954,
+      "no_speech_prob": 0.151611328125,
+      "text_raw": "この前コトノちゃんが体調を崩した時スケジュールを組み直してくれてありがとうございました",
+      "flags": []
+    },
+    {
+      "start": 9.98,
+      "end": 15.5,
+      "text": "しばらく休みにする予定だったからって言ってましたけど",
+      "avg_logprob": -0.13448118845235954,
+      "no_speech_prob": 0.151611328125,
+      "text_raw": "しばらく休みにする予定だったからって言ってましたけど",
+      "flags": []
+    },
+    {
+      "start": 15.5,
+      "end": 21.42,
+      "text": "本当は各所に動いてくれてコトノちゃんが休めるようにしてくれたんですよね",
+      "avg_logprob": -0.13448118845235954,
+      "no_speech_prob": 0.151611328125,
+      "text_raw": "本当は各所に動いてくれてコトノちゃんが休めるようにしてくれたんですよね",
+      "flags": []
+    },
+    {
+      "start": 21.42,
+      "end": 25.86,
+      "text": "ちゃんとお見通しなんですよ",
+      "avg_logprob": -0.13448118845235954,
+      "no_speech_prob": 0.151611328125,
+      "text_raw": "ちゃんとお見通しなんですよ",
+      "flags": []
+    },
+    {
+      "start": 25.86,
+      "end": 31.28,
+      "text": "いつも私たちのために動いてくれてありがとうございます",
+      "avg_logprob": -0.16534090489149095,
+      "no_speech_prob": 0.07684326171875,
+      "text_raw": "いつも私たちのために動いてくれてありがとうございます",
+      "flags": []
+    },
+    {
+      "start": 31.28,
+      "end": 36.0,
+      "text": "でも無理はダメですよ",
+      "avg_logprob": -0.16534090489149095,
+      "no_speech_prob": 0.07684326171875,
+      "text_raw": "でも無理はダメですよ",
+      "flags": []
+    },
+    {
+      "start": 36.0,
+      "end": 41.22,
+      "text": "コトノちゃんと同じでマネージャーも頑張りすぎちゃうところあるんですから",
+      "avg_logprob": -0.16534090489149095,
+      "no_speech_prob": 0.07684326171875,
+      "proofread_note": "Kotono's name is 琴乃 (コトノ); コトナ is a misrendering",
+      "text_raw": "コトナちゃんと同じでマネージャーも頑張りすぎちゃうところあるんですから",
+      "flags": []
+    },
+    {
+      "start": 41.22,
+      "end": 46.36,
+      "text": "辛い時疲れた時は頼りにしてくださいね",
+      "avg_logprob": -0.16534090489149095,
+      "no_speech_prob": 0.07684326171875,
+      "text_raw": "辛い時疲れた時は頼りにしてくださいね",
+      "flags": []
+    },
+    {
+      "start": 46.36,
+      "end": 52.3,
+      "text": "私もコトノちゃんもマネージャーのそばにいつだっているんですから",
+      "avg_logprob": -0.16534090489149095,
+      "no_speech_prob": 0.07684326171875,
+      "proofread_note": "Kotono's name is 琴乃 (コトノ); コトナ is a misrendering",
+      "text_raw": "私もコトナちゃんもマネージャーのそばにいつだっているんですから",
+      "flags": []
+    },
+    {
+      "start": 53.44,
+      "end": 55.58,
+      "text": "それじゃあそろそろ失礼します",
+      "avg_logprob": -0.16534090489149095,
+      "no_speech_prob": 0.07684326171875,
+      "text_raw": "それじゃあそろそろ失礼します",
+      "flags": []
+    },
+    {
+      "start": 55.58,
+      "end": 57.379999999999995,
+      "text": "またお話ししましょうね",
+      "avg_logprob": -0.266796863079071,
+      "no_speech_prob": 0.75,
+      "text_raw": "またお話ししましょうね",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

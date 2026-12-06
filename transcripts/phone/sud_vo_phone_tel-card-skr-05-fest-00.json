@@ -1,0 +1,94 @@
+{
+  "telephone_id": "tel-card-skr-05-fest-00",
+  "character_id": "char-skr",
+  "audio_clip_name": "sud_vo_phone_tel-card-skr-05-fest-00",
+  "audio_sha256": "f197ec9aa710e4596f948fd9cb3ad89b8c40aea2f6be31b384a95d65cb360963",
+  "model": "faster-whisper/large-v3",
+  "duration": 54.27325,
+  "processing_seconds": 4.16,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.68,
+      "text": "もしもしお疲れ様です 東京レイズのライブの前たくさんマナさんのお話をしてくれてありがとうございました",
+      "avg_logprob": -0.1633357525218365,
+      "no_speech_prob": 0.0860595703125,
+      "text_raw": "もしもしお疲れ様です 東京レイズのライブの前たくさんマナさんのお話をしてくれてありがとうございました",
+      "flags": []
+    },
+    {
+      "start": 8.68,
+      "end": 14.48,
+      "text": "ちゃんとお礼言ってなかったかなって思ってお電話しちゃいました",
+      "avg_logprob": -0.1633357525218365,
+      "no_speech_prob": 0.0860595703125,
+      "text_raw": "ちゃんとお礼言ってなかったかなって思ってお電話しちゃいました",
+      "flags": []
+    },
+    {
+      "start": 14.48,
+      "end": 23.68,
+      "text": "あの後私なんだかすっごく落ち着いてて MCもいつもよりしっとりしちゃって",
+      "avg_logprob": -0.1633357525218365,
+      "no_speech_prob": 0.0860595703125,
+      "text_raw": "あの後私なんだかすっごく落ち着いてて MCもいつもよりしっとりしちゃって",
+      "flags": []
+    },
+    {
+      "start": 23.68,
+      "end": 32.74,
+      "text": "SNSで大人っぽかったとか川咲さくら方向転換かとか書かれてましたね",
+      "avg_logprob": -0.15071022632447156,
+      "no_speech_prob": 0.306640625,
+      "proofread_note": "Idol name is 川咲さくら; '川崎桜' is a garbled rendering",
+      "text_raw": "SNSで大人っぽかったとか川崎桜方向転換かとか書かれてましたね",
+      "flags": []
+    },
+    {
+      "start": 32.74,
+      "end": 36.82,
+      "text": "星見プロで誠しやかに囁かれる",
+      "avg_logprob": -0.15071022632447156,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "星見プロで誠しやかに囁かれる",
+      "flags": []
+    },
+    {
+      "start": 36.82,
+      "end": 43.2,
+      "text": "ライブ前にマネージャーさんと話すと落ち着くって噂はどうやら本当みたいですね",
+      "avg_logprob": -0.15071022632447156,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "ライブ前にマネージャーさんと話すと落ち着くって噂はどうやら本当みたいですね",
+      "flags": []
+    },
+    {
+      "start": 43.2,
+      "end": 47.92,
+      "text": "これからもいろいろお話しさせてくださいね",
+      "avg_logprob": -0.15071022632447156,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "これからもいろいろお話しさせてくださいね",
+      "flags": []
+    },
+    {
+      "start": 48.44,
+      "end": 51.36,
+      "text": "もちろんマナさんの楽しい思い出も",
+      "avg_logprob": -0.15071022632447156,
+      "no_speech_prob": 0.306640625,
+      "text_raw": "もちろんマナさんの楽しい思い出も",
+      "flags": []
+    },
+    {
+      "start": 51.36,
+      "end": 53.8,
+      "text": "それでは失礼します",
+      "avg_logprob": -0.20117187686264515,
+      "no_speech_prob": 0.370361328125,
+      "text_raw": "それでは失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

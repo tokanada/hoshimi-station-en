@@ -1,0 +1,97 @@
+{
+  "telephone_id": "tel-card-mhk-05-circ-00",
+  "character_id": "char-mhk",
+  "audio_clip_name": "sud_vo_phone_tel-card-mhk-05-circ-00",
+  "audio_sha256": "318b7ef4a00c6ea106169b27de1fbe87714b17316e464c56a4f5d825d8bf7bd7",
+  "model": "faster-whisper/large-v3",
+  "duration": 56.81425,
+  "processing_seconds": 2.5,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.5600000000000005,
+      "text": "お疲れ様です。今日の仕事、橋本さんがレンタカーで送迎してくださるそうですね。",
+      "avg_logprob": -0.10144501633213875,
+      "no_speech_prob": 0.5029296875,
+      "text_raw": "お疲れ様です。今日の仕事、橋本さんがレンタカーで送迎してくださるそうですね。",
+      "flags": []
+    },
+    {
+      "start": 8.9,
+      "end": 12.36,
+      "text": "でも橋本さんもだいぶ個性的な運転をなさるそうで。",
+      "avg_logprob": -0.10144501633213875,
+      "no_speech_prob": 0.5029296875,
+      "text_raw": "でも橋本さんもだいぶ個性的な運転をなさるそうで。",
+      "flags": []
+    },
+    {
+      "start": 14.14,
+      "end": 18.82,
+      "text": "それで橋本さんの代わりに私に運転しろと、フランとカナがしつこいんです。",
+      "avg_logprob": -0.10144501633213875,
+      "no_speech_prob": 0.5029296875,
+      "text_raw": "それで橋本さんの代わりに私に運転しろと、フランとカナがしつこいんです。",
+      "flags": []
+    },
+    {
+      "start": 20.400000000000002,
+      "end": 28.1,
+      "text": "まあ、あいつらは人の運転をバカにして楽しみたいという小悪な魂胆でしょうから放っておいてもいいんですが。",
+      "avg_logprob": -0.10144501633213875,
+      "no_speech_prob": 0.5029296875,
+      "proofread_note": "\"小悪な魂胆\" is not a natural phrase; likely a garbled word (e.g. 小賢しい/小癪), check audio",
+      "text_raw": "まあ、あいつらは人の運転をバカにして楽しみたいという小悪な魂胆でしょうから放っておいてもいいんですが。",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 28.1,
+      "end": 33.28,
+      "text": "言われっぱなしも癪なので、運転してもいいかと",
+      "avg_logprob": -0.16538915769109186,
+      "no_speech_prob": 0.51513671875,
+      "proofread_note": "尺 is a homophone error for 癪 (しゃく, 'annoying'); same error recurs in this batch",
+      "text_raw": "言われっぱなしも尺なので、運転してもいいかと",
+      "flags": []
+    },
+    {
+      "start": 33.28,
+      "end": 40.660000000000004,
+      "text": "え?橋本さんと交代して、あなたがこちらに帯同する?",
+      "avg_logprob": -0.16538915769109186,
+      "no_speech_prob": 0.51513671875,
+      "text_raw": "え?橋本さんと交代して、あなたがこちらに帯同する?",
+      "flags": []
+    },
+    {
+      "start": 42.32,
+      "end": 48.86,
+      "text": "それはそれは、敏腕マネージャーのドライビングテクニックを見せていただけるなんて楽しみですね",
+      "avg_logprob": -0.16538915769109186,
+      "no_speech_prob": 0.51513671875,
+      "text_raw": "それはそれは、敏腕マネージャーのドライビングテクニックを見せていただけるなんて楽しみですね",
+      "flags": []
+    },
+    {
+      "start": 48.86,
+      "end": 53.72,
+      "text": "では、30分後に事務所の下で合流しましょう",
+      "avg_logprob": -0.16538915769109186,
+      "no_speech_prob": 0.51513671875,
+      "text_raw": "では、30分後に事務所の下で合流しましょう",
+      "flags": []
+    },
+    {
+      "start": 54.86,
+      "end": 56.620000000000005,
+      "text": "遅れないようにお願いしますね",
+      "avg_logprob": -0.16538915769109186,
+      "no_speech_prob": 0.51513671875,
+      "text_raw": "遅れないようにお願いしますね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

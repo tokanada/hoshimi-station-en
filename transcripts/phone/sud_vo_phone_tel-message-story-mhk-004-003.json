@@ -1,0 +1,104 @@
+{
+  "telephone_id": "tel-message-story-mhk-004-003",
+  "character_id": "char-mhk",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-mhk-004-003",
+  "audio_sha256": "1b937f13f2ac68de179a361a3cc31139e8c37d534db8ea25d7b5dc2250b20707",
+  "model": "faster-whisper/large-v3",
+  "duration": 43.0118125,
+  "processing_seconds": 2.11,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.24,
+      "text": "お疲れ様です。今度はハルコに絡まれたんですが、どうなっているんですか。",
+      "avg_logprob": -0.08699324122957282,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "お疲れ様です。今度はハルコに絡まれたんですが、どうなっているんですか。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 6.5600000000000005,
+      "end": 11.92,
+      "text": "偶然目が合っただけなのに、声をかけられて、居酒屋のキャッチみたいで本当に迷惑です。",
+      "avg_logprob": -0.08699324122957282,
+      "no_speech_prob": 0.63623046875,
+      "text_raw": "偶然目が合っただけなのに、声をかけられて、居酒屋のキャッチみたいで本当に迷惑です。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 12.780000000000001,
+      "end": 18.18,
+      "text": "しかも、私も下積みが長くてとか、頼んでもいないのに話し始めましたし。",
+      "avg_logprob": -0.08699324122957282,
+      "no_speech_prob": 0.63623046875,
+      "proofread_note": "下積み (years of obscure work) is meant; 舌積み is a homophone error",
+      "text_raw": "しかも、私も舌積みが長くてとか、頼んでもいないのに話し始めましたし。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 20.04,
+      "end": 27.2,
+      "text": "まあ、あそこまで芽が出ず、あまり花もないのに腐らずにアイドルを続けていたことだけは感心しましたが。",
+      "avg_logprob": -0.08699324122957282,
+      "no_speech_prob": 0.63623046875,
+      "proofread_note": "芽が出ず / 花もない (no success, no fame) is meant; 目 and 鼻 are homophone-style errors",
+      "text_raw": "まあ、あそこまで目が出ず、あまり鼻もないのに腐らずにアイドルを続けていたことだけは感心しましたが。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 27.2,
+      "end": 31.08,
+      "text": "本人には言わないでくださいね",
+      "avg_logprob": -0.14194542463396637,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "本人には言わないでくださいね",
+      "flags": []
+    },
+    {
+      "start": 31.08,
+      "end": 34.519999999999996,
+      "text": "つけあがってベタベタされるともっと面倒ですから",
+      "avg_logprob": -0.14194542463396637,
+      "no_speech_prob": 0.287353515625,
+      "proofread_note": "つきあがって does not parse; possibly 付きまとわれて, check audio",
+      "text_raw": "つきあがってベタベタされるともっと面倒ですから",
+      "flags": []
+    },
+    {
+      "start": 34.519999999999996,
+      "end": 38.92,
+      "text": "今度サニーピースのスケジュールを教えてください",
+      "avg_logprob": -0.14194542463396637,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "今度サニーピースのスケジュールを教えてください",
+      "flags": []
+    },
+    {
+      "start": 38.92,
+      "end": 41.6,
+      "text": "顔を合わせないよう気をつけたいので",
+      "avg_logprob": -0.14194542463396637,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "顔を合わせないよう気をつけたいので",
+      "flags": []
+    },
+    {
+      "start": 41.6,
+      "end": 42.76,
+      "text": "それでは",
+      "avg_logprob": -0.14194542463396637,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "それでは",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

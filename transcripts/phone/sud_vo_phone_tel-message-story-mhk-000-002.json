@@ -1,0 +1,86 @@
+{
+  "telephone_id": "tel-message-story-mhk-000-002",
+  "character_id": "char-mhk",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-mhk-000-002",
+  "audio_sha256": "2420e3172d1dd5e86c804e9521a2ac533e39308fc5727c2944ddb41e614e7233",
+  "model": "faster-whisper/large-v3",
+  "duration": 58.4828125,
+  "processing_seconds": 2.42,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.620000000000001,
+      "text": "もしもし。いつもなら一人で対処するんですけど、話がこじれそうだったので、一応マネージャーのあなたにもお話ししておこうと思ったんです。",
+      "avg_logprob": -0.06586450816941088,
+      "no_speech_prob": 0.256103515625,
+      "text_raw": "もしもし。いつもなら一人で対処するんですけど、話がこじれそうだったので、一応マネージャーのあなたにもお話ししておこうと思ったんです。",
+      "flags": []
+    },
+    {
+      "start": 11.120000000000001,
+      "end": 15.620000000000001,
+      "text": "実は私、頻繁に業界の方から食事に誘われるんです。",
+      "avg_logprob": -0.06586450816941088,
+      "no_speech_prob": 0.256103515625,
+      "text_raw": "実は私、頻繁に業界の方から食事に誘われるんです。",
+      "flags": []
+    },
+    {
+      "start": 17.32,
+      "end": 22.740000000000002,
+      "text": "あ、そう、男性です。しかも決まって年齢層高めのおじさまに。",
+      "avg_logprob": -0.06586450816941088,
+      "no_speech_prob": 0.256103515625,
+      "text_raw": "あ、そう、男性です。しかも決まって年齢層高めのおじさまに。",
+      "flags": []
+    },
+    {
+      "start": 24.14,
+      "end": 29.18,
+      "text": "もちろん、隙を見せているつもりはないんです。そんな気持ちさらさらないですから。",
+      "avg_logprob": -0.06586450816941088,
+      "no_speech_prob": 0.256103515625,
+      "text_raw": "もちろん、隙を見せているつもりはないんです。そんな気持ちさらさらないですから。",
+      "flags": []
+    },
+    {
+      "start": 30.34,
+      "end": 40.24,
+      "text": "あ、それで、昨日もテレビ局でプロデューサーさんのお誘いを受けて、その場では丁重にお断りしたんですけど、その後メッセージがしつこくて。",
+      "avg_logprob": -0.1065625,
+      "no_speech_prob": 0.336181640625,
+      "proofread_note": "丁重にお断り (politely declined) is meant; 提唱 is a homophone error",
+      "text_raw": "あ、それで、昨日もテレビ局でプロデューサーさんのお誘いを受けて、その場では提唱にお断りしたんですけど、その後メッセージがしつこくて。",
+      "flags": []
+    },
+    {
+      "start": 41.78,
+      "end": 44.1,
+      "text": "えっと、内容もちょっと。",
+      "avg_logprob": -0.1065625,
+      "no_speech_prob": 0.336181640625,
+      "text_raw": "えっと、内容もちょっと。",
+      "flags": []
+    },
+    {
+      "start": 46.58,
+      "end": 53.24,
+      "text": "局の偉い方だから無下にはしないけど、これ以上メッセージが続いたら大将を協力してもらってもいいかしら。",
+      "avg_logprob": -0.1065625,
+      "no_speech_prob": 0.336181640625,
+      "proofread_note": "無下にはしない (not to brush off) is meant; 無限 is wrong. 大将を協力 also looks garbled (possibly 対処), check audio",
+      "text_raw": "局の偉い方だから無限にはしないけど、これ以上メッセージが続いたら大将を協力してもらってもいいかしら。",
+      "flags": []
+    },
+    {
+      "start": 55.74,
+      "end": 58.379999999999995,
+      "text": "それではまた連絡します。失礼します。",
+      "avg_logprob": -0.1065625,
+      "no_speech_prob": 0.336181640625,
+      "text_raw": "それではまた連絡します。失礼します。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

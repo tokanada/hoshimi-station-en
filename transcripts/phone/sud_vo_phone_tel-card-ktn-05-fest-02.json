@@ -1,0 +1,103 @@
+{
+  "telephone_id": "tel-card-ktn-05-fest-02",
+  "character_id": "char-ktn",
+  "audio_clip_name": "sud_vo_phone_tel-card-ktn-05-fest-02",
+  "audio_sha256": "054e50712ae4bf68cefaccb76d91eb751739002118f3370d9f1fcb00a05bd1ad",
+  "model": "faster-whisper/large-v3",
+  "duration": 59.490625,
+  "processing_seconds": 2.34,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.98,
+      "text": "もしもし、お疲れ様です。あの、本当にまたお父さんたちと会うつもりですか?",
+      "avg_logprob": -0.13971185451978213,
+      "no_speech_prob": 0.1290283203125,
+      "text_raw": "もしもし、お疲れ様です。あの、本当にまたお父さんたちと会うつもりですか?",
+      "flags": []
+    },
+    {
+      "start": 9.42,
+      "end": 19.18,
+      "text": "そ、それは…私はまだ未成年ですし、定期的に保護者とマネージャーに話し合ってもらうことは大事だと思いますけど。",
+      "avg_logprob": -0.13971185451978213,
+      "no_speech_prob": 0.1290283203125,
+      "text_raw": "そ、それは…私はまだ未成年ですし、定期的に保護者とマネージャーに話し合ってもらうことは大事だと思いますけど。",
+      "flags": []
+    },
+    {
+      "start": 19.18,
+      "end": 23.3,
+      "text": "別に会ってほしくないわけじゃありません",
+      "avg_logprob": -0.17825941308852164,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "別に会ってほしくないわけじゃありません",
+      "flags": []
+    },
+    {
+      "start": 23.3,
+      "end": 30.8,
+      "text": "ただ、親から学校の成績のこととか話されそうで",
+      "avg_logprob": -0.17825941308852164,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "ただ、親から学校の成績のこととか話されそうで",
+      "flags": []
+    },
+    {
+      "start": 30.8,
+      "end": 34.4,
+      "text": "まるで三者面談なんじゃないですか",
+      "avg_logprob": -0.17825941308852164,
+      "no_speech_prob": 0.418212890625,
+      "proofread_note": "Word appears truncated; 三者面談 (parent-teacher meeting) is likely",
+      "text_raw": "まるで三者面なんじゃないですか",
+      "flags": []
+    },
+    {
+      "start": 34.4,
+      "end": 40.56,
+      "text": "もう、マネージャーも変なこと言わないでくださいね",
+      "avg_logprob": -0.17825941308852164,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "もう、マネージャーも変なこと言わないでくださいね",
+      "flags": []
+    },
+    {
+      "start": 41.06,
+      "end": 46.1,
+      "text": "お仕事でのミスとか親に知られたら本当に恥ずかしいんですから",
+      "avg_logprob": -0.17825941308852164,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "お仕事でのミスとか親に知られたら本当に恥ずかしいんですから",
+      "flags": []
+    },
+    {
+      "start": 46.1,
+      "end": 52.620000000000005,
+      "text": "そうだ事前に話すことを紙にまとめておいてください",
+      "avg_logprob": -0.11035156233066862,
+      "no_speech_prob": 0.1798095703125,
+      "text_raw": "そうだ事前に話すことを紙にまとめておいてください",
+      "flags": []
+    },
+    {
+      "start": 52.620000000000005,
+      "end": 56.34,
+      "text": "私がじっくり入念にチェックさせてもらいます",
+      "avg_logprob": -0.11035156233066862,
+      "no_speech_prob": 0.1798095703125,
+      "text_raw": "私がじっくり入念にチェックさせてもらいます",
+      "flags": []
+    },
+    {
+      "start": 56.34,
+      "end": 59.2,
+      "text": "それではよろしくお願いします",
+      "avg_logprob": -0.11035156233066862,
+      "no_speech_prob": 0.1798095703125,
+      "text_raw": "それではよろしくお願いします",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

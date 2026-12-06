@@ -1,0 +1,156 @@
+{
+  "telephone_id": "tel-suntory-aoi-22-0801",
+  "character_id": "char-aoi",
+  "audio_clip_name": "sud_vo_phone_tel-suntory-aoi-001",
+  "audio_sha256": "5b7bf8ea5e9be57bac2ed2be5785d74ef673aa7cd4f11c6e8c01a02d585d070c",
+  "model": "faster-whisper/large-v3",
+  "duration": 60.23075,
+  "processing_seconds": 4.83,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.56,
+      "text": "ハロー、僕だよ、僕。神崎梨央。",
+      "avg_logprob": -0.14370078622825502,
+      "no_speech_prob": 0.09259033203125,
+      "text_raw": "ハロー、僕だよ、僕。神崎梨央。",
+      "flags": []
+    },
+    {
+      "start": 6.140000000000001,
+      "end": 8.82,
+      "text": "何か言ってよ。冗談だよ。",
+      "avg_logprob": -0.14370078622825502,
+      "no_speech_prob": 0.09259033203125,
+      "text_raw": "何か言ってよ。冗談だよ。",
+      "flags": []
+    },
+    {
+      "start": 9.88,
+      "end": 12.14,
+      "text": "ツッコミも入れられないほど疲れているの?",
+      "avg_logprob": -0.14370078622825502,
+      "no_speech_prob": 0.09259033203125,
+      "text_raw": "ツッコミも入れられないほど疲れているの?",
+      "flags": []
+    },
+    {
+      "start": 13.540000000000001,
+      "end": 15.58,
+      "text": "これは思ったより重症だね。",
+      "avg_logprob": -0.14370078622825502,
+      "no_speech_prob": 0.09259033203125,
+      "text_raw": "これは思ったより重症だね。",
+      "flags": []
+    },
+    {
+      "start": 17.06,
+      "end": 23.36,
+      "text": "ごめんごめん。さっきのリハ終わり、ちょっと思い詰めたような顔をしていた気がしてね。",
+      "avg_logprob": -0.14370078622825502,
+      "no_speech_prob": 0.09259033203125,
+      "text_raw": "ごめんごめん。さっきのリハ終わり、ちょっと思い詰めたような顔をしていた気がしてね。",
+      "flags": []
+    },
+    {
+      "start": 24.6,
+      "end": 27.5,
+      "text": "ジュースの一つでも差し入れようかと思っていたんだよ。",
+      "avg_logprob": -0.14370078622825502,
+      "no_speech_prob": 0.09259033203125,
+      "text_raw": "ジュースの一つでも差し入れようかと思っていたんだよ。",
+      "flags": []
+    },
+    {
+      "start": 27.5,
+      "end": 31.38,
+      "text": "え、買ったばっかり?",
+      "avg_logprob": -0.2281868811881188,
+      "no_speech_prob": 0.41845703125,
+      "text_raw": "え、買ったばっかり?",
+      "flags": []
+    },
+    {
+      "start": 33.84,
+      "end": 36.6,
+      "text": "そういうのは言わない方がかっこいいんじゃない?",
+      "avg_logprob": -0.2281868811881188,
+      "no_speech_prob": 0.41845703125,
+      "text_raw": "そういうのは言わない方がかっこいいんじゃない?",
+      "flags": []
+    },
+    {
+      "start": 38.44,
+      "end": 42.4,
+      "text": "謝らないでよ、何も悪いことはしてないよ",
+      "avg_logprob": -0.2281868811881188,
+      "no_speech_prob": 0.41845703125,
+      "text_raw": "謝らないでよ、何も悪いことはしてないよ",
+      "flags": []
+    },
+    {
+      "start": 42.4,
+      "end": 45.66,
+      "text": "でも、そうだな",
+      "avg_logprob": -0.2281868811881188,
+      "no_speech_prob": 0.41845703125,
+      "text_raw": "でも、そうだな",
+      "flags": []
+    },
+    {
+      "start": 45.66,
+      "end": 49.2,
+      "text": "じゃあ、このジュースは僕がもらうから",
+      "avg_logprob": -0.2281868811881188,
+      "no_speech_prob": 0.41845703125,
+      "text_raw": "じゃあ、このジュースは僕がもらうから",
+      "flags": []
+    },
+    {
+      "start": 49.2,
+      "end": 51.18,
+      "text": "一緒に飲んでもいい?",
+      "avg_logprob": -0.2281868811881188,
+      "no_speech_prob": 0.41845703125,
+      "text_raw": "一緒に飲んでもいい?",
+      "flags": []
+    },
+    {
+      "start": 51.18,
+      "end": 54.66,
+      "text": "そっちに行くよ、場所教えて",
+      "avg_logprob": -0.2281868811881188,
+      "no_speech_prob": 0.41845703125,
+      "text_raw": "そっちに行くよ、場所教えて",
+      "flags": []
+    },
+    {
+      "start": 54.66,
+      "end": 57.3,
+      "text": "うん、わかった",
+      "avg_logprob": -0.2281868811881188,
+      "no_speech_prob": 0.41845703125,
+      "text_raw": "うん、わかった",
+      "flags": []
+    },
+    {
+      "start": 57.300000000000004,
+      "end": 59.24,
+      "text": "今から行くよ",
+      "avg_logprob": -0.3593750124176343,
+      "no_speech_prob": 0.354248046875,
+      "text_raw": "今から行くよ",
+      "flags": []
+    },
+    {
+      "start": 59.24,
+      "end": 60.06,
+      "text": "じゃあね",
+      "avg_logprob": -0.3593750124176343,
+      "no_speech_prob": 0.354248046875,
+      "text_raw": "じゃあね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

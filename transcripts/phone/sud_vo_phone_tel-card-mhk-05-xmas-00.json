@@ -1,0 +1,143 @@
+{
+  "telephone_id": "tel-card-mhk-05-xmas-00",
+  "character_id": "char-mhk",
+  "audio_clip_name": "sud_vo_phone_tel-card-mhk-05-xmas-00",
+  "audio_sha256": "61008e25904bbd4c94580f02b2d054319bd046e8136c219732526d9abd02998c",
+  "model": "faster-whisper/large-v3",
+  "duration": 55.8868125,
+  "processing_seconds": 5.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.1000000000000005,
+      "text": "今日はフランが荒れて大変だったので、いつもの居酒屋でちょっと飲んで帰ろうかと。",
+      "avg_logprob": -0.13484769358354456,
+      "no_speech_prob": 0.1343994140625,
+      "text_raw": "今日はフランが荒れて大変だったので、いつもの居酒屋でちょっと飲んで帰ろうかと。",
+      "flags": []
+    },
+    {
+      "start": 7.0200000000000005,
+      "end": 10.68,
+      "text": "あそこはちょっとって、急に声を荒げてどうしたんですか?",
+      "avg_logprob": -0.13484769358354456,
+      "no_speech_prob": 0.1343994140625,
+      "text_raw": "あそこはちょっとって、急に声を荒げてどうしたんですか?",
+      "flags": []
+    },
+    {
+      "start": 12.86,
+      "end": 19.32,
+      "text": "はあ、鳥の気持ちはしばらく行かない方がいい。ライブの打ち上げで。",
+      "avg_logprob": -0.13484769358354456,
+      "no_speech_prob": 0.1343994140625,
+      "proofread_note": "Phrase does not parse; likely a garbled place name or word, check audio",
+      "text_raw": "はあ、鳥の気持ちはしばらく行かない方がいい。ライブの打ち上げで。",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 21.16,
+      "end": 26.82,
+      "text": "あまり記憶がないのですけど、あなた、酔っ払ってそんなに暴れたんですか?",
+      "avg_logprob": -0.13484769358354456,
+      "no_speech_prob": 0.1343994140625,
+      "text_raw": "あまり記憶がないのですけど、あなた、酔っ払ってそんなに暴れたんですか?",
+      "flags": []
+    },
+    {
+      "start": 26.82,
+      "end": 31.76,
+      "text": "電波が悪くて何を言っているのかよく聞こえません",
+      "avg_logprob": -0.15713205440871178,
+      "no_speech_prob": 0.2685546875,
+      "text_raw": "電波が悪くて何を言っているのかよく聞こえません",
+      "flags": []
+    },
+    {
+      "start": 31.76,
+      "end": 33.96,
+      "text": "もう少しはっきり言ってください",
+      "avg_logprob": -0.15713205440871178,
+      "no_speech_prob": 0.2685546875,
+      "text_raw": "もう少しはっきり言ってください",
+      "flags": []
+    },
+    {
+      "start": 33.96,
+      "end": 38.56,
+      "text": "普段どうお酒を飲んでいるのか",
+      "avg_logprob": -0.15713205440871178,
+      "no_speech_prob": 0.2685546875,
+      "text_raw": "普段どうお酒を飲んでいるのか",
+      "flags": []
+    },
+    {
+      "start": 38.56,
+      "end": 42.980000000000004,
+      "text": "仕事の場でもなければ一人酒ですよ",
+      "avg_logprob": -0.15713205440871178,
+      "no_speech_prob": 0.2685546875,
+      "text_raw": "仕事の場でもなければ一人酒ですよ",
+      "flags": []
+    },
+    {
+      "start": 42.980000000000004,
+      "end": 45.68,
+      "text": "一人でやけ酒しなくて済むように",
+      "avg_logprob": -0.15713205440871178,
+      "no_speech_prob": 0.2685546875,
+      "text_raw": "一人でやけ酒しなくて済むように",
+      "flags": []
+    },
+    {
+      "start": 45.68,
+      "end": 49.36,
+      "text": "マネージャーがちゃんと仕事をしてくれればありがたいのですけど",
+      "avg_logprob": -0.15713205440871178,
+      "no_speech_prob": 0.2685546875,
+      "text_raw": "マネージャーがちゃんと仕事をしてくれればありがたいのですけど",
+      "flags": []
+    },
+    {
+      "start": 49.36,
+      "end": 51.68,
+      "text": "それでは失礼します",
+      "avg_logprob": -0.15713205440871178,
+      "no_speech_prob": 0.2685546875,
+      "text_raw": "それでは失礼します",
+      "flags": []
+    },
+    {
+      "start": 54.3,
+      "end": 54.66,
+      "text": "ええ",
+      "avg_logprob": -0.15713205440871178,
+      "no_speech_prob": 0.2685546875,
+      "text_raw": "ええ",
+      "flags": []
+    },
+    {
+      "start": 54.66,
+      "end": 55.68,
+      "text": "良いお年を",
+      "avg_logprob": -0.15713205440871178,
+      "no_speech_prob": 0.2685546875,
+      "text_raw": "良いお年を",
+      "flags": []
+    },
+    {
+      "start": 55.68,
+      "end": 57.68,
+      "text": "ありがとうございました",
+      "avg_logprob": -0.498046875,
+      "no_speech_prob": 0.94189453125,
+      "text_raw": "ありがとうございました",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

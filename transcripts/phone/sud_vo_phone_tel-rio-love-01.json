@@ -1,0 +1,151 @@
+{
+  "telephone_id": "tel-message-love-yu-26-0318",
+  "character_id": "char-rio",
+  "audio_clip_name": "sud_vo_phone_tel-rio-love-01",
+  "audio_sha256": "476ffcf5eb33808e5f4879965a0f36b9e1abfe1debb5a98430e3319f75794268",
+  "model": "faster-whisper/large-v3",
+  "duration": 52.66,
+  "processing_seconds": 2.56,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.48,
+      "text": "もしもし、私よ。",
+      "avg_logprob": -0.16043133739854248,
+      "no_speech_prob": 0.1820068359375,
+      "text_raw": "もしもし、私よ。",
+      "flags": []
+    },
+    {
+      "start": 2.48,
+      "end": 4.94,
+      "text": "誰ですかって。",
+      "avg_logprob": -0.16043133739854248,
+      "no_speech_prob": 0.1820068359375,
+      "text_raw": "誰ですかって。",
+      "flags": []
+    },
+    {
+      "start": 4.94,
+      "end": 7.16,
+      "text": "とぼけてるんじゃないわよ!",
+      "avg_logprob": -0.16043133739854248,
+      "no_speech_prob": 0.1820068359375,
+      "text_raw": "とぼけてるんじゃないわよ!",
+      "flags": []
+    },
+    {
+      "start": 7.16,
+      "end": 10.96,
+      "text": "私、神崎莉央よ!",
+      "avg_logprob": -0.16043133739854248,
+      "no_speech_prob": 0.1820068359375,
+      "proofread_note": "Idol name is 神崎莉央 (Rio), not 梨央",
+      "text_raw": "私、神崎梨央よ!",
+      "flags": []
+    },
+    {
+      "start": 10.96,
+      "end": 15.02,
+      "text": "もしこいのテスト版をこころに渡したのはあなたよね。",
+      "avg_logprob": -0.16043133739854248,
+      "no_speech_prob": 0.1820068359375,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "もしこいのテスト版をココロに渡したのはあなたよね。",
+      "flags": []
+    },
+    {
+      "start": 15.02,
+      "end": 20.48,
+      "text": "あれのせいでもしこいごっこが大流行して大変なことになってるの!",
+      "avg_logprob": -0.16043133739854248,
+      "no_speech_prob": 0.1820068359375,
+      "text_raw": "あれのせいでもしこいごっこが大流行して大変なことになってるの!",
+      "flags": []
+    },
+    {
+      "start": 20.48,
+      "end": 24.080000000000002,
+      "text": "神崎莉央役をこころ、主人公役をアイ、",
+      "avg_logprob": -0.16043133739854248,
+      "no_speech_prob": 0.1820068359375,
+      "proofread_note": "Idol names: 神崎莉央 (Rio) and 赤崎こころ (hiragana)",
+      "text_raw": "神崎梨央役をココロ、主人公役をアイ、",
+      "flags": []
+    },
+    {
+      "start": 24.080000000000002,
+      "end": 29.2,
+      "text": "ルイ役をアオイがやるっていうとてつもなくカオスな状態を。",
+      "avg_logprob": -0.16043133739854248,
+      "no_speech_prob": 0.1820068359375,
+      "text_raw": "ルイ役をアオイがやるっていうとてつもなくカオスな状態を。",
+      "flags": []
+    },
+    {
+      "start": 29.2,
+      "end": 31.72,
+      "text": "こころ、アイ、やめなさい!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.238525390625,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "ココロ、アイ、やめなさい!",
+      "flags": []
+    },
+    {
+      "start": 31.72,
+      "end": 35.04,
+      "text": "き、キスまで再現しなくていいでしょ!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.238525390625,
+      "text_raw": "き、キスまで再現しなくていいでしょ!",
+      "flags": []
+    },
+    {
+      "start": 35.04,
+      "end": 39.2,
+      "text": "アオイはなんでお風呂シーンを再現しようとしてるのよ!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.238525390625,
+      "text_raw": "アオイはなんでお風呂シーンを再現しようとしてるのよ!",
+      "flags": []
+    },
+    {
+      "start": 39.2,
+      "end": 42.56,
+      "text": "ルイと主人公にそんなシーンはなかったでしょ!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.238525390625,
+      "text_raw": "ルイと主人公にそんなシーンはなかったでしょ!",
+      "flags": []
+    },
+    {
+      "start": 42.56,
+      "end": 46.239999999999995,
+      "text": "もう!全部あなたの責任よ!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.238525390625,
+      "text_raw": "もう!全部あなたの責任よ!",
+      "flags": []
+    },
+    {
+      "start": 46.239999999999995,
+      "end": 51.019999999999996,
+      "text": "とにかく、今すぐ寮に来て、この事態を収拾させなさい!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.238525390625,
+      "text_raw": "とにかく、今すぐ寮に来て、この事態を収拾させなさい!",
+      "flags": []
+    },
+    {
+      "start": 51.019999999999996,
+      "end": 52.64,
+      "text": "わかったわね、じゃあ!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.238525390625,
+      "text_raw": "わかったわね、じゃあ!",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

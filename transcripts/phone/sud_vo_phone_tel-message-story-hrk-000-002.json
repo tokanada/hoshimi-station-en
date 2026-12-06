@@ -1,0 +1,75 @@
+{
+  "telephone_id": "tel-message-story-hrk-000-002",
+  "character_id": "char-hrk",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-hrk-000-002",
+  "audio_sha256": "61ef4581922f255800fd68dbfed1a92874dd0c37ecf9ebe62fa1ce2b9a6c56cd",
+  "model": "faster-whisper/large-v3",
+  "duration": 52.5226875,
+  "processing_seconds": 1.77,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.36,
+      "text": "もしもし?えっと、メッセージした通り、大学でね。みんな就活について盛り上がってるんだけど。",
+      "avg_logprob": -0.14807912461254574,
+      "no_speech_prob": 0.097900390625,
+      "text_raw": "もしもし?えっと、メッセージした通り、大学でね。みんな就活について盛り上がってるんだけど。",
+      "flags": []
+    },
+    {
+      "start": 11.84,
+      "end": 19.52,
+      "text": "同じ学部の子に、はるこはいつまでアイドル続けるの?本当にそれで一生暮らしていけるの?",
+      "avg_logprob": -0.14807912461254574,
+      "no_speech_prob": 0.097900390625,
+      "text_raw": "同じ学部の子に、はるこはいつまでアイドル続けるの?本当にそれで一生暮らしていけるの?",
+      "flags": []
+    },
+    {
+      "start": 19.52,
+      "end": 27.92,
+      "text": "普通に就職して、そのうち結婚とか、そういうの考えもしないの?って聞かれたの。",
+      "avg_logprob": -0.14807912461254574,
+      "no_speech_prob": 0.097900390625,
+      "text_raw": "普通に就職して、そのうち結婚とか、そういうの考えもしないの?って聞かれたの。",
+      "flags": []
+    },
+    {
+      "start": 27.92,
+      "end": 35.72,
+      "text": "私も厳しい業界だってことくらい嫌ってほどわかってはいるんだけど",
+      "avg_logprob": -0.1841362901031971,
+      "no_speech_prob": 0.256591796875,
+      "text_raw": "私も厳しい業界だってことくらい嫌ってほどわかってはいるんだけど",
+      "flags": []
+    },
+    {
+      "start": 35.72,
+      "end": 39.14,
+      "text": "少し不安になっちゃってね",
+      "avg_logprob": -0.1841362901031971,
+      "no_speech_prob": 0.256591796875,
+      "text_raw": "少し不安になっちゃってね",
+      "flags": []
+    },
+    {
+      "start": 39.14,
+      "end": 44.5,
+      "text": "それに両親も心配はしてるだろうし",
+      "avg_logprob": -0.1841362901031971,
+      "no_speech_prob": 0.256591796875,
+      "text_raw": "それに両親も心配はしてるだろうし",
+      "flags": []
+    },
+    {
+      "start": 44.5,
+      "end": 52.38,
+      "text": "ごめんね重い電話しちゃってまた相談させてそれじゃあね",
+      "avg_logprob": -0.1841362901031971,
+      "no_speech_prob": 0.256591796875,
+      "text_raw": "ごめんね重い電話しちゃってまた相談させてそれじゃあね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

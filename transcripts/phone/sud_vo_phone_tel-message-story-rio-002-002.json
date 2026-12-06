@@ -1,0 +1,66 @@
+{
+  "telephone_id": "tel-message-story-rio-002-002",
+  "character_id": "char-rio",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-rio-002-002",
+  "audio_sha256": "0b2296601993cdd9d0a0d20e84c2a2ebd397e847460dbaf433d3378cfed68659",
+  "model": "faster-whisper/large-v3",
+  "duration": 28.0345,
+  "processing_seconds": 2.74,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.140000000000001,
+      "text": "もしもし、実はコミュニケーションのこといろいろ試してみたけれど、うーん、微妙なのよ。",
+      "avg_logprob": -0.15029226918872313,
+      "no_speech_prob": 0.056549072265625,
+      "text_raw": "もしもし、実はコミュニケーションのこといろいろ試してみたけれど、うーん、微妙なのよ。",
+      "flags": []
+    },
+    {
+      "start": 8.08,
+      "end": 15.22,
+      "text": "むしろ葵から、変だよリオ、何かに取り憑かれたならお祓い行かないとって心配されてしまったわ。",
+      "avg_logprob": -0.15029226918872313,
+      "no_speech_prob": 0.056549072265625,
+      "text_raw": "むしろ葵から、変だよリオ、何かに取り憑かれたならお祓い行かないとって心配されてしまったわ。",
+      "flags": []
+    },
+    {
+      "start": 16.4,
+      "end": 19.740000000000002,
+      "text": "これは屈辱よ、やり方が間違っていたのかしら。",
+      "avg_logprob": -0.15029226918872313,
+      "no_speech_prob": 0.056549072265625,
+      "text_raw": "これは屈辱よ、やり方が間違っていたのかしら。",
+      "flags": []
+    },
+    {
+      "start": 21.080000000000002,
+      "end": 23.740000000000002,
+      "text": "けれど、諦めないものが勝利者よ。",
+      "avg_logprob": -0.15029226918872313,
+      "no_speech_prob": 0.056549072265625,
+      "text_raw": "けれど、諦めないものが勝利者よ。",
+      "flags": []
+    },
+    {
+      "start": 24.88,
+      "end": 26.42,
+      "text": "もう少し自分で考えてみるわ。",
+      "avg_logprob": -0.15029226918872313,
+      "no_speech_prob": 0.056549072265625,
+      "text_raw": "もう少し自分で考えてみるわ。",
+      "flags": []
+    },
+    {
+      "start": 27.28,
+      "end": 27.96,
+      "text": "じゃあまたね。",
+      "avg_logprob": -0.15029226918872313,
+      "no_speech_prob": 0.056549072265625,
+      "text_raw": "じゃあまたね。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

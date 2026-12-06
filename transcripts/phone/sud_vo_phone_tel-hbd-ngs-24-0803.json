@@ -1,0 +1,175 @@
+{
+  "telephone_id": "tel-hbd-ngs-24-0803",
+  "character_id": "char-ngs",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-ngs-24-0803",
+  "audio_sha256": "3a2e8c161c64e33acdbc5a462c57d69a3e7fe4329d4118a090148dbd9930043e",
+  "model": "faster-whisper/large-v3",
+  "duration": 71.8839375,
+  "processing_seconds": 4.53,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "お疲れ様です。",
+      "avg_logprob": -0.21848958693444728,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "お疲れ様です。",
+      "flags": []
+    },
+    {
+      "start": 1.54,
+      "end": 3.86,
+      "text": "えへへ、突然ごめんなさい。",
+      "avg_logprob": -0.21848958693444728,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "えへへ、突然ごめんなさい。",
+      "flags": []
+    },
+    {
+      "start": 4.78,
+      "end": 8.48,
+      "text": "実は締めに、やってもらいたいことがあるんです。",
+      "avg_logprob": -0.21848958693444728,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "実は締めに、やってもらいたいことがあるんです。",
+      "flags": []
+    },
+    {
+      "start": 9.72,
+      "end": 14.280000000000001,
+      "text": "私の好きな恋愛小説と同じセリフを言ってもらいたくて。",
+      "avg_logprob": -0.21848958693444728,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "私の好きな恋愛小説と同じセリフを言ってもらいたくて。",
+      "flags": []
+    },
+    {
+      "start": 15.5,
+      "end": 16.54,
+      "text": "いいですか?",
+      "avg_logprob": -0.21848958693444728,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "いいですか?",
+      "flags": []
+    },
+    {
+      "start": 18.0,
+      "end": 18.52,
+      "text": "はーい!",
+      "avg_logprob": -0.21848958693444728,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "はーい!",
+      "flags": []
+    },
+    {
+      "start": 19.38,
+      "end": 24.1,
+      "text": "早速ですが、気になる男の子との電話のシーンでして、",
+      "avg_logprob": -0.21848958693444728,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "早速ですが、気になる男の子との電話のシーンでして、",
+      "flags": []
+    },
+    {
+      "start": 25.04,
+      "end": 28.080000000000002,
+      "text": "私がセリフを言うので続けてくださいね。",
+      "avg_logprob": -0.21848958693444728,
+      "no_speech_prob": 0.416748046875,
+      "text_raw": "私がセリフを言うので続けてくださいね。",
+      "flags": []
+    },
+    {
+      "start": 28.080000000000002,
+      "end": 33.2,
+      "text": "お前といると毎日が特別な日に感じるんだ",
+      "avg_logprob": -0.26253255270421505,
+      "no_speech_prob": 0.302978515625,
+      "text_raw": "お前といると毎日が特別な日に感じるんだ",
+      "flags": []
+    },
+    {
+      "start": 33.2,
+      "end": 37.28,
+      "text": "だからずっと一緒にいれたら",
+      "avg_logprob": -0.26253255270421505,
+      "no_speech_prob": 0.302978515625,
+      "text_raw": "だからずっと一緒にいれたら",
+      "flags": []
+    },
+    {
+      "start": 37.28,
+      "end": 39.22,
+      "text": "なんてな",
+      "avg_logprob": -0.26253255270421505,
+      "no_speech_prob": 0.302978515625,
+      "text_raw": "なんてな",
+      "flags": []
+    },
+    {
+      "start": 54.480000000000004,
+      "end": 57.660000000000004,
+      "text": "はぁ、とってもいい声ですね",
+      "avg_logprob": -0.26253255270421505,
+      "no_speech_prob": 0.302978515625,
+      "text_raw": "はぁ、とってもいい声ですね",
+      "flags": []
+    },
+    {
+      "start": 57.660000000000004,
+      "end": 60.2,
+      "text": "胸がキュンキュンしてきました",
+      "avg_logprob": -0.20194575021851738,
+      "no_speech_prob": 0.6865234375,
+      "text_raw": "胸がキュンキュンしてきました",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 60.2,
+      "end": 64.14,
+      "text": "日記にも書いておきますね",
+      "avg_logprob": -0.20194575021851738,
+      "no_speech_prob": 0.6865234375,
+      "text_raw": "日記にも書いておきますね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 64.14,
+      "end": 66.46000000000001,
+      "text": "締めに素敵なプレゼント",
+      "avg_logprob": -0.20194575021851738,
+      "no_speech_prob": 0.6865234375,
+      "text_raw": "締めに素敵なプレゼント",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 66.46000000000001,
+      "end": 68.78,
+      "text": "本当にありがとうございました",
+      "avg_logprob": -0.20194575021851738,
+      "no_speech_prob": 0.6865234375,
+      "text_raw": "本当にありがとうございました",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 68.78,
+      "end": 71.7,
+      "text": "それでは失礼します",
+      "avg_logprob": -0.20194575021851738,
+      "no_speech_prob": 0.6865234375,
+      "text_raw": "それでは失礼します",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

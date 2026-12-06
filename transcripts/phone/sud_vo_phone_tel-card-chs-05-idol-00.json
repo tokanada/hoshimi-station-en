@@ -1,0 +1,87 @@
+{
+  "telephone_id": "tel-card-chs-05-idol-00",
+  "character_id": "char-chs",
+  "audio_clip_name": "sud_vo_phone_tel-card-chs-05-idol-00",
+  "audio_sha256": "47c37736620f366c3efd318f9f382142b585a6035e48a78af43ffe823d2887b8",
+  "model": "faster-whisper/large-v3",
+  "duration": 50.1115,
+  "processing_seconds": 2.11,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.84,
+      "text": "もしもし、お疲れ様です。",
+      "avg_logprob": -0.15104167208527075,
+      "no_speech_prob": 0.034027099609375,
+      "text_raw": "もしもし、お疲れ様です。",
+      "flags": []
+    },
+    {
+      "start": 4.04,
+      "end": 15.88,
+      "text": "えっと、もし今後星見プロの合同イベントなんかがあった時のために、以前作った種子を新しく全員分作ろうかなって思ってるんです。",
+      "avg_logprob": -0.15104167208527075,
+      "no_speech_prob": 0.034027099609375,
+      "proofread_note": "種子 is likely シュシュ, the same item as the scrunchies in tel-card-chs-05-fest-00",
+      "text_raw": "えっと、もし今後星見プロの合同イベントなんかがあった時のために、以前作った種子を新しく全員分作ろうかなって思ってるんです。",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 17.240000000000002,
+      "end": 27.3,
+      "text": "トリエルやリズノワの皆さんとも仲はいいんですけど、まだみんな気を使ってるところもほんの少しあって。",
+      "avg_logprob": -0.15104167208527075,
+      "no_speech_prob": 0.034027099609375,
+      "text_raw": "トリエルやリズノアの皆さんとも仲はいいんですけど、まだみんな気を使ってるところもほんの少しあって。",
+      "flags": []
+    },
+    {
+      "start": 27.3,
+      "end": 33.24,
+      "text": "なんだかもう少し一体感が欲しいなって",
+      "avg_logprob": -0.14833191842646212,
+      "no_speech_prob": 0.1436767578125,
+      "text_raw": "なんだかもう少し一体感が欲しいなって",
+      "flags": []
+    },
+    {
+      "start": 33.24,
+      "end": 35.54,
+      "text": "はるこさんとお話ししてたんです",
+      "avg_logprob": -0.14833191842646212,
+      "no_speech_prob": 0.1436767578125,
+      "text_raw": "はるこさんとお話ししてたんです",
+      "flags": []
+    },
+    {
+      "start": 35.54,
+      "end": 41.92,
+      "text": "だから私もちょっとでも役に立ちたいって考えてみました",
+      "avg_logprob": -0.14833191842646212,
+      "no_speech_prob": 0.1436767578125,
+      "text_raw": "だから私もちょっとでも役に立ちたいって考えてみました",
+      "flags": []
+    },
+    {
+      "start": 41.92,
+      "end": 48.519999999999996,
+      "text": "じゃあデザイン案ができたらご相談させてくださいね",
+      "avg_logprob": -0.14833191842646212,
+      "no_speech_prob": 0.1436767578125,
+      "text_raw": "じゃあデザイン案ができたらご相談させてくださいね",
+      "flags": []
+    },
+    {
+      "start": 48.519999999999996,
+      "end": 49.96,
+      "text": "失礼します",
+      "avg_logprob": -0.14833191842646212,
+      "no_speech_prob": 0.1436767578125,
+      "text_raw": "失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

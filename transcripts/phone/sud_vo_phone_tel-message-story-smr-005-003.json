@@ -1,0 +1,103 @@
+{
+  "telephone_id": "tel-message-story-smr-005-003",
+  "character_id": "char-smr",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-smr-005-003",
+  "audio_sha256": "f106602567090452ed7b2e29bb5d0372e72fca79e95eb7ed635dcbdfeea1ca02",
+  "model": "faster-whisper/large-v3",
+  "duration": 57.9084375,
+  "processing_seconds": 4.47,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.82,
+      "text": "あ、お疲れ様です。クラスの友達のことなんですけど、あれから私も一緒に遊んでみたんです。",
+      "avg_logprob": -0.09920247597619891,
+      "no_speech_prob": 0.06646728515625,
+      "text_raw": "あ、お疲れ様です。クラスの友達のことなんですけど、あれから私も一緒に遊んでみたんです。",
+      "flags": []
+    },
+    {
+      "start": 8.88,
+      "end": 23.98,
+      "text": "この力、まさか奴なのか!とか、この右目に封印された力を解き放つしかない!とか、真似して遊んでみたらすっごく楽しそうにしてくれました。",
+      "avg_logprob": -0.09920247597619891,
+      "no_speech_prob": 0.06646728515625,
+      "text_raw": "この力、まさか奴なのか!とか、この右目に封印された力を解き放つしかない!とか、真似して遊んでみたらすっごく楽しそうにしてくれました。",
+      "flags": []
+    },
+    {
+      "start": 23.98,
+      "end": 31.32,
+      "text": "あと表紙に魔法陣が書かれたノートを見せてくれたんですけど",
+      "avg_logprob": -0.08739837325685393,
+      "no_speech_prob": 0.62548828125,
+      "text_raw": "あと表紙に魔法陣が書かれたノートを見せてくれたんですけど",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 31.32,
+      "end": 35.0,
+      "text": "難しそうな言葉がいっぱい書いてあったんです",
+      "avg_logprob": -0.08739837325685393,
+      "no_speech_prob": 0.62548828125,
+      "text_raw": "難しそうな言葉がいっぱい書いてあったんです",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 35.0,
+      "end": 42.74,
+      "text": "こんなにいっぱい書けるなんて小説家さんになれるよって言ったら真っ赤になって照れちゃってて",
+      "avg_logprob": -0.08739837325685393,
+      "no_speech_prob": 0.62548828125,
+      "text_raw": "こんなにいっぱい書けるなんて小説家さんになれるよって言ったら真っ赤になって照れちゃってて",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 44.74,
+      "end": 48.7,
+      "text": "いつかあの子が原作の映画とかに出れたらいいな",
+      "avg_logprob": -0.08739837325685393,
+      "no_speech_prob": 0.62548828125,
+      "text_raw": "いつかあの子が原作の映画とかに出れたらいいな",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 48.7,
+      "end": 53.92,
+      "text": "マネージャーさんのおかげでまたお友達と仲良くなれました",
+      "avg_logprob": -0.08739837325685393,
+      "no_speech_prob": 0.62548828125,
+      "text_raw": "マネージャーさんのおかげでまたお友達と仲良くなれました",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 53.92,
+      "end": 55.32,
+      "text": "ありがとうございます",
+      "avg_logprob": -0.3149414174258709,
+      "no_speech_prob": 0.07763671875,
+      "text_raw": "ありがとうございます",
+      "flags": []
+    },
+    {
+      "start": 55.32,
+      "end": 57.72,
+      "text": "それではまた",
+      "avg_logprob": -0.3149414174258709,
+      "no_speech_prob": 0.07763671875,
+      "text_raw": "それではまた",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

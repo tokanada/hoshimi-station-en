@@ -1,0 +1,33 @@
+{
+  "telephone_id": "tel-message-story-ktn-003-001",
+  "character_id": "char-ktn",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-ktn-003-001",
+  "audio_sha256": "be86cd7bb42393915f2687d0c40040e181ac0e69a5fedae64dc081d916034dfa",
+  "model": "faster-whisper/large-v3",
+  "duration": 33.5125,
+  "processing_seconds": 1.33,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 21.12,
+      "text": "もしもし、えっと、テストが近いので控室でも勉強していたんですけど、スタッフさんからどこでも勉強しているなんて偉い、勉強もできるんですねって言われてしまって、ついつい、まあこの程度は、て、できる子ぶってしまったんです。",
+      "avg_logprob": -0.13170956443337833,
+      "no_speech_prob": 0.340576171875,
+      "proofread_note": "できる子ぶって (pretending to be capable) is meant; こぼって is a garble (call title confirms 出来る子ぶった)",
+      "text_raw": "もしもし、えっと、テストが近いので控室でも勉強していたんですけど、スタッフさんからどこでも勉強しているなんて偉い、勉強もできるんですねって言われてしまって、ついつい、まあこの程度は、て、できるこぼってしまったんです。",
+      "flags": []
+    },
+    {
+      "start": 21.12,
+      "end": 33.32,
+      "text": "え、大丈夫でしょうか。芸能界って、学歴詐称とかそういうの敏感だから、心配になってきて。また、連絡しますね。",
+      "avg_logprob": -0.2184103267348331,
+      "no_speech_prob": 0.626953125,
+      "text_raw": "え、大丈夫でしょうか。芸能界って、学歴詐称とかそういうの敏感だから、心配になってきて。また、連絡しますね。",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

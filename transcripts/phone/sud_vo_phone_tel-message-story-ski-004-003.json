@@ -1,0 +1,120 @@
+{
+  "telephone_id": "tel-message-story-ski-004-003",
+  "character_id": "char-ski",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-ski-004-003",
+  "audio_sha256": "e063d2fcb487c3bf2837cfb879c12be33b16f4cd82d4f71cc6c55619a0dc3d33",
+  "model": "faster-whisper/large-v3",
+  "duration": 45.346,
+  "processing_seconds": 4.09,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 16.34,
+      "text": "もしもしマネージャー?昨日の音楽番組見ましたか?やっぱりいいですよね。マイペースで片付けない。最後の片付けないっていうポーズとか可愛すぎて、もう何度もリピートしてしまいました。",
+      "avg_logprob": -0.13638392175946917,
+      "no_speech_prob": 0.200927734375,
+      "text_raw": "もしもしマネージャー?昨日の音楽番組見ましたか?やっぱりいいですよね。マイペースで片付けない。最後の片付けないっていうポーズとか可愛すぎて、もう何度もリピートしてしまいました。",
+      "flags": []
+    },
+    {
+      "start": 16.34,
+      "end": 20.64,
+      "text": "カナさんの真似ばっかりしてるって言われていたこともありますけど",
+      "avg_logprob": -0.1357834480807815,
+      "no_speech_prob": 0.63232421875,
+      "text_raw": "カナさんの真似ばっかりしてるって言われていたこともありますけど",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 20.64,
+      "end": 24.34,
+      "text": "噂によると事務所の方針だったみたいですね",
+      "avg_logprob": -0.1357834480807815,
+      "no_speech_prob": 0.63232421875,
+      "text_raw": "噂によると事務所の方針だったみたいですね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 24.34,
+      "end": 28.46,
+      "text": "もちろんそういった戦略は大事なのかもしれませんが",
+      "avg_logprob": -0.1357834480807815,
+      "no_speech_prob": 0.63232421875,
+      "text_raw": "もちろんそういった戦略は大事なのかもしれませんが",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 28.46,
+      "end": 30.02,
+      "text": "ファンの一人としては",
+      "avg_logprob": -0.1357834480807815,
+      "no_speech_prob": 0.63232421875,
+      "text_raw": "ファンの一人としては",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 30.02,
+      "end": 33.42,
+      "text": "彼女たちなりの独自の世界観が好きだっただけに許せません",
+      "avg_logprob": -0.1357834480807815,
+      "no_speech_prob": 0.63232421875,
+      "text_raw": "彼女たちなりの独自の世界観が好きだっただけに許せません",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 33.42,
+      "end": 35.74,
+      "text": "その点星見プロは",
+      "avg_logprob": -0.1357834480807815,
+      "no_speech_prob": 0.63232421875,
+      "text_raw": "その点星見プロは",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 35.74,
+      "end": 40.68,
+      "text": "すみません話長いですよね",
+      "avg_logprob": -0.1357834480807815,
+      "no_speech_prob": 0.63232421875,
+      "text_raw": "すみません話長いですよね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 40.68,
+      "end": 43.66,
+      "text": "また今度メッセージでお伝えします",
+      "avg_logprob": -0.1357834480807815,
+      "no_speech_prob": 0.63232421875,
+      "text_raw": "また今度メッセージでお伝えします",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 43.66,
+      "end": 44.68,
+      "text": "それでは",
+      "avg_logprob": -0.1357834480807815,
+      "no_speech_prob": 0.63232421875,
+      "text_raw": "それでは",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

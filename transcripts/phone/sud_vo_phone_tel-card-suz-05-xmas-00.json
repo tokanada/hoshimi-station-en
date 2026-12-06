@@ -1,0 +1,99 @@
+{
+  "telephone_id": "tel-card-suz-05-xmas-00",
+  "character_id": "char-suz",
+  "audio_clip_name": "sud_vo_phone_tel-card-suz-05-xmas-00",
+  "audio_sha256": "34877e2624eb13bd7c478362dd386180ce44fea34ee3e79f0f9b11b5fa4dd6b0",
+  "model": "faster-whisper/large-v3",
+  "duration": 55.7649375,
+  "processing_seconds": 4.34,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "私ですわ。クリスマスプレゼント、開けてみましたの。",
+      "avg_logprob": -0.11461901006429162,
+      "no_speech_prob": 0.677734375,
+      "text_raw": "私ですわ。クリスマスプレゼント、開けてみましたの。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 5.1000000000000005,
+      "end": 9.120000000000001,
+      "text": "粉雪のように可憐な私に、ぴったりの代物ですのね。",
+      "avg_logprob": -0.11461901006429162,
+      "no_speech_prob": 0.677734375,
+      "text_raw": "粉雪のように可憐な私に、ぴったりの代物ですのね。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 10.06,
+      "end": 12.52,
+      "text": "このティーポットで、お茶会を開きますわ。",
+      "avg_logprob": -0.11461901006429162,
+      "no_speech_prob": 0.677734375,
+      "text_raw": "このティーポットで、お茶会を開きますわ。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 13.56,
+      "end": 19.7,
+      "text": "私の好みを把握しているなんて、サンタさんもいい心がけで、嬉しくなってしまいましたわ。",
+      "avg_logprob": -0.11461901006429162,
+      "no_speech_prob": 0.677734375,
+      "text_raw": "私の好みを把握しているなんて、サンタさんもいい心がけで、嬉しくなってしまいましたわ。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 20.48,
+      "end": 24.64,
+      "text": "もう今から、来年のクリスマスが待ち遠しくなってしまいます。",
+      "avg_logprob": -0.11461901006429162,
+      "no_speech_prob": 0.677734375,
+      "text_raw": "もう今から、来年のクリスマスが待ち遠しくなってしまいます。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 25.54,
+      "end": 29.02,
+      "text": "どうしてクリスマスは、一年に一度しかないのでしょう。",
+      "avg_logprob": -0.11461901006429162,
+      "no_speech_prob": 0.677734375,
+      "text_raw": "どうしてクリスマスは、一年に一度しかないのでしょう。",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 30.0,
+      "end": 42.0,
+      "text": "想像したら、どんどん寂しくなってきましたわ。この後、先日の続きを、参事会をしませんこと?",
+      "avg_logprob": -0.20026676483997485,
+      "no_speech_prob": 0.395263671875,
+      "proofread_note": "参事会 does not fit; likely a different word (e.g. an activity name), audio check needed",
+      "text_raw": "想像したら、どんどん寂しくなってきましたわ。この後、先日の続きを、参事会をしませんこと?",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 42.0,
+      "end": 59.0,
+      "text": "仕事?うーん、それは仕方がないですわね。では、メイにでも声をかけてみますわ。それでは、ごきげんよう。",
+      "avg_logprob": -0.20026676483997485,
+      "no_speech_prob": 0.395263671875,
+      "text_raw": "仕事?うーん、それは仕方がないですわね。では、メイにでも声をかけてみますわ。それでは、ごきげんよう。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

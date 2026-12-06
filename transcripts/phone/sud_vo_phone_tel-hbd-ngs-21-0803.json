@@ -1,0 +1,75 @@
+{
+  "telephone_id": "tel-hbd-ngs-21-0803",
+  "character_id": "char-ngs",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-ngs-21-0803",
+  "audio_sha256": "dfe629948f8f5eb7cd3a454c1dcc3b3701f2bb909e2d56ed110684da38d36f30",
+  "model": "faster-whisper/large-v3",
+  "duration": 31.345,
+  "processing_seconds": 2.7,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5600000000000005,
+      "text": "もしもし?ありえませんよ!12月25日といえば!",
+      "avg_logprob": -0.1638221121751345,
+      "no_speech_prob": 0.33642578125,
+      "text_raw": "もしもし?ありえませんよ!12月25日といえば!",
+      "flags": []
+    },
+    {
+      "start": 6.48,
+      "end": 12.0,
+      "text": "コトノちゃんの誕生日じゃないですか!こんな大事なことを忘れちゃってるなんて!",
+      "avg_logprob": -0.1638221121751345,
+      "no_speech_prob": 0.33642578125,
+      "text_raw": "コトノちゃんの誕生日じゃないですか!こんな大事なことを忘れちゃってるなんて!",
+      "flags": []
+    },
+    {
+      "start": 12.66,
+      "end": 16.88,
+      "text": "もう!爪が甘いです!しっかりしてくださいね!",
+      "avg_logprob": -0.1638221121751345,
+      "no_speech_prob": 0.33642578125,
+      "text_raw": "もう!爪が甘いです!しっかりしてくださいね!",
+      "flags": []
+    },
+    {
+      "start": 17.44,
+      "end": 24.18,
+      "text": "私にこんな素敵なプレゼントを用意してくださったくらいなんですから、マネージャーはやればできる子です!",
+      "avg_logprob": -0.1638221121751345,
+      "no_speech_prob": 0.33642578125,
+      "text_raw": "私にこんな素敵なプレゼントを用意してくださったくらいなんですから、マネージャーはやればできる子です!",
+      "flags": []
+    },
+    {
+      "start": 24.68,
+      "end": 25.84,
+      "text": "では、失礼します!",
+      "avg_logprob": -0.1638221121751345,
+      "no_speech_prob": 0.33642578125,
+      "text_raw": "では、失礼します!",
+      "flags": []
+    },
+    {
+      "start": 26.46,
+      "end": 29.8,
+      "text": "あ、プレゼント本当にありがとうございます!",
+      "avg_logprob": -0.1638221121751345,
+      "no_speech_prob": 0.33642578125,
+      "text_raw": "あ、プレゼント本当にありがとうございます!",
+      "flags": []
+    },
+    {
+      "start": 30.0,
+      "end": 31.08,
+      "text": "では",
+      "avg_logprob": -0.450439453125,
+      "no_speech_prob": 0.48291015625,
+      "text_raw": "では",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

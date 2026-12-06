@@ -1,0 +1,140 @@
+{
+  "telephone_id": "tel-card-rio-05-mizg-02",
+  "character_id": "char-rio",
+  "audio_clip_name": "sud_vo_phone_tel-card-rio-05-mizg-02",
+  "audio_sha256": "4c9beb3bb8aa3cc8790dd4209b9f645798ad7fc6b4078d34d1450477d9f10653",
+  "model": "faster-whisper/large-v3",
+  "duration": 53.7544375,
+  "processing_seconds": 4.48,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.78,
+      "text": "もしもし、ちょっといいかしら。別に相談ってほどのことじゃないけど。",
+      "avg_logprob": -0.14508928039244243,
+      "no_speech_prob": 0.2015380859375,
+      "text_raw": "もしもし、ちょっといいかしら。別に相談ってほどのことじゃないけど。",
+      "flags": []
+    },
+    {
+      "start": 6.22,
+      "end": 10.3,
+      "text": "葵、あなたに何か言ってなかった?言ってない?",
+      "avg_logprob": -0.14508928039244243,
+      "no_speech_prob": 0.2015380859375,
+      "text_raw": "葵、あなたに何か言ってなかった?言ってない?",
+      "flags": []
+    },
+    {
+      "start": 11.42,
+      "end": 11.78,
+      "text": "そう。",
+      "avg_logprob": -0.14508928039244243,
+      "no_speech_prob": 0.2015380859375,
+      "text_raw": "そう。",
+      "flags": []
+    },
+    {
+      "start": 13.040000000000001,
+      "end": 16.48,
+      "text": "ううん、喧嘩じゃないの。意見のすれ違い。",
+      "avg_logprob": -0.14508928039244243,
+      "no_speech_prob": 0.2015380859375,
+      "text_raw": "ううん、喧嘩じゃないの。意見のすれ違い。",
+      "flags": []
+    },
+    {
+      "start": 17.6,
+      "end": 23.56,
+      "text": "あの子は私よりもずっとリズノワールらしさを大切にしてるから、思うところがあるみたいで。",
+      "avg_logprob": -0.14508928039244243,
+      "no_speech_prob": 0.2015380859375,
+      "proofread_note": "Group is LizNoir (リズノワ / リズノワール); リズノア is not a known form",
+      "text_raw": "あの子は私よりもずっとリズノアらしさを大切にしてるから、思うところがあるみたいで。",
+      "flags": []
+    },
+    {
+      "start": 24.84,
+      "end": 28.32,
+      "text": "もちろん、私だってリズノワールらしさを失いたくなんてない。",
+      "avg_logprob": -0.14508928039244243,
+      "no_speech_prob": 0.2015380859375,
+      "proofread_note": "Group is LizNoir (リズノワ / リズノワール); リズノア is not a known form",
+      "text_raw": "もちろん、私だってリズノアらしさを失いたくなんてない。",
+      "flags": []
+    },
+    {
+      "start": 28.32,
+      "end": 32.26,
+      "text": "でも、もっと前に進みたいの",
+      "avg_logprob": -0.19917762718702617,
+      "no_speech_prob": 0.0875244140625,
+      "text_raw": "でも、もっと前に進みたいの",
+      "flags": []
+    },
+    {
+      "start": 32.26,
+      "end": 34.38,
+      "text": "葵のためにもね",
+      "avg_logprob": -0.19917762718702617,
+      "no_speech_prob": 0.0875244140625,
+      "text_raw": "葵のためにもね",
+      "flags": []
+    },
+    {
+      "start": 34.38,
+      "end": 40.2,
+      "text": "あの子は、一年間も私のためにステージに立たずに待っていてくれたから",
+      "avg_logprob": -0.19917762718702617,
+      "no_speech_prob": 0.0875244140625,
+      "text_raw": "あの子は、一年間も私のためにステージに立たずに待っていてくれたから",
+      "flags": []
+    },
+    {
+      "start": 40.2,
+      "end": 43.72,
+      "text": "これから先、どうすればいいのか",
+      "avg_logprob": -0.19917762718702617,
+      "no_speech_prob": 0.0875244140625,
+      "text_raw": "これから先、どうすればいいのか",
+      "flags": []
+    },
+    {
+      "start": 43.72,
+      "end": 45.84,
+      "text": "答えはまだ出ていないけど",
+      "avg_logprob": -0.19917762718702617,
+      "no_speech_prob": 0.0875244140625,
+      "text_raw": "答えはまだ出ていないけど",
+      "flags": []
+    },
+    {
+      "start": 45.84,
+      "end": 50.519999999999996,
+      "text": "そうね、よく話し合ってみるわ",
+      "avg_logprob": -0.19917762718702617,
+      "no_speech_prob": 0.0875244140625,
+      "text_raw": "そうね、よく話し合ってみるわ",
+      "flags": []
+    },
+    {
+      "start": 50.519999999999996,
+      "end": 51.66,
+      "text": "ありがとう",
+      "avg_logprob": -0.19917762718702617,
+      "no_speech_prob": 0.0875244140625,
+      "text_raw": "ありがとう",
+      "flags": []
+    },
+    {
+      "start": 51.66,
+      "end": 53.66,
+      "text": "じゃあ、またね",
+      "avg_logprob": -0.19917762718702617,
+      "no_speech_prob": 0.0875244140625,
+      "text_raw": "じゃあ、またね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

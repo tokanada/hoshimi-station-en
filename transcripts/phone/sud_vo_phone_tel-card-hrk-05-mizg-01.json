@@ -1,0 +1,66 @@
+{
+  "telephone_id": "tel-card-hrk-05-mizg-01",
+  "character_id": "char-hrk",
+  "audio_clip_name": "sud_vo_phone_tel-card-hrk-05-mizg-01",
+  "audio_sha256": "243a7af46adf4cee3bd46f9b890eb64bf524e35a4b5c40e0a1d7fd01bf8f4daa",
+  "model": "faster-whisper/large-v3",
+  "duration": 40.2425625,
+  "processing_seconds": 1.78,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.84,
+      "text": "あ、もしもし?あのね、沖縄から帰ってきて考えてたんだけど、私もね、君を支えたいなって思ったの。",
+      "avg_logprob": -0.16087030018529586,
+      "no_speech_prob": 0.10211181640625,
+      "text_raw": "あ、もしもし?あのね、沖縄から帰ってきて考えてたんだけど、私もね、君を支えたいなって思ったの。",
+      "flags": []
+    },
+    {
+      "start": 13.36,
+      "end": 27.92,
+      "text": "ほら、私がみんなのお姉さんって言ってくれたでしょ?だから、その力を発揮っていうか、君にもよっかかれる存在って必要じゃないかなって。",
+      "avg_logprob": -0.16087030018529586,
+      "no_speech_prob": 0.10211181640625,
+      "text_raw": "ほら、私がみんなのお姉さんって言ってくれたでしょ?だから、その力を発揮っていうか、君にもよっかかれる存在って必要じゃないかなって。",
+      "flags": []
+    },
+    {
+      "start": 27.92,
+      "end": 32.96,
+      "text": "だからきつい時は遠慮しなくていいんだからね",
+      "avg_logprob": -0.18718750566244124,
+      "no_speech_prob": 0.26220703125,
+      "text_raw": "だからきつい時は遠慮しなくていいんだからね",
+      "flags": []
+    },
+    {
+      "start": 32.96,
+      "end": 36.82,
+      "text": "いつでも春子さんの胸に飛び込んでらっしゃい",
+      "avg_logprob": -0.18718750566244124,
+      "no_speech_prob": 0.26220703125,
+      "text_raw": "いつでも春子さんの胸に飛び込んでらっしゃい",
+      "flags": []
+    },
+    {
+      "start": 36.82,
+      "end": 38.84,
+      "text": "オッケー",
+      "avg_logprob": -0.18718750566244124,
+      "no_speech_prob": 0.26220703125,
+      "text_raw": "オッケー",
+      "flags": []
+    },
+    {
+      "start": 38.84,
+      "end": 40.1,
+      "text": "それじゃあね",
+      "avg_logprob": -0.18718750566244124,
+      "no_speech_prob": 0.26220703125,
+      "text_raw": "それじゃあね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

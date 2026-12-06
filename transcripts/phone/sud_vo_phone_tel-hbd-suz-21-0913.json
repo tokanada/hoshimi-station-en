@@ -1,0 +1,94 @@
+{
+  "telephone_id": "tel-hbd-suz-21-0913",
+  "character_id": "char-suz",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-suz-21-0913",
+  "audio_sha256": "992d6896ba3f72f57da36d4f36ade0def0f9f68f70d9cc5b4e8993c08e298f03",
+  "model": "faster-whisper/large-v3",
+  "duration": 42.667875,
+  "processing_seconds": 1.72,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "もしもし、マネージャー。まずはお礼申し上げますわ。ありがとうございます。",
+      "avg_logprob": -0.17003676044840774,
+      "no_speech_prob": 0.1256103515625,
+      "text_raw": "もしもし、マネージャー。まずはお礼申し上げますわ。ありがとうございます。",
+      "flags": []
+    },
+    {
+      "start": 6.58,
+      "end": 14.44,
+      "text": "このなるみやすずには、最高級のものがふさわしいとはいえ、なかなかの一品をいただけて感謝ですわ。",
+      "avg_logprob": -0.17003676044840774,
+      "no_speech_prob": 0.1256103515625,
+      "text_raw": "このなるみやすずには、最高級のものがふさわしいとはいえ、なかなかの一品をいただけて感謝ですわ。",
+      "flags": []
+    },
+    {
+      "start": 15.66,
+      "end": 23.86,
+      "text": "ですが、一緒に入っていた、正しいお小遣いの使い方って本、あれなんなんですの?",
+      "avg_logprob": -0.17003676044840774,
+      "no_speech_prob": 0.1256103515625,
+      "text_raw": "ですが、一緒に入っていた、正しいお小遣いの使い方って本、あれなんなんですの?",
+      "flags": []
+    },
+    {
+      "start": 24.52,
+      "end": 27.98,
+      "text": "どう見ても、小学校中学年向けのご本でしたよ!",
+      "avg_logprob": -0.17003676044840774,
+      "no_speech_prob": 0.1256103515625,
+      "text_raw": "どう見ても、小学校中学年向けのご本でしたよ!",
+      "flags": []
+    },
+    {
+      "start": 27.98,
+      "end": 32.38,
+      "text": "私には一番必要ですって",
+      "avg_logprob": -0.20813679695129395,
+      "no_speech_prob": 0.267578125,
+      "text_raw": "私には一番必要ですって",
+      "flags": []
+    },
+    {
+      "start": 32.38,
+      "end": 34.78,
+      "text": "納得いきませんわ",
+      "avg_logprob": -0.20813679695129395,
+      "no_speech_prob": 0.267578125,
+      "text_raw": "納得いきませんわ",
+      "flags": []
+    },
+    {
+      "start": 34.78,
+      "end": 37.56,
+      "text": "交換してくださいまし",
+      "avg_logprob": -0.20813679695129395,
+      "no_speech_prob": 0.267578125,
+      "proofread_note": "ending should be the ですわ-register まし, not マシン",
+      "text_raw": "交換してくださいマシン",
+      "flags": []
+    },
+    {
+      "start": 37.56,
+      "end": 41.32,
+      "text": "今度一緒に私に見合った本を買いに行きますわよ",
+      "avg_logprob": -0.20813679695129395,
+      "no_speech_prob": 0.267578125,
+      "text_raw": "今度一緒に私に見合った本を買いに行きますわよ",
+      "flags": []
+    },
+    {
+      "start": 41.32,
+      "end": 42.28,
+      "text": "それでは",
+      "avg_logprob": -0.20813679695129395,
+      "no_speech_prob": 0.267578125,
+      "text_raw": "それでは",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

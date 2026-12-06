@@ -1,0 +1,150 @@
+{
+  "telephone_id": "tel-card-ski-05-link-00",
+  "character_id": "char-ski",
+  "audio_clip_name": "sud_vo_phone_tel-card-ski-05-link-00",
+  "audio_sha256": "a65d655652203aa985cea4eebd58573534e2d731d6178780643fdef62e2d7cfe",
+  "model": "faster-whisper/large-v3",
+  "duration": 66.6111875,
+  "processing_seconds": 4.8,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.88,
+      "text": "もしもし、マネージャー。今、お時間よろしいでしょうか?",
+      "avg_logprob": -0.18837616711019356,
+      "no_speech_prob": 0.12384033203125,
+      "text_raw": "もしもし、マネージャー。今、お時間よろしいでしょうか?",
+      "flags": []
+    },
+    {
+      "start": 6.12,
+      "end": 10.32,
+      "text": "はい!おかげさまで、ミニライブは無事成功しました!",
+      "avg_logprob": -0.18837616711019356,
+      "no_speech_prob": 0.12384033203125,
+      "text_raw": "はい!おかげさまで、ミニライブは無事成功しました!",
+      "flags": []
+    },
+    {
+      "start": 11.5,
+      "end": 14.48,
+      "text": "電話をかけたのは別の理由がありまして。",
+      "avg_logprob": -0.18837616711019356,
+      "no_speech_prob": 0.12384033203125,
+      "text_raw": "電話をかけたのは別の理由がありまして。",
+      "flags": []
+    },
+    {
+      "start": 16.26,
+      "end": 21.88,
+      "text": "その、今回、千紗との関係を改めて考えることができました。",
+      "avg_logprob": -0.18837616711019356,
+      "no_speech_prob": 0.12384033203125,
+      "proofread_note": "Idol 白石千紗 is written 千紗 (千佐 is a different kanji).",
+      "text_raw": "その、今回、千佐との関係を改めて考えることができました。",
+      "flags": []
+    },
+    {
+      "start": 23.38,
+      "end": 27.44,
+      "text": "私は姉として、千紗を守らなくちゃって考えていましたが、",
+      "avg_logprob": -0.18837616711019356,
+      "no_speech_prob": 0.12384033203125,
+      "proofread_note": "Idol 白石千紗 is written 千紗.",
+      "text_raw": "私は姉として、千佐を守らなくちゃって考えていましたが、",
+      "flags": []
+    },
+    {
+      "start": 27.44,
+      "end": 30.66,
+      "text": "ちさは思っていた以上に成長していて",
+      "avg_logprob": -0.22318672250818322,
+      "no_speech_prob": 0.70458984375,
+      "text_raw": "ちさは思っていた以上に成長していて",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 30.66,
+      "end": 37.3,
+      "text": "むしろちさの輝きに私の方が照らしてもらえた気分です",
+      "avg_logprob": -0.22318672250818322,
+      "no_speech_prob": 0.70458984375,
+      "text_raw": "むしろちさの輝きに私の方が照らしてもらえた気分です",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.3,
+      "end": 44.36,
+      "text": "え?その成長も私がちさを支えてきたから?",
+      "avg_logprob": -0.22318672250818322,
+      "no_speech_prob": 0.70458984375,
+      "text_raw": "え?その成長も私がちさを支えてきたから?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 46.1,
+      "end": 50.34,
+      "text": "ちさにもそう言ってもらえましたがそうなのでしょうか",
+      "avg_logprob": -0.22318672250818322,
+      "no_speech_prob": 0.70458984375,
+      "text_raw": "ちさにもそう言ってもらえましたがそうなのでしょうか",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 50.34,
+      "end": 53.64,
+      "text": "ありがとうございます",
+      "avg_logprob": -0.22318672250818322,
+      "no_speech_prob": 0.70458984375,
+      "text_raw": "ありがとうございます",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 53.64,
+      "end": 58.92,
+      "text": "ではこれからも姉妹揃って輝けるように",
+      "avg_logprob": -0.1606889133426276,
+      "no_speech_prob": 0.440185546875,
+      "text_raw": "ではこれからも姉妹揃って輝けるように",
+      "flags": []
+    },
+    {
+      "start": 58.92,
+      "end": 62.260000000000005,
+      "text": "マネージャーも支えてくれたら嬉しいです",
+      "avg_logprob": -0.1606889133426276,
+      "no_speech_prob": 0.440185546875,
+      "text_raw": "マネージャーも支えてくれたら嬉しいです",
+      "flags": []
+    },
+    {
+      "start": 62.260000000000005,
+      "end": 64.86,
+      "text": "よろしくお願いしますね",
+      "avg_logprob": -0.1606889133426276,
+      "no_speech_prob": 0.440185546875,
+      "text_raw": "よろしくお願いしますね",
+      "flags": []
+    },
+    {
+      "start": 64.86,
+      "end": 66.42,
+      "text": "それでは",
+      "avg_logprob": -0.1606889133426276,
+      "no_speech_prob": 0.440185546875,
+      "text_raw": "それでは",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

@@ -1,0 +1,151 @@
+{
+  "telephone_id": "tel-hbd-ski-26-0926",
+  "character_id": "char-ski",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-ski-26-0926",
+  "audio_sha256": "8563dfe30978a6e217dad484780dd27fcc035744875cfe1e2008067595a2dd91",
+  "model": "faster-whisper/large-v3",
+  "duration": 52.5711875,
+  "processing_seconds": 2.33,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.68,
+      "text": "マネージャーお疲れ様です",
+      "avg_logprob": -0.1347194917089357,
+      "no_speech_prob": 0.701171875,
+      "text_raw": "マネージャーお疲れ様です",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 2.68,
+      "end": 7.34,
+      "text": "メッセで話していたらなんだか直接話したくなってしまって",
+      "avg_logprob": -0.1347194917089357,
+      "no_speech_prob": 0.701171875,
+      "text_raw": "メッセで話していたらなんだか直接話したくなってしまって",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 7.34,
+      "end": 12.36,
+      "text": "今日は午前中めいちゃんと星見市に戻っていたんですが",
+      "avg_logprob": -0.1347194917089357,
+      "no_speech_prob": 0.701171875,
+      "text_raw": "今日は午前中めいちゃんと星見市に戻っていたんですが",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 12.36,
+      "end": 14.9,
+      "text": "意外と初めて知ることが多くて",
+      "avg_logprob": -0.1347194917089357,
+      "no_speech_prob": 0.701171875,
+      "text_raw": "意外と初めて知ることが多くて",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 14.9,
+      "end": 21.22,
+      "text": "実は地元のお店の中にはめいちゃんのご親族が経営しているお店もあるとか",
+      "avg_logprob": -0.1347194917089357,
+      "no_speech_prob": 0.701171875,
+      "text_raw": "実は地元のお店の中にはめいちゃんのご親族が経営しているお店もあるとか",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 22.14,
+      "end": 26.62,
+      "text": "それにテーマパークにも寄ったんですがやっぱり懐かしくて",
+      "avg_logprob": -0.1347194917089357,
+      "no_speech_prob": 0.701171875,
+      "text_raw": "それにテーマパークにも寄ったんですがやっぱり懐かしくて",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 26.62,
+      "end": 30.28,
+      "text": "またここでライブをしてみたいなって思いました",
+      "avg_logprob": -0.15611412577007128,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "またここでライブをしてみたいなって思いました",
+      "flags": []
+    },
+    {
+      "start": 30.28,
+      "end": 33.6,
+      "text": "マネージャーのおすすめはどこですか?",
+      "avg_logprob": -0.15611412577007128,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "マネージャーのおすすめはどこですか?",
+      "flags": []
+    },
+    {
+      "start": 35.0,
+      "end": 39.160000000000004,
+      "text": "ちなみに私のおすすめはお寺の近くの歴史会館です",
+      "avg_logprob": -0.15611412577007128,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "ちなみに私のおすすめはお寺の近くの歴史会館です",
+      "flags": []
+    },
+    {
+      "start": 39.160000000000004,
+      "end": 41.42,
+      "text": "あそこには…",
+      "avg_logprob": -0.15611412577007128,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "あそこには…",
+      "flags": []
+    },
+    {
+      "start": 41.42,
+      "end": 42.86,
+      "text": "すみません",
+      "avg_logprob": -0.15611412577007128,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "すみません",
+      "flags": []
+    },
+    {
+      "start": 42.86,
+      "end": 47.6,
+      "text": "浮かれて長々と話しちゃいそうなのでそろそろ失礼しますね",
+      "avg_logprob": -0.15611412577007128,
+      "no_speech_prob": 0.287353515625,
+      "proofread_note": "浮かれて (getting carried away) fits 'might talk on too long'.",
+      "text_raw": "吹かれて長々と話しちゃいそうなのでそろそろ失礼しますね",
+      "flags": []
+    },
+    {
+      "start": 47.6,
+      "end": 51.1,
+      "text": "また今度聞いてくれたら嬉しいです",
+      "avg_logprob": -0.15611412577007128,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "また今度聞いてくれたら嬉しいです",
+      "flags": []
+    },
+    {
+      "start": 51.1,
+      "end": 52.18000000000001,
+      "text": "ではまた",
+      "avg_logprob": -0.15611412577007128,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "ではまた",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

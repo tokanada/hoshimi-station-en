@@ -1,0 +1,145 @@
+{
+  "telephone_id": "tel-card-yu-05-fest-04",
+  "character_id": "char-yu",
+  "audio_clip_name": "sud_vo_phone_tel-card-yu-05-fest-04",
+  "audio_sha256": "277624a7d917ff7338387f6364b556b3e4f2c021d9f9f0bd045ad614904a2ff0",
+  "model": "faster-whisper/large-v3",
+  "duration": 61.1973125,
+  "processing_seconds": 5.48,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 16.48,
+      "text": "もしもし、マネージャーさん。緊急事態です。前に作詞家と作曲家のことで、正体はうちのパパとママでした、みたいなこと言うたやん。あれ、二人に口裏合わせてもらってはいたけど、冗談のつもりやって。",
+      "avg_logprob": -0.10667782507482029,
+      "no_speech_prob": 0.1207275390625,
+      "text_raw": "もしもし、マネージャーさん。緊急事態です。前に作詞家と作曲家のことで、正体はうちのパパとママでした、みたいなこと言うたやん。あれ、二人に口裏合わせてもらってはいたけど、冗談のつもりやって。",
+      "flags": []
+    },
+    {
+      "start": 16.48,
+      "end": 22.1,
+      "text": "なのにパパ本気で作曲し始めてもうた",
+      "avg_logprob": -0.17894021428149678,
+      "no_speech_prob": 0.85888671875,
+      "text_raw": "なのにパパ本気で作曲し始めてもうた",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 22.1,
+      "end": 25.28,
+      "text": "しかも無駄に英曲作るし",
+      "avg_logprob": -0.17894021428149678,
+      "no_speech_prob": 0.85888671875,
+      "text_raw": "しかも無駄に英曲作るし",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 25.28,
+      "end": 29.42,
+      "text": "次の曲はぜひ発注してくれ言うてくるし",
+      "avg_logprob": -0.17894021428149678,
+      "no_speech_prob": 0.85888671875,
+      "text_raw": "次の曲はぜひ発注してくれ言うてくるし",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 29.42,
+      "end": 32.58,
+      "text": "身内の才能に戦々恐々やわ",
+      "avg_logprob": -0.17894021428149678,
+      "no_speech_prob": 0.85888671875,
+      "proofread_note": "Idiom 戦々恐々 (in fear and trembling)",
+      "text_raw": "身内の才能に戦線強強やわ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 32.58,
+      "end": 37.66,
+      "text": "でもさすがに依頼を任せられるほどじゃないと思うから",
+      "avg_logprob": -0.17894021428149678,
+      "no_speech_prob": 0.85888671875,
+      "text_raw": "でもさすがに依頼を任せられるほどじゃないと思うから",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.66,
+      "end": 40.88,
+      "text": "どう丁重に断ろうか考えてるんです",
+      "avg_logprob": -0.17894021428149678,
+      "no_speech_prob": 0.85888671875,
+      "proofread_note": "提唱 is a poor fit; 丁重 (polite) fits 'how to politely refuse'",
+      "text_raw": "どう提唱に断ろうか考えてるんです",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 41.92,
+      "end": 45.06,
+      "text": "嘘から出た誠ってこのことやな",
+      "avg_logprob": -0.17894021428149678,
+      "no_speech_prob": 0.85888671875,
+      "text_raw": "嘘から出た誠ってこのことやな",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 45.06,
+      "end": 48.18,
+      "text": "自業自得かもしれへんけど",
+      "avg_logprob": -0.17866848344388214,
+      "no_speech_prob": 0.162109375,
+      "text_raw": "自業自得かもしれへんけど",
+      "flags": []
+    },
+    {
+      "start": 48.18,
+      "end": 52.0,
+      "text": "ただ絶対落ち込ませたくはないし",
+      "avg_logprob": -0.17866848344388214,
+      "no_speech_prob": 0.162109375,
+      "text_raw": "ただ絶対落ち込ませたくはないし",
+      "flags": []
+    },
+    {
+      "start": 52.0,
+      "end": 56.34,
+      "text": "マネージャーさんも上手い交わし方考えてくれへん",
+      "avg_logprob": -0.17866848344388214,
+      "no_speech_prob": 0.162109375,
+      "text_raw": "マネージャーさんも上手い交わし方考えてくれへん",
+      "flags": []
+    },
+    {
+      "start": 56.34,
+      "end": 58.900000000000006,
+      "text": "今度作戦会議しましょう",
+      "avg_logprob": -0.17866848344388214,
+      "no_speech_prob": 0.162109375,
+      "text_raw": "今度作戦会議しましょう",
+      "flags": []
+    },
+    {
+      "start": 58.900000000000006,
+      "end": 60.540000000000006,
+      "text": "ほなほな",
+      "avg_logprob": -0.17866848344388214,
+      "no_speech_prob": 0.162109375,
+      "text_raw": "ほなほな",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

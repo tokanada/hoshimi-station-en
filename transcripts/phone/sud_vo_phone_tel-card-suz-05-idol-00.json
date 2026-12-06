@@ -1,0 +1,93 @@
+{
+  "telephone_id": "tel-card-suz-05-idol-00",
+  "character_id": "char-suz",
+  "audio_clip_name": "sud_vo_phone_tel-card-suz-05-idol-00",
+  "audio_sha256": "3fc4b4011ddbd644a54545d8217ebdf1cb93b9b4ab4039890f3e4b6d146c9a07",
+  "model": "faster-whisper/large-v3",
+  "duration": 37.7148125,
+  "processing_seconds": 1.58,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.16,
+      "text": "もしもし、お電話よろしいですわね。",
+      "avg_logprob": -0.16440819006050583,
+      "no_speech_prob": 0.31640625,
+      "text_raw": "もしもし、お電話よろしいですわね。",
+      "flags": []
+    },
+    {
+      "start": 4.34,
+      "end": 7.16,
+      "text": "今日はちょっとしたご報告がありましてよ。",
+      "avg_logprob": -0.16440819006050583,
+      "no_speech_prob": 0.31640625,
+      "text_raw": "今日はちょっとしたご報告がありましてよ。",
+      "flags": []
+    },
+    {
+      "start": 8.36,
+      "end": 12.620000000000001,
+      "text": "実は貯金が目標額に到達しましてよ!",
+      "avg_logprob": -0.16440819006050583,
+      "no_speech_prob": 0.31640625,
+      "text_raw": "実は貯金が目標額に到達しましてよ!",
+      "flags": []
+    },
+    {
+      "start": 13.64,
+      "end": 15.9,
+      "text": "さあ褒めなさい褒めなさい!",
+      "avg_logprob": -0.16440819006050583,
+      "no_speech_prob": 0.31640625,
+      "text_raw": "さあ褒めなさい褒めなさい!",
+      "flags": []
+    },
+    {
+      "start": 16.96,
+      "end": 20.98,
+      "text": "まったく貯金なんて我ながら初めての経験でしたわ。",
+      "avg_logprob": -0.16440819006050583,
+      "no_speech_prob": 0.31640625,
+      "text_raw": "まったく貯金なんて我ながら初めての経験でしたわ。",
+      "flags": []
+    },
+    {
+      "start": 22.28,
+      "end": 25.98,
+      "text": "あの当時に買って差し上げた椅子覚えていまして?",
+      "avg_logprob": -0.16440819006050583,
+      "no_speech_prob": 0.31640625,
+      "text_raw": "あの当時に買って差し上げた椅子覚えていまして?",
+      "flags": []
+    },
+    {
+      "start": 25.98,
+      "end": 31.02,
+      "text": "あの頃から比べると私も成長したのですわ",
+      "avg_logprob": -0.20094477229340132,
+      "no_speech_prob": 0.432373046875,
+      "text_raw": "あの頃から比べると私も成長したのですわ",
+      "flags": []
+    },
+    {
+      "start": 31.02,
+      "end": 34.06,
+      "text": "まあそれだけですわ",
+      "avg_logprob": -0.20094477229340132,
+      "no_speech_prob": 0.432373046875,
+      "text_raw": "まあそれだけですわ",
+      "flags": []
+    },
+    {
+      "start": 34.06,
+      "end": 37.6,
+      "text": "早速この貯金をパーッと使ってきますわ",
+      "avg_logprob": -0.20094477229340132,
+      "no_speech_prob": 0.432373046875,
+      "text_raw": "早速この貯金をパーッと使ってきますわ",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

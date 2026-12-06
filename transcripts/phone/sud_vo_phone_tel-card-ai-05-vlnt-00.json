@@ -1,0 +1,135 @@
+{
+  "telephone_id": "tel-card-ai-05-vlnt-00",
+  "character_id": "char-ai",
+  "audio_clip_name": "sud_vo_phone_tel-card-ai-05-vlnt-00",
+  "audio_sha256": "8373cc81da9b52ed97455a2550df13666618239151cd07fdf3932ce1c803f3b8",
+  "model": "faster-whisper/large-v3",
+  "duration": 56.6066875,
+  "processing_seconds": 4.56,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "もしもしすみません突然お電話しちゃって",
+      "avg_logprob": -0.13815789329901076,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "もしもしすみません突然お電話しちゃって",
+      "flags": []
+    },
+    {
+      "start": 3.44,
+      "end": 8.06,
+      "text": "えーとですね聞きたかったのはこころのことなんです",
+      "avg_logprob": -0.13815789329901076,
+      "no_speech_prob": 0.309814453125,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "えーとですね聞きたかったのはココロのことなんです",
+      "flags": []
+    },
+    {
+      "start": 8.06,
+      "end": 12.68,
+      "text": "バレンタインの一件以来また様子がおかしいんです",
+      "avg_logprob": -0.13815789329901076,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "バレンタインの一件以来また様子がおかしいんです",
+      "flags": []
+    },
+    {
+      "start": 12.68,
+      "end": 15.82,
+      "text": "やけに優しくなったというか",
+      "avg_logprob": -0.13815789329901076,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "やけに優しくなったというか",
+      "flags": []
+    },
+    {
+      "start": 15.82,
+      "end": 21.56,
+      "text": "今もアイちゃんついでに飲み物買ってきてあげるよって出てって",
+      "avg_logprob": -0.13815789329901076,
+      "no_speech_prob": 0.309814453125,
+      "text_raw": "今もアイちゃんついでに飲み物買ってきてあげるよって出てって",
+      "flags": []
+    },
+    {
+      "start": 21.56,
+      "end": 26.16,
+      "text": "今までのこころなら言わなかったようなことを口走るようになって",
+      "avg_logprob": -0.13815789329901076,
+      "no_speech_prob": 0.309814453125,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "今までのココロなら言わなかったようなことを口走るようになって",
+      "flags": []
+    },
+    {
+      "start": 26.16,
+      "end": 31.0,
+      "text": "悪いことじゃないんですけどなんだか不気味で",
+      "avg_logprob": -0.14322916666666666,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "悪いことじゃないんですけどなんだか不気味で",
+      "flags": []
+    },
+    {
+      "start": 31.0,
+      "end": 36.04,
+      "text": "これを機にとんでもないことを企んでるんじゃないかって思っちゃったり",
+      "avg_logprob": -0.14322916666666666,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "これを機にとんでもないことを企んでるんじゃないかって思っちゃったり",
+      "flags": []
+    },
+    {
+      "start": 36.04,
+      "end": 41.68,
+      "text": "え?こころも少し大人になったんじゃないかって?",
+      "avg_logprob": -0.14322916666666666,
+      "no_speech_prob": 0.5732421875,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "え?ココロも少し大人になったんじゃないかって?",
+      "flags": []
+    },
+    {
+      "start": 42.879999999999995,
+      "end": 46.22,
+      "text": "まさかそんなわけないじゃないですか",
+      "avg_logprob": -0.14322916666666666,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "まさかそんなわけないじゃないですか",
+      "flags": []
+    },
+    {
+      "start": 46.22,
+      "end": 51.120000000000005,
+      "text": "あああのこころがですよ本当ならすっごく嬉しいですけど",
+      "avg_logprob": -0.14322916666666666,
+      "no_speech_prob": 0.5732421875,
+      "proofread_note": "Idol 赤崎こころ is always written in hiragana",
+      "text_raw": "あああのココロがですよ本当ならすっごく嬉しいですけど",
+      "flags": []
+    },
+    {
+      "start": 51.120000000000005,
+      "end": 55.56,
+      "text": "あ戻ってきましたまた続報をご連絡しますね",
+      "avg_logprob": -0.14322916666666666,
+      "no_speech_prob": 0.5732421875,
+      "text_raw": "あ戻ってきましたまた続報をご連絡しますね",
+      "flags": []
+    },
+    {
+      "start": 55.56,
+      "end": 56.36,
+      "text": "それでは",
+      "avg_logprob": -0.5986327975988388,
+      "no_speech_prob": 0.344482421875,
+      "text_raw": "それでは",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

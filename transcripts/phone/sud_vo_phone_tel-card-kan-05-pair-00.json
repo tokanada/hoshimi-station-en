@@ -1,0 +1,122 @@
+{
+  "telephone_id": "tel-card-kan-05-pair-00",
+  "character_id": "char-kan",
+  "audio_clip_name": "sud_vo_phone_tel-card-kan-05-pair-00",
+  "audio_sha256": "bf52150744a8624c3231dbb2c8dc0242128cf3fe145d2b9e1f50418aaa862aff",
+  "model": "faster-whisper/large-v3",
+  "duration": 61.77725,
+  "processing_seconds": 3.48,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "あ、マネージャー?打ち合わせ終わったわ。",
+      "avg_logprob": -0.16970486262882198,
+      "no_speech_prob": 0.03509521484375,
+      "text_raw": "あ、マネージャー?打ち合わせ終わったわ。",
+      "flags": []
+    },
+    {
+      "start": 4.0,
+      "end": 12.34,
+      "text": "最近ミホたちと別行動多いし、あいつらと丸一日一緒だとかえって新鮮だね。",
+      "avg_logprob": -0.16970486262882198,
+      "no_speech_prob": 0.03509521484375,
+      "text_raw": "最近ミホたちと別行動多いし、あいつらと丸一日一緒だとかえって新鮮だね。",
+      "flags": []
+    },
+    {
+      "start": 12.34,
+      "end": 16.44,
+      "text": "嬉しいかって?はっ、まさか。",
+      "avg_logprob": -0.16970486262882198,
+      "no_speech_prob": 0.03509521484375,
+      "text_raw": "嬉しいかって?はっ、まさか。",
+      "flags": []
+    },
+    {
+      "start": 16.44,
+      "end": 23.1,
+      "text": "そういやフランに、こころと一緒の時とは全然態度違うじゃないとか言われてさ。",
+      "avg_logprob": -0.16970486262882198,
+      "no_speech_prob": 0.03509521484375,
+      "proofread_note": "Akashi Kokoro is always written in hiragana (こころ), not ココロ",
+      "text_raw": "そういやフランに、ココロと一緒の時とは全然態度違うじゃないとか言われてさ。",
+      "flags": []
+    },
+    {
+      "start": 23.1,
+      "end": 32.36,
+      "text": "ごめんね、山田さん寂しかったの?今度山田さんも中学英語のお勉強しようかーって言ったらブチギレてたー。",
+      "avg_logprob": -0.22439235945542654,
+      "no_speech_prob": 0.07904052734375,
+      "text_raw": "ごめんね、山田さん寂しかったの?今度山田さんも中学英語のお勉強しようかーって言ったらブチギレてたー。",
+      "flags": []
+    },
+    {
+      "start": 32.36,
+      "end": 35.800000000000004,
+      "text": "えへへ、山田さんってばお子様で困るわー。",
+      "avg_logprob": -0.22439235945542654,
+      "no_speech_prob": 0.07904052734375,
+      "text_raw": "えへへ、山田さんってばお子様で困るわー。",
+      "flags": []
+    },
+    {
+      "start": 37.64,
+      "end": 41.64,
+      "text": "あれ?マネージャー?黙り込んじゃってどうしたの?",
+      "avg_logprob": -0.22439235945542654,
+      "no_speech_prob": 0.07904052734375,
+      "text_raw": "あれ?マネージャー?黙り込んじゃってどうしたの?",
+      "flags": []
+    },
+    {
+      "start": 42.980000000000004,
+      "end": 45.58,
+      "text": "え?また胃が痛くなってきた?",
+      "avg_logprob": -0.22439235945542654,
+      "no_speech_prob": 0.07904052734375,
+      "text_raw": "え?また胃が痛くなってきた?",
+      "flags": []
+    },
+    {
+      "start": 45.58,
+      "end": 54.78,
+      "text": "あ、そうだ、かな優しいから、いがお疲れなマネージャーさんへのお土産をこころに預けてあるんだった",
+      "avg_logprob": -0.19483900995868625,
+      "no_speech_prob": 0.2802734375,
+      "proofread_note": "心 here is the name こころ (always hiragana); いが before お疲れ is unclear and may need an audio check",
+      "text_raw": "あ、そうだ、かな優しいから、いがお疲れなマネージャーさんへのお土産を心に預けてあるんだった",
+      "flags": []
+    },
+    {
+      "start": 54.78,
+      "end": 56.96,
+      "text": "ちゃんと受け取っといてよ",
+      "avg_logprob": -0.19483900995868625,
+      "no_speech_prob": 0.2802734375,
+      "text_raw": "ちゃんと受け取っといてよ",
+      "flags": []
+    },
+    {
+      "start": 56.96,
+      "end": 59.099999999999994,
+      "text": "中身?",
+      "avg_logprob": -0.19483900995868625,
+      "no_speech_prob": 0.2802734375,
+      "text_raw": "中身?",
+      "flags": []
+    },
+    {
+      "start": 60.12,
+      "end": 61.66,
+      "text": "それは見てのお楽しみ!",
+      "avg_logprob": -0.19483900995868625,
+      "no_speech_prob": 0.2802734375,
+      "text_raw": "それは見てのお楽しみ!",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

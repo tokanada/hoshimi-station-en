@@ -1,0 +1,183 @@
+{
+  "telephone_id": "tel-hbd-mei-26-0707",
+  "character_id": "char-mei",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-mei-26-0707",
+  "audio_sha256": "e843772fa6100a24bd983c4edc16e61e8c4e9372c507796ab2c56e8f5a4eeeb5",
+  "model": "faster-whisper/large-v3",
+  "duration": 59.057375,
+  "processing_seconds": 5.27,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.7,
+      "text": "マネージャー、大変だよ!犯人がわかったの!今すぐみんなを集めて!",
+      "avg_logprob": -0.19108607009297512,
+      "no_speech_prob": 0.1536865234375,
+      "text_raw": "マネージャー、大変だよ!犯人がわかったの!今すぐみんなを集めて!",
+      "flags": []
+    },
+    {
+      "start": 6.46,
+      "end": 9.6,
+      "text": "崖っぷちの波がザッパンザッパンしてるところに!",
+      "avg_logprob": -0.19108607009297512,
+      "no_speech_prob": 0.1536865234375,
+      "text_raw": "崖っぷちの波がザッパンザッパンしてるところに!",
+      "flags": []
+    },
+    {
+      "start": 10.72,
+      "end": 14.42,
+      "text": "名探偵メイがこの事件を解き明かしてみせる!",
+      "avg_logprob": -0.19108607009297512,
+      "no_speech_prob": 0.1536865234375,
+      "text_raw": "名探偵メイがこの事件を解き明かしてみせる!",
+      "flags": []
+    },
+    {
+      "start": 15.72,
+      "end": 17.8,
+      "text": "本当はいつも真実!",
+      "avg_logprob": -0.19108607009297512,
+      "no_speech_prob": 0.1536865234375,
+      "text_raw": "本当はいつも真実!",
+      "flags": []
+    },
+    {
+      "start": 19.38,
+      "end": 22.400000000000002,
+      "text": "なんて、えへへ、どうだった?",
+      "avg_logprob": -0.19108607009297512,
+      "no_speech_prob": 0.1536865234375,
+      "text_raw": "なんて、えへへ、どうだった?",
+      "flags": []
+    },
+    {
+      "start": 23.46,
+      "end": 26.46,
+      "text": "メイが探偵になったら言ってみたいセリフ!",
+      "avg_logprob": -0.19108607009297512,
+      "no_speech_prob": 0.1536865234375,
+      "text_raw": "メイが探偵になったら言ってみたいセリフ!",
+      "flags": []
+    },
+    {
+      "start": 26.46,
+      "end": 30.62,
+      "text": "こういうセリフってみんなあると思うんだよね",
+      "avg_logprob": -0.2493206464725992,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "こういうセリフってみんなあると思うんだよね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 30.62,
+      "end": 34.3,
+      "text": "こんな場所にいられませんわ",
+      "avg_logprob": -0.2493206464725992,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "こんな場所にいられませんわ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 34.3,
+      "end": 37.88,
+      "text": "私は個人用のシェルターに避難させていただきます",
+      "avg_logprob": -0.2493206464725992,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "私は個人用のシェルターに避難させていただきます",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.88,
+      "end": 38.660000000000004,
+      "text": "とか",
+      "avg_logprob": -0.2493206464725992,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "とか",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 38.660000000000004,
+      "end": 42.72,
+      "text": "え?なんでスズニャンっぽいかって?",
+      "avg_logprob": -0.2493206464725992,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "え?なんでスズニャンっぽいかって?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 43.36,
+      "end": 44.86,
+      "text": "なんかいいそんな感じだから?",
+      "avg_logprob": -0.2493206464725992,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "なんかいいそんな感じだから?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 45.980000000000004,
+      "end": 48.1,
+      "text": "あれ?何のお話だっけ?",
+      "avg_logprob": -0.2493206464725992,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "あれ?何のお話だっけ?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 48.84,
+      "end": 51.760000000000005,
+      "text": "あ、そうだ!メガネ褒めてくれてありがとう!",
+      "avg_logprob": -0.2493206464725992,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "あ、そうだ!メガネ褒めてくれてありがとう!",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 52.44,
+      "end": 53.72,
+      "text": "あとプレゼントも!",
+      "avg_logprob": -0.2493206464725992,
+      "no_speech_prob": 0.6748046875,
+      "text_raw": "あとプレゼントも!",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 53.72,
+      "end": 57.4,
+      "text": "今度マネージャーの好きなセリフも聞かせてね",
+      "avg_logprob": -0.13261044847554174,
+      "no_speech_prob": 0.04071044921875,
+      "text_raw": "今度マネージャーの好きなセリフも聞かせてね",
+      "flags": []
+    },
+    {
+      "start": 57.4,
+      "end": 58.9,
+      "text": "バイバーイ",
+      "avg_logprob": -0.13261044847554174,
+      "no_speech_prob": 0.04071044921875,
+      "text_raw": "バイバーイ",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

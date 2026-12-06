@@ -1,0 +1,103 @@
+{
+  "telephone_id": "tel-card-rio-05-past-00",
+  "character_id": "char-rio",
+  "audio_clip_name": "sud_vo_phone_tel-card-rio-05-past-00",
+  "audio_sha256": "3b44bd0a3349f4546295cbf0cadfc266b13460c436fb8c5d1325ded90818cfa4",
+  "model": "faster-whisper/large-v3",
+  "duration": 44.2888125,
+  "processing_seconds": 3.5,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.66,
+      "text": "もしもし、今いいかしら。この間の私たちのドキュメンタリー番組のことなんだけどね。",
+      "avg_logprob": -0.16081304887754727,
+      "no_speech_prob": 0.1915283203125,
+      "text_raw": "もしもし、今いいかしら。この間の私たちのドキュメンタリー番組のことなんだけどね。",
+      "flags": []
+    },
+    {
+      "start": 7.82,
+      "end": 12.88,
+      "text": "その、よかったら映像データをもらってもいいかしら。",
+      "avg_logprob": -0.16081304887754727,
+      "no_speech_prob": 0.1915283203125,
+      "text_raw": "その、よかったら映像データをもらってもいいかしら。",
+      "flags": []
+    },
+    {
+      "start": 14.24,
+      "end": 19.240000000000002,
+      "text": "うちの母が見てすごく気に入ったらしいんだけど、録画し忘れたそうなのよ。",
+      "avg_logprob": -0.16081304887754727,
+      "no_speech_prob": 0.1915283203125,
+      "text_raw": "うちの母が見てすごく気に入ったらしいんだけど、録画し忘れたそうなのよ。",
+      "flags": []
+    },
+    {
+      "start": 20.52,
+      "end": 23.400000000000002,
+      "text": "だから、できたら送ってあげたいんだけど。",
+      "avg_logprob": -0.16081304887754727,
+      "no_speech_prob": 0.1915283203125,
+      "text_raw": "だから、できたら送ってあげたいんだけど。",
+      "flags": []
+    },
+    {
+      "start": 25.1,
+      "end": 27.84,
+      "text": "用意してくれるの?ありがとう。",
+      "avg_logprob": -0.16081304887754727,
+      "no_speech_prob": 0.1915283203125,
+      "text_raw": "用意してくれるの?ありがとう。",
+      "flags": []
+    },
+    {
+      "start": 27.84,
+      "end": 31.28,
+      "text": "今は母と離れて暮らしてるから",
+      "avg_logprob": -0.20258621023646717,
+      "no_speech_prob": 0.41796875,
+      "text_raw": "今は母と離れて暮らしてるから",
+      "flags": []
+    },
+    {
+      "start": 31.28,
+      "end": 34.8,
+      "text": "私にできることだったら何でもしてあげたいの",
+      "avg_logprob": -0.20258621023646717,
+      "no_speech_prob": 0.41796875,
+      "text_raw": "私にできることだったら何でもしてあげたいの",
+      "flags": []
+    },
+    {
+      "start": 34.8,
+      "end": 38.0,
+      "text": "孝行娘ですって?",
+      "avg_logprob": -0.20258621023646717,
+      "no_speech_prob": 0.41796875,
+      "proofread_note": "Likely 孝行娘 (dutiful daughter) misheard as 高校娘",
+      "text_raw": "高校娘ですって?",
+      "flags": []
+    },
+    {
+      "start": 39.26,
+      "end": 42.28,
+      "text": "やめてちょうだいこんなの普通よ",
+      "avg_logprob": -0.20258621023646717,
+      "no_speech_prob": 0.41796875,
+      "text_raw": "やめてちょうだいこんなの普通よ",
+      "flags": []
+    },
+    {
+      "start": 42.28,
+      "end": 44.14,
+      "text": "じゃあよろしくね",
+      "avg_logprob": -0.20258621023646717,
+      "no_speech_prob": 0.41796875,
+      "text_raw": "じゃあよろしくね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

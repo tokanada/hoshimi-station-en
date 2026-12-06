@@ -1,0 +1,151 @@
+{
+  "telephone_id": "tel-card-suz-05-kion-00",
+  "character_id": "char-suz",
+  "audio_clip_name": "sud_vo_phone_tel-card-suz-05-kion-00",
+  "audio_sha256": "c142cbaf0c3cbbe447728094de570d358037827df97dd9271bdf85b4d53f75fd",
+  "model": "faster-whisper/large-v3",
+  "duration": 66.668625,
+  "processing_seconds": 2.84,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "もしもし、お願いがあるのですが、よろしいかしら。",
+      "avg_logprob": -0.16262018852508986,
+      "no_speech_prob": 0.1751708984375,
+      "text_raw": "もしもし、お願いがあるのですが、よろしいかしら。",
+      "flags": []
+    },
+    {
+      "start": 4.82,
+      "end": 11.1,
+      "text": "軽音部の部室で飼っていたカメがとても可愛くて、そのカメを見て考えましたわ。",
+      "avg_logprob": -0.16262018852508986,
+      "no_speech_prob": 0.1751708984375,
+      "proofread_note": "Suzu's speech uses ですわ/ましたわ, not ましたな",
+      "text_raw": "軽音部の部室で飼っていたカメがとても可愛くて、そのカメを見て考えましたな。",
+      "flags": []
+    },
+    {
+      "start": 12.06,
+      "end": 18.080000000000002,
+      "text": "星見プロの寮にも可愛いペットがいれば、日々の疲れを癒してくれるに違いありません。",
+      "avg_logprob": -0.16262018852508986,
+      "no_speech_prob": 0.1751708984375,
+      "text_raw": "星見プロの寮にも可愛いペットがいれば、日々の疲れを癒してくれるに違いありません。",
+      "flags": []
+    },
+    {
+      "start": 19.240000000000002,
+      "end": 22.46,
+      "text": "というわけで、ペットを飼う許可をくださいまし。",
+      "avg_logprob": -0.16262018852508986,
+      "no_speech_prob": 0.1751708984375,
+      "text_raw": "というわけで、ペットを飼う許可をくださいまし。",
+      "flags": []
+    },
+    {
+      "start": 24.46,
+      "end": 27.68,
+      "text": "え、ちゃんと世話をできるか心配?",
+      "avg_logprob": -0.16262018852508986,
+      "no_speech_prob": 0.1751708984375,
+      "text_raw": "え、ちゃんと世話をできるか心配?",
+      "flags": []
+    },
+    {
+      "start": 27.68,
+      "end": 31.44,
+      "text": "仕方ないですわね",
+      "avg_logprob": -0.1671736662366749,
+      "no_speech_prob": 0.64697265625,
+      "text_raw": "仕方ないですわね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 31.44,
+      "end": 37.22,
+      "text": "今日のところはさとみさんが飼っている猫と戯れて癒されることにしますわ",
+      "avg_logprob": -0.1671736662366749,
+      "no_speech_prob": 0.64697265625,
+      "text_raw": "今日のところはさとみさんが飼っている猫と戯れて癒されることにしますわ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.22,
+      "end": 42.019999999999996,
+      "text": "あ、メイ!ちょうどいいところに来ましたわね",
+      "avg_logprob": -0.1671736662366749,
+      "no_speech_prob": 0.64697265625,
+      "text_raw": "あ、メイ!ちょうどいいところに来ましたわね",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 42.019999999999996,
+      "end": 44.84,
+      "text": "今から一緒に猫をなでなでしに",
+      "avg_logprob": -0.1671736662366749,
+      "no_speech_prob": 0.64697265625,
+      "text_raw": "今から一緒に猫をなでなでしに",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 44.84,
+      "end": 50.739999999999995,
+      "text": "メイ?どうして手に猫耳を持っているんですの?",
+      "avg_logprob": -0.1671736662366749,
+      "no_speech_prob": 0.64697265625,
+      "text_raw": "メイ?どうして手に猫耳を持っているんですの?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 51.519999999999996,
+      "end": 54.82,
+      "text": "どうして笑顔で私に近づいてくるんですの?",
+      "avg_logprob": -0.1671736662366749,
+      "no_speech_prob": 0.64697265625,
+      "text_raw": "どうして笑顔で私に近づいてくるんですの?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 54.82,
+      "end": 60.32,
+      "text": "ちょっと私に猫耳をつけてなでなでするのはやめなさい",
+      "avg_logprob": -0.1607259182880322,
+      "no_speech_prob": 0.242919921875,
+      "text_raw": "ちょっと私に猫耳をつけてなでなでするのはやめなさい",
+      "flags": []
+    },
+    {
+      "start": 60.32,
+      "end": 63.04,
+      "text": "私はペットではありませんわ",
+      "avg_logprob": -0.1607259182880322,
+      "no_speech_prob": 0.242919921875,
+      "text_raw": "私はペットではありませんわ",
+      "flags": []
+    },
+    {
+      "start": 63.04,
+      "end": 66.38,
+      "text": "マネージャー一度切りますわね",
+      "avg_logprob": -0.1607259182880322,
+      "no_speech_prob": 0.242919921875,
+      "text_raw": "マネージャー一度切りますわね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

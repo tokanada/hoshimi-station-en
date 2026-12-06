@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-skr-002-001",
+  "character_id": "char-skr",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-skr-002-001",
+  "audio_sha256": "c4a5e0d3c1cb2a31a02f4271efbf9a8a360f2704200b82a3b674e04435d82c36",
+  "model": "faster-whisper/large-v3",
+  "duration": 22.5100625,
+  "processing_seconds": 1.88,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.24,
+      "text": "もしもしもし!あ、ごめんなさい!焦って一回多かったですね。いひひ。",
+      "avg_logprob": -0.19157608290729317,
+      "no_speech_prob": 0.12176513671875,
+      "text_raw": "もしもしもし!あ、ごめんなさい!焦って一回多かったですね。いひひ。",
+      "flags": []
+    },
+    {
+      "start": 7.36,
+      "end": 17.06,
+      "text": "新しいグッズ案の締め切り、もうすぐだと思うんですけど、話し合いがうまく進まなくて、大変だーって感じなんです。",
+      "avg_logprob": -0.19157608290729317,
+      "no_speech_prob": 0.12176513671875,
+      "proofread_note": "Call title is グッズ案の締め切り; 'グッズワン' is a garble",
+      "text_raw": "新しいグッズワンの締め切り、もうすぐだと思うんですけど、話し合いがうまく進まなくて、大変だーって感じなんです。",
+      "flags": []
+    },
+    {
+      "start": 17.06,
+      "end": 22.0,
+      "text": "マネージャーさん、ヘルプをお願いします!それでは!",
+      "avg_logprob": -0.19157608290729317,
+      "no_speech_prob": 0.12176513671875,
+      "text_raw": "マネージャーさん、ヘルプをお願いします!それでは!",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

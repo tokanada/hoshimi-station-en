@@ -1,0 +1,57 @@
+{
+  "telephone_id": "tel-message-story-mna-001-001",
+  "character_id": "char-mna",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-mna-001-001",
+  "audio_sha256": "7aed3d4c0bd3f4b1ad5ef766deb0ed858d8c46fe012540c09928ce83206b9f8f",
+  "model": "faster-whisper/large-v3",
+  "duration": 31.275,
+  "processing_seconds": 1.39,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 18.400000000000002,
+      "text": "もしもし?ちょっと君、心配しすぎだって。私はね、むしろもっともっとファンとの交流の時間が欲しいくらいなんだよ。歌もバッチリで、ダンスも完璧。そして誰よりもファンを大切にする。それがスーパーアイドルってもんでしょ?",
+      "avg_logprob": -0.095703121598648,
+      "no_speech_prob": 0.10650634765625,
+      "text_raw": "もしもし?ちょっと君、心配しすぎだって。私はね、むしろもっともっとファンとの交流の時間が欲しいくらいなんだよ。歌もバッチリで、ダンスも完璧。そして誰よりもファンを大切にする。それがスーパーアイドルってもんでしょ?",
+      "flags": []
+    },
+    {
+      "start": 18.400000000000002,
+      "end": 23.14,
+      "text": "本当はもっと時間があればな",
+      "avg_logprob": -0.209918482148129,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "本当はもっと時間があればな",
+      "flags": []
+    },
+    {
+      "start": 23.14,
+      "end": 26.540000000000003,
+      "text": "私も何か考えてみるから",
+      "avg_logprob": -0.209918482148129,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "私も何か考えてみるから",
+      "flags": []
+    },
+    {
+      "start": 26.540000000000003,
+      "end": 29.440000000000005,
+      "text": "君も何かアイディアあれば考えておいてね",
+      "avg_logprob": -0.209918482148129,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "君も何かアイディアあれば考えておいてね",
+      "flags": []
+    },
+    {
+      "start": 29.440000000000005,
+      "end": 31.14,
+      "text": "じゃあよろしくね",
+      "avg_logprob": -0.209918482148129,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "じゃあよろしくね",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

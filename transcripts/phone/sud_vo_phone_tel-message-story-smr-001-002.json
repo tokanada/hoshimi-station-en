@@ -1,0 +1,39 @@
+{
+  "telephone_id": "tel-message-story-smr-001-002",
+  "character_id": "char-smr",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-smr-001-002",
+  "audio_sha256": "74eec1951dddde07a42dadba1d6d92edcb9d7a3ca210b482d6f62acefe0f0f99",
+  "model": "faster-whisper/large-v3",
+  "duration": 27.97975,
+  "processing_seconds": 2.28,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.66,
+      "text": "もしもし、お疲れ様です。都会の流行がわからないってお話しましたよね。何から手をつけたらいいか悩んでるんです。",
+      "avg_logprob": -0.0882547695379136,
+      "no_speech_prob": 0.057373046875,
+      "text_raw": "もしもし、お疲れ様です。都会の流行がわからないってお話しましたよね。何から手をつけたらいいか悩んでるんです。",
+      "flags": []
+    },
+    {
+      "start": 9.66,
+      "end": 21.92,
+      "text": "お店の名前なんて全く頭に入ってきませんし、同年代の子の話を聞いても英語みたいで何言ってるのかわかりませんし、ちんぷんかんぷんなんです。",
+      "avg_logprob": -0.0882547695379136,
+      "no_speech_prob": 0.057373046875,
+      "text_raw": "お店の名前なんて全く頭に入ってきませんし、同年代の子の話を聞いても英語みたいで何言ってるのかわかりませんし、ちんぷんかんぷんなんです。",
+      "flags": []
+    },
+    {
+      "start": 23.28,
+      "end": 27.72,
+      "text": "なのでまたお時間あるときに相談させてください。それでは!",
+      "avg_logprob": -0.0882547695379136,
+      "no_speech_prob": 0.057373046875,
+      "text_raw": "なのでまたお時間あるときに相談させてください。それでは!",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

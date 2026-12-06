@@ -62,3 +62,6 @@ next-env.d.ts
 # local PM2 config (copy from ecosystem.config.example.cjs)
 /ecosystem.config.cjs
 /sync.env
+
+# opencode worker worktrees
+/.worktrees/

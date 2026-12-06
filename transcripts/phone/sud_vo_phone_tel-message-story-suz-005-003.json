@@ -1,0 +1,156 @@
+{
+  "telephone_id": "tel-message-story-suz-005-003",
+  "character_id": "char-suz",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-suz-005-003",
+  "audio_sha256": "9f8487d576ccb52e85f4af6e227e27f76b8090f032f071787571ac90c02c4adb",
+  "model": "faster-whisper/large-v3",
+  "duration": 61.0246875,
+  "processing_seconds": 5.31,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "text": "もしもし、先日の大人決定戦、本当に熱い戦いでしたわ!",
+      "avg_logprob": -0.10986328241415322,
+      "no_speech_prob": 0.1622314453125,
+      "text_raw": "もしもし、先日の大人決定戦、本当に熱い戦いでしたわ!",
+      "flags": []
+    },
+    {
+      "start": 6.3,
+      "end": 20.44,
+      "text": "大人のセクシーポーズ対決では残念なことにこころが勝ちましたが、大人の礼儀作法対決では幼い頃から教育を受けてきたこの成宮すずが勝利いたしましたの!",
+      "avg_logprob": -0.10986328241415322,
+      "no_speech_prob": 0.1622314453125,
+      "proofread_note": "Akashi Kokoro is always written in hiragana (こころ), not ココロ",
+      "text_raw": "大人のセクシーポーズ対決では残念なことにココロが勝ちましたが、大人の礼儀作法対決では幼い頃から教育を受けてきたこのナルミアスズが勝利いたしましたの!",
+      "flags": []
+    },
+    {
+      "start": 20.44,
+      "end": 26.200000000000003,
+      "text": "でも最後の大人のブラックコーヒー飲み対決で",
+      "avg_logprob": -0.16503098582433276,
+      "no_speech_prob": 0.6181640625,
+      "text_raw": "でも最後の大人のブラックコーヒー飲み対決で",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 26.200000000000003,
+      "end": 28.94,
+      "text": "私やスミレが頑張って飲んでる中",
+      "avg_logprob": -0.16503098582433276,
+      "no_speech_prob": 0.6181640625,
+      "text_raw": "私やスミレが頑張って飲んでる中",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 28.94,
+      "end": 32.6,
+      "text": "こころが変顔で吹き出させてきたんですのよ",
+      "avg_logprob": -0.16503098582433276,
+      "no_speech_prob": 0.6181640625,
+      "proofread_note": "the name こころ (赤崎こころ) written as 心; always hiragana",
+      "text_raw": "心が変顔で吹き出させてきたんですのよ",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 32.6,
+      "end": 37.400000000000006,
+      "text": "しかもこういうことを受け流せてこそ大人とか言い始めて",
+      "avg_logprob": -0.16503098582433276,
+      "no_speech_prob": 0.6181640625,
+      "text_raw": "しかもこういうことを受け流せてこそ大人とか言い始めて",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 37.400000000000006,
+      "end": 40.040000000000006,
+      "text": "結果ですか?",
+      "avg_logprob": -0.16503098582433276,
+      "no_speech_prob": 0.6181640625,
+      "text_raw": "結果ですか?",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 41.18000000000001,
+      "end": 42.8,
+      "text": "さ、最終的には",
+      "avg_logprob": -0.16503098582433276,
+      "no_speech_prob": 0.6181640625,
+      "text_raw": "さ、最終的には",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 42.8,
+      "end": 46.3,
+      "text": "チサがコーヒーで汚れた私たちの服を",
+      "avg_logprob": -0.16503098582433276,
+      "no_speech_prob": 0.6181640625,
+      "text_raw": "チサがコーヒーで汚れた私たちの服を",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 46.3,
+      "end": 47.94,
+      "text": "染み抜きしてくださいまして",
+      "avg_logprob": -0.16503098582433276,
+      "no_speech_prob": 0.6181640625,
+      "text_raw": "染み抜きしてくださいまして",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "start": 47.94,
+      "end": 52.879999999999995,
+      "text": "その場の空気でちさが一番大人ということになりましたわ",
+      "avg_logprob": -0.1689062461256981,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "その場の空気でちさが一番大人ということになりましたわ",
+      "flags": []
+    },
+    {
+      "start": 52.879999999999995,
+      "end": 56.5,
+      "text": "でも次は負けませんわよ",
+      "avg_logprob": -0.1689062461256981,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "でも次は負けませんわよ",
+      "flags": []
+    },
+    {
+      "start": 56.5,
+      "end": 58.519999999999996,
+      "text": "今から特訓しなければ",
+      "avg_logprob": -0.1689062461256981,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "今から特訓しなければ",
+      "flags": []
+    },
+    {
+      "start": 58.519999999999996,
+      "end": 60.8,
+      "text": "では失礼いたします",
+      "avg_logprob": -0.1689062461256981,
+      "no_speech_prob": 0.287353515625,
+      "text_raw": "では失礼いたします",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

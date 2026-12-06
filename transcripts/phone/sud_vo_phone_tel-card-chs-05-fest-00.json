@@ -1,0 +1,106 @@
+{
+  "telephone_id": "tel-card-chs-05-fest-00",
+  "character_id": "char-chs",
+  "audio_clip_name": "sud_vo_phone_tel-card-chs-05-fest-00",
+  "audio_sha256": "5aa3a3efd30256ba059a3a46ef8dda20be0ff400e1aa078373bcf82cefb69311",
+  "model": "faster-whisper/large-v3",
+  "duration": 56.7546875,
+  "processing_seconds": 2.58,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.72,
+      "text": "もしもし、マネージャーさん。この間の星見市でのライブ、楽しかったですね。",
+      "avg_logprob": -0.1465435619607116,
+      "no_speech_prob": 0.016387939453125,
+      "text_raw": "もしもし、マネージャーさん。この間の星見市でのライブ、楽しかったですね。",
+      "flags": []
+    },
+    {
+      "start": 8.16,
+      "end": 17.94,
+      "text": "里帰りライブはずっとやりたかったことだったので、改めてお礼が言いたくて、本当にありがとうございました。",
+      "avg_logprob": -0.1465435619607116,
+      "no_speech_prob": 0.016387939453125,
+      "text_raw": "里帰りライブはずっとやりたかったことだったので、改めてお礼が言いたくて、本当にありがとうございました。",
+      "flags": []
+    },
+    {
+      "start": 17.94,
+      "end": 24.44,
+      "text": "ファンのみんなもすごく喜んでくれてましたね",
+      "avg_logprob": -0.14372051675926964,
+      "no_speech_prob": 0.3623046875,
+      "text_raw": "ファンのみんなもすごく喜んでくれてましたね",
+      "flags": []
+    },
+    {
+      "start": 24.44,
+      "end": 30.560000000000002,
+      "text": "私みんなにおかえりって言われたことがすごく嬉しくて",
+      "avg_logprob": -0.14372051675926964,
+      "no_speech_prob": 0.3623046875,
+      "text_raw": "私みんなにおかえりって言われたことがすごく嬉しくて",
+      "flags": []
+    },
+    {
+      "start": 30.560000000000002,
+      "end": 35.1,
+      "text": "また星見市でライブやりましょうね",
+      "avg_logprob": -0.14372051675926964,
+      "no_speech_prob": 0.3623046875,
+      "text_raw": "また星見市でライブやりましょうね",
+      "flags": []
+    },
+    {
+      "start": 35.1,
+      "end": 41.96,
+      "text": "そうだ実は余った布でマネージャーさんの分のシュシュも作ってたんです",
+      "avg_logprob": -0.14372051675926964,
+      "no_speech_prob": 0.3623046875,
+      "proofread_note": "種々 is likely シュシュ (fabric hair scrunchie), made from leftover cloth",
+      "text_raw": "そうだ実は余った布でマネージャーさんの分の種々も作ってたんです",
+      "flags": []
+    },
+    {
+      "start": 42.64,
+      "end": 47.6,
+      "text": "マネージャーさんはあんまり使う場面はないかもしれないんですが",
+      "avg_logprob": -0.14372051675926964,
+      "no_speech_prob": 0.3623046875,
+      "text_raw": "マネージャーさんはあんまり使う場面はないかもしれないんですが",
+      "flags": []
+    },
+    {
+      "start": 47.6,
+      "end": 52.02,
+      "text": "今回の思い出として受け取ってもらえたら嬉しいです",
+      "avg_logprob": -0.19661457795235845,
+      "no_speech_prob": 0.161865234375,
+      "text_raw": "今回の思い出として受け取ってもらえたら嬉しいです",
+      "flags": []
+    },
+    {
+      "start": 52.02,
+      "end": 55.18,
+      "text": "今度私に行きますね",
+      "avg_logprob": -0.19661457795235845,
+      "no_speech_prob": 0.161865234375,
+      "proofread_note": "今度私に行きますね is unclear; the intended verb (e.g. bring or send) is uncertain",
+      "text_raw": "今度私に行きますね",
+      "flags": [
+        "check_audio"
+      ]
+    },
+    {
+      "start": 55.18,
+      "end": 56.18,
+      "text": "それでは",
+      "avg_logprob": -0.19661457795235845,
+      "no_speech_prob": 0.161865234375,
+      "text_raw": "それでは",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

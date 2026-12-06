@@ -1,0 +1,139 @@
+{
+  "telephone_id": "tel-card-kkr-05-casl-04",
+  "character_id": "char-kkr",
+  "audio_clip_name": "sud_vo_phone_tel-card-kkr-05-casl-04",
+  "audio_sha256": "a27b36c5a746bb0d7f942065be59b990027de5dc25cce58d812946fce99be2b7",
+  "model": "faster-whisper/large-v3",
+  "duration": 57.7315625,
+  "processing_seconds": 3.06,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.14,
+      "text": "もしもーし、こちらこころ。マネージャーさん、至急応答をお願いします。",
+      "avg_logprob": -0.2181148378829646,
+      "no_speech_prob": 0.0452880859375,
+      "proofread_note": "お願います is ungrammatical; お願いします intended",
+      "text_raw": "もしもーし、こちらココロ。マネージャーさん、至急応答をお願います。",
+      "flags": []
+    },
+    {
+      "start": 7.32,
+      "end": 10.52,
+      "text": "うおーい、無視しないでくださいよ。",
+      "avg_logprob": -0.2181148378829646,
+      "no_speech_prob": 0.0452880859375,
+      "text_raw": "うおーい、無視しないでくださいよ。",
+      "flags": []
+    },
+    {
+      "start": 11.86,
+      "end": 16.54,
+      "text": "あ、ようやく返事してくれましたね。次のお出かけはいつですか?",
+      "avg_logprob": -0.2181148378829646,
+      "no_speech_prob": 0.0452880859375,
+      "text_raw": "あ、ようやく返事してくれましたね。次のお出かけはいつですか?",
+      "flags": []
+    },
+    {
+      "start": 17.44,
+      "end": 23.92,
+      "text": "お洋服を買ってもらったお話をパジャパのみんなにしたら、次は5人で行こうってことになりまして。",
+      "avg_logprob": -0.2181148378829646,
+      "no_speech_prob": 0.0452880859375,
+      "text_raw": "お洋服を買ってもらったお話をパジャパのみんなにしたら、次は5人で行こうってことになりまして。",
+      "flags": []
+    },
+    {
+      "start": 23.92,
+      "end": 27.7,
+      "text": "え?しばらくはいけない?",
+      "avg_logprob": -0.2181148378829646,
+      "no_speech_prob": 0.0452880859375,
+      "text_raw": "え?しばらくはいけない?",
+      "flags": []
+    },
+    {
+      "start": 27.7,
+      "end": 30.84,
+      "text": "なんでですか",
+      "avg_logprob": -0.16463067490946162,
+      "no_speech_prob": 0.33056640625,
+      "text_raw": "なんでですか",
+      "flags": []
+    },
+    {
+      "start": 30.84,
+      "end": 35.7,
+      "text": "毎週あげていたらご褒美ではない",
+      "avg_logprob": -0.16463067490946162,
+      "no_speech_prob": 0.33056640625,
+      "text_raw": "毎週あげていたらご褒美ではない",
+      "flags": []
+    },
+    {
+      "start": 35.7,
+      "end": 40.14,
+      "text": "そんなことありません",
+      "avg_logprob": -0.16463067490946162,
+      "no_speech_prob": 0.33056640625,
+      "text_raw": "そんなことありません",
+      "flags": []
+    },
+    {
+      "start": 40.14,
+      "end": 44.120000000000005,
+      "text": "ご褒美なんて何本もらっても嬉しいじゃないですか",
+      "avg_logprob": -0.16463067490946162,
+      "no_speech_prob": 0.33056640625,
+      "text_raw": "ご褒美なんて何本もらっても嬉しいじゃないですか",
+      "flags": []
+    },
+    {
+      "start": 44.120000000000005,
+      "end": 47.14,
+      "text": "心的には毎日もらったって",
+      "avg_logprob": -0.16463067490946162,
+      "no_speech_prob": 0.33056640625,
+      "text_raw": "心的には毎日もらったって",
+      "flags": []
+    },
+    {
+      "start": 47.14,
+      "end": 49.76,
+      "text": "切らないでください",
+      "avg_logprob": -0.16463067490946162,
+      "no_speech_prob": 0.33056640625,
+      "text_raw": "切らないでください",
+      "flags": []
+    },
+    {
+      "start": 49.76,
+      "end": 53.22,
+      "text": "そっちがその気なら今からパジャパ5人で",
+      "avg_logprob": -0.16463067490946162,
+      "no_speech_prob": 0.33056640625,
+      "text_raw": "そっちがその気なら今からパジャパ5人で",
+      "flags": []
+    },
+    {
+      "start": 53.22,
+      "end": 56.379999999999995,
+      "text": "スーパーおねだりタイムをおねだりしに行きますからね",
+      "avg_logprob": -0.16463067490946162,
+      "no_speech_prob": 0.33056640625,
+      "text_raw": "スーパーおねだりタイムをおねだりしに行きますからね",
+      "flags": []
+    },
+    {
+      "start": 56.38,
+      "end": 57.32,
+      "text": "では",
+      "avg_logprob": -0.2939453199505806,
+      "no_speech_prob": 0.09405517578125,
+      "text_raw": "では",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

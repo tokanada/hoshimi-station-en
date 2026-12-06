@@ -1,0 +1,122 @@
+{
+  "telephone_id": "tel-hbd-ngs-26-0803",
+  "character_id": "char-ngs",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-ngs-26-0803",
+  "audio_sha256": "83f8a442786827607f51513d86c87fc187071205cad5757199e195768de2f8e0",
+  "model": "faster-whisper/large-v3",
+  "duration": 61.3378125,
+  "processing_seconds": 4.52,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.46,
+      "text": "あ、お疲れ様です。それで、メガネのことなんですけど、マネージャーは誰が一番似合うと思いますか?",
+      "avg_logprob": -0.19578804995702662,
+      "no_speech_prob": 0.068359375,
+      "text_raw": "あ、お疲れ様です。それで、メガネのことなんですけど、マネージャーは誰が一番似合うと思いますか?",
+      "flags": []
+    },
+    {
+      "start": 9.6,
+      "end": 14.76,
+      "text": "私は独断と偏見で、子から始まる子が似合うと思うんですけど。",
+      "avg_logprob": -0.19578804995702662,
+      "no_speech_prob": 0.068359375,
+      "text_raw": "私は独断と偏見で、子から始まる子が似合うと思うんですけど。",
+      "flags": []
+    },
+    {
+      "start": 17.12,
+      "end": 19.06,
+      "text": "え?こころちゃん?",
+      "avg_logprob": -0.19578804995702662,
+      "no_speech_prob": 0.068359375,
+      "proofread_note": "Canonical form of 赤崎こころ is always hiragana (こころ), never ココロ",
+      "text_raw": "え?ココロちゃん?",
+      "flags": []
+    },
+    {
+      "start": 19.06,
+      "end": 29.92,
+      "text": "あ、いえ、小美山愛ちゃんでもなくて、小島かなさん、小南大夢さん、小泉ひばりちゃん?",
+      "avg_logprob": -0.19578804995702662,
+      "no_speech_prob": 0.068359375,
+      "proofread_note": "Canonical idol name is 小美山愛 (愛), not 小宮間愛",
+      "text_raw": "あ、いえ、小宮間愛ちゃんでもなくて、小島かなさん、小南大夢さん、小泉ひばりちゃん?",
+      "flags": []
+    },
+    {
+      "start": 30.0,
+      "end": 34.24,
+      "text": "まあわざと言ってませんか",
+      "avg_logprob": -0.1907429260746488,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "まあわざと言ってませんか",
+      "flags": []
+    },
+    {
+      "start": 34.24,
+      "end": 39.8,
+      "text": "でもさすがマネージャースラスラ名前が出てきますね",
+      "avg_logprob": -0.1907429260746488,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "でもさすがマネージャースラスラ名前が出てきますね",
+      "flags": []
+    },
+    {
+      "start": 39.8,
+      "end": 44.88,
+      "text": "ただマネージャーにはお世辞でもいいから",
+      "avg_logprob": -0.1907429260746488,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "ただマネージャーにはお世辞でもいいから",
+      "flags": []
+    },
+    {
+      "start": 44.88,
+      "end": 48.04,
+      "text": "君が一番だよって言ってほしいな",
+      "avg_logprob": -0.1907429260746488,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "君が一番だよって言ってほしいな",
+      "flags": []
+    },
+    {
+      "start": 48.04,
+      "end": 49.519999999999996,
+      "text": "なんて",
+      "avg_logprob": -0.1907429260746488,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "なんて",
+      "flags": []
+    },
+    {
+      "start": 49.519999999999996,
+      "end": 54.5,
+      "text": "キュンってしました?プレゼントのお礼です",
+      "avg_logprob": -0.1907429260746488,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "キュンってしました?プレゼントのお礼です",
+      "flags": []
+    },
+    {
+      "start": 55.28,
+      "end": 59.120000000000005,
+      "text": "言ってる私もちょっぴり恥ずかしいんですからね",
+      "avg_logprob": -0.1907429260746488,
+      "no_speech_prob": 0.418212890625,
+      "text_raw": "言ってる私もちょっぴり恥ずかしいんですからね",
+      "flags": []
+    },
+    {
+      "start": 59.120000000000005,
+      "end": 60.980000000000004,
+      "text": "それではまた",
+      "avg_logprob": -0.191796875,
+      "no_speech_prob": 0.08294677734375,
+      "text_raw": "それではまた",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

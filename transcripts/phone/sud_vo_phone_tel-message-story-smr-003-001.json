@@ -1,0 +1,57 @@
+{
+  "telephone_id": "tel-message-story-smr-003-001",
+  "character_id": "char-smr",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-smr-003-001",
+  "audio_sha256": "ce64b16b30150cbbfbda18f9f9250737dc4594a1bf86c9c4b2b5ef9aad4d66a5",
+  "model": "faster-whisper/large-v3",
+  "duration": 27.832125,
+  "processing_seconds": 2.61,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.120000000000001,
+      "text": "もしもーし。いひひひ。あのあの、山形の果物をPRするお仕事、取ってきてくれてありがとうございます。",
+      "avg_logprob": -0.1457572940492282,
+      "no_speech_prob": 0.244140625,
+      "text_raw": "もしもーし。いひひひ。あのあの、山形の果物をPRするお仕事、取ってきてくれてありがとうございます。",
+      "flags": []
+    },
+    {
+      "start": 9.32,
+      "end": 13.5,
+      "text": "アイドルとして地元に貢献できるの、すっごく嬉しいです。",
+      "avg_logprob": -0.1457572940492282,
+      "no_speech_prob": 0.244140625,
+      "text_raw": "アイドルとして地元に貢献できるの、すっごく嬉しいです。",
+      "flags": []
+    },
+    {
+      "start": 14.38,
+      "end": 18.2,
+      "text": "PRの言葉も自分で考えていいって言われたんですよ。",
+      "avg_logprob": -0.1457572940492282,
+      "no_speech_prob": 0.244140625,
+      "text_raw": "PRの言葉も自分で考えていいって言われたんですよ。",
+      "flags": []
+    },
+    {
+      "start": 19.16,
+      "end": 26.44,
+      "text": "じゅわっと果汁を浴びるようなフレーズで、たっくさん果物売れるように、いっぱい、いーっぱい考えてみます。",
+      "avg_logprob": -0.1457572940492282,
+      "no_speech_prob": 0.244140625,
+      "text_raw": "じゅわっと果汁を浴びるようなフレーズで、たっくさん果物売れるように、いっぱい、いーっぱい考えてみます。",
+      "flags": []
+    },
+    {
+      "start": 26.44,
+      "end": 27.560000000000002,
+      "text": "それでは。",
+      "avg_logprob": -0.1457572940492282,
+      "no_speech_prob": 0.244140625,
+      "text_raw": "それでは。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

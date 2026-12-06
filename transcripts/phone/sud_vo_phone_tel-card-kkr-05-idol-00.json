@@ -1,0 +1,75 @@
+{
+  "telephone_id": "tel-card-kkr-05-idol-00",
+  "character_id": "char-kkr",
+  "audio_clip_name": "sud_vo_phone_tel-card-kkr-05-idol-00",
+  "audio_sha256": "f1011e1f409ee6723a00fb6580aee3ec4d814b3458558e1ef471cfe3898e1f7d",
+  "model": "faster-whisper/large-v3",
+  "duration": 25.45,
+  "processing_seconds": 1.39,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.16,
+      "text": "もしもし、マネージャー。お疲れ様です。",
+      "avg_logprob": -0.15975000286102295,
+      "no_speech_prob": 0.01447296142578125,
+      "text_raw": "もしもし、マネージャー。お疲れ様です。",
+      "flags": []
+    },
+    {
+      "start": 4.08,
+      "end": 6.08,
+      "text": "今日の現場は楽しかったですね。",
+      "avg_logprob": -0.15975000286102295,
+      "no_speech_prob": 0.01447296142578125,
+      "text_raw": "今日の現場は楽しかったですね。",
+      "flags": []
+    },
+    {
+      "start": 6.9,
+      "end": 10.78,
+      "text": "なんだかリオさんやアオイさんと一緒に入る現場とは違いました。",
+      "avg_logprob": -0.15975000286102295,
+      "no_speech_prob": 0.01447296142578125,
+      "text_raw": "なんだかリオさんやアオイさんと一緒に入る現場とは違いました。",
+      "flags": []
+    },
+    {
+      "start": 11.78,
+      "end": 15.66,
+      "text": "先輩方の恐怖政治から解放されたみたいで新鮮でしたし、",
+      "avg_logprob": -0.15975000286102295,
+      "no_speech_prob": 0.01447296142578125,
+      "text_raw": "先輩方の恐怖政治から解放されたみたいで新鮮でしたし、",
+      "flags": []
+    },
+    {
+      "start": 16.2,
+      "end": 21.2,
+      "text": "私的にはこういう単独のお仕事も増やしてもらって全然構わないですよ。",
+      "avg_logprob": -0.15975000286102295,
+      "no_speech_prob": 0.01447296142578125,
+      "text_raw": "私的にはこういう単独のお仕事も増やしてもらって全然構わないですよ。",
+      "flags": []
+    },
+    {
+      "start": 21.2,
+      "end": 23.5,
+      "text": "よろしくお願いします。",
+      "avg_logprob": -0.15975000286102295,
+      "no_speech_prob": 0.01447296142578125,
+      "text_raw": "よろしくお願いします。",
+      "flags": []
+    },
+    {
+      "start": 24.060000000000002,
+      "end": 25.060000000000002,
+      "text": "それじゃまた。",
+      "avg_logprob": -0.15975000286102295,
+      "no_speech_prob": 0.01447296142578125,
+      "text_raw": "それじゃまた。",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

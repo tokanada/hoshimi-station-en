@@ -1,0 +1,58 @@
+{
+  "telephone_id": "tel-message-story-ski-001-003",
+  "character_id": "char-ski",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-ski-001-003",
+  "audio_sha256": "20e69904c5a06550c5d4f04a59faad8e601679222d0fa7cd0aa1fabbc83c229a",
+  "model": "faster-whisper/large-v3",
+  "duration": 30.3091875,
+  "processing_seconds": 2.95,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.08,
+      "text": "もしもし、お疲れ様です。相談した教養部の件で皆さんと話し合いをしました。",
+      "avg_logprob": -0.09720450599177353,
+      "no_speech_prob": 0.201416015625,
+      "text_raw": "もしもし、お疲れ様です。相談した教養部の件で皆さんと話し合いをしました。",
+      "flags": []
+    },
+    {
+      "start": 7.28,
+      "end": 14.200000000000001,
+      "text": "当初、しずくちゃんが歯をガチガチ言わせていたので、私も眉間のシワを緩めて愛され顔で話せたと思います。",
+      "avg_logprob": -0.09720450599177353,
+      "no_speech_prob": 0.201416015625,
+      "text_raw": "当初、しずくちゃんが歯をガチガチ言わせていたので、私も眉間のシワを緩めて愛され顔で話せたと思います。",
+      "flags": []
+    },
+    {
+      "start": 15.56,
+      "end": 23.18,
+      "text": "結果、私だけでなくみんなで声を掛け合ったり、物の片付け方について意識しようという方向で話が進んでいます。",
+      "avg_logprob": -0.09720450599177353,
+      "no_speech_prob": 0.201416015625,
+      "text_raw": "結果、私だけでなくみんなで声を掛け合ったり、物の片付け方について意識しようという方向で話が進んでいます。",
+      "flags": []
+    },
+    {
+      "start": 24.0,
+      "end": 29.12,
+      "text": "もう怒髪天をつくことはないでしょう。経過を見てまた報告しますね。",
+      "avg_logprob": -0.09720450599177353,
+      "no_speech_prob": 0.201416015625,
+      "proofread_note": "The phrase ド発点 does not parse; likely 'no more trouble-starting' in some form. Check the audio.",
+      "text_raw": "もうド発点をつくことはないでしょう。経過を見てまた報告しますね。",
+      "flags": []
+    },
+    {
+      "start": 29.12,
+      "end": 30.12,
+      "text": "それでは",
+      "avg_logprob": -0.2954101637005806,
+      "no_speech_prob": 0.056396484375,
+      "text_raw": "それでは",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

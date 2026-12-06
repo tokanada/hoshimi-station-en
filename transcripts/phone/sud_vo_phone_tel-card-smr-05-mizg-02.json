@@ -1,0 +1,120 @@
+{
+  "telephone_id": "tel-card-smr-05-mizg-02",
+  "character_id": "char-smr",
+  "audio_clip_name": "sud_vo_phone_tel-card-smr-05-mizg-02",
+  "audio_sha256": "6fd87f5f3d7f26897b14567e96115abae6bebb6b0e0a41e90b6ab4d672d38c4f",
+  "model": "faster-whisper/large-v3",
+  "duration": 48.78,
+  "processing_seconds": 3.98,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "もしもし、マネージャーさん、お疲れ様です。",
+      "avg_logprob": -0.17515756978708155,
+      "no_speech_prob": 0.11895751953125,
+      "text_raw": "もしもし、マネージャーさん、お疲れ様です。",
+      "flags": []
+    },
+    {
+      "start": 4.14,
+      "end": 8.1,
+      "text": "この前は私のわがままを聞いてくれてありがとうございました。",
+      "avg_logprob": -0.17515756978708155,
+      "no_speech_prob": 0.11895751953125,
+      "text_raw": "この前は私のわがままを聞いてくれてありがとうございました。",
+      "flags": []
+    },
+    {
+      "start": 9.64,
+      "end": 12.92,
+      "text": "海で遊ぶのとっても楽しかったです。",
+      "avg_logprob": -0.17515756978708155,
+      "no_speech_prob": 0.11895751953125,
+      "text_raw": "海で遊ぶのとっても楽しかったです。",
+      "flags": []
+    },
+    {
+      "start": 13.780000000000001,
+      "end": 17.38,
+      "text": "あ、かき氷も美味しかったです。ごちそうさまです。",
+      "avg_logprob": -0.17515756978708155,
+      "no_speech_prob": 0.11895751953125,
+      "text_raw": "あ、かき氷も美味しかったです。ごちそうさまです。",
+      "flags": []
+    },
+    {
+      "start": 19.12,
+      "end": 21.36,
+      "text": "改めてお礼の連絡です。",
+      "avg_logprob": -0.17515756978708155,
+      "no_speech_prob": 0.11895751953125,
+      "text_raw": "改めてお礼の連絡です。",
+      "flags": []
+    },
+    {
+      "start": 22.56,
+      "end": 28.38,
+      "text": "でも私、仕事帰りの移動中、ルイちゃんとずっと寝ちゃってましたよね。",
+      "avg_logprob": -0.17515756978708155,
+      "no_speech_prob": 0.11895751953125,
+      "text_raw": "でも私、仕事帰りの移動中、ルイちゃんとずっと寝ちゃってましたよね。",
+      "flags": []
+    },
+    {
+      "start": 28.38,
+      "end": 33.76,
+      "text": "しかもゆうちゃんがその時の写真を撮ってたみたいで",
+      "avg_logprob": -0.18808594178408383,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "しかもゆうちゃんがその時の写真を撮ってたみたいで",
+      "flags": []
+    },
+    {
+      "start": 33.76,
+      "end": 36.2,
+      "text": "うーん恥ずかしいっちゃ",
+      "avg_logprob": -0.18808594178408383,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "うーん恥ずかしいっちゃ",
+      "flags": []
+    },
+    {
+      "start": 36.2,
+      "end": 38.7,
+      "text": "はしゃぎすぎたのかな",
+      "avg_logprob": -0.18808594178408383,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "はしゃぎすぎたのかな",
+      "flags": []
+    },
+    {
+      "start": 38.7,
+      "end": 43.12,
+      "text": "良ければまた遊びに連れて行ってくださいね",
+      "avg_logprob": -0.18808594178408383,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "良ければまた遊びに連れて行ってくださいね",
+      "flags": []
+    },
+    {
+      "start": 43.12,
+      "end": 46.5,
+      "text": "今度は帰るまでちゃんと起きてますから",
+      "avg_logprob": -0.18808594178408383,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "今度は帰るまでちゃんと起きてますから",
+      "flags": []
+    },
+    {
+      "start": 46.5,
+      "end": 48.66,
+      "text": "では失礼します",
+      "avg_logprob": -0.18808594178408383,
+      "no_speech_prob": 0.265380859375,
+      "text_raw": "では失礼します",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

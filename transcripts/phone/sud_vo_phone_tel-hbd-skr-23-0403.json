@@ -1,0 +1,103 @@
+{
+  "telephone_id": "tel-hbd-skr-23-0403",
+  "character_id": "char-skr",
+  "audio_clip_name": "sud_vo_phone_tel-hbd-skr-23-0403",
+  "audio_sha256": "abdf342c0de76bbb5f452968016d26d3574275a067a52a2c69ab6fa9dad0f4bd",
+  "model": "faster-whisper/large-v3",
+  "duration": 51.7804375,
+  "processing_seconds": 2.06,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.78,
+      "text": "もしもし、肩たたき犬、喜んでもらえてよかったです。",
+      "avg_logprob": -0.1239720436564663,
+      "no_speech_prob": 0.10791015625,
+      "text_raw": "もしもし、肩たたき犬、喜んでもらえてよかったです。",
+      "flags": []
+    },
+    {
+      "start": 5.96,
+      "end": 12.84,
+      "text": "実は毎年、誕生日にはお父さんとお母さんに、私からいろいろプレゼントしてるんです。",
+      "avg_logprob": -0.1239720436564663,
+      "no_speech_prob": 0.10791015625,
+      "text_raw": "実は毎年、誕生日にはお父さんとお母さんに、私からいろいろプレゼントしてるんです。",
+      "flags": []
+    },
+    {
+      "start": 14.36,
+      "end": 26.12,
+      "text": "この一年間、元気に幸せに過ごせたのは両親のおかげでもあるので、お祝いしてもらうだけじゃなくて、ありがとうって伝えたいなって思って。",
+      "avg_logprob": -0.1239720436564663,
+      "no_speech_prob": 0.10791015625,
+      "text_raw": "この一年間、元気に幸せに過ごせたのは両親のおかげでもあるので、お祝いしてもらうだけじゃなくて、ありがとうって伝えたいなって思って。",
+      "flags": []
+    },
+    {
+      "start": 26.12,
+      "end": 31.48,
+      "text": "マネージャーさんにも同じくらいお世話になってますし",
+      "avg_logprob": -0.1534375061094761,
+      "no_speech_prob": 0.347900390625,
+      "text_raw": "マネージャーさんにも同じくらいお世話になってますし",
+      "flags": []
+    },
+    {
+      "start": 31.48,
+      "end": 33.14,
+      "text": "伝えたくなっちゃいました",
+      "avg_logprob": -0.1534375061094761,
+      "no_speech_prob": 0.347900390625,
+      "text_raw": "伝えたくなっちゃいました",
+      "flags": []
+    },
+    {
+      "start": 33.14,
+      "end": 37.46,
+      "text": "いつも私を支えてくれてありがとうございます",
+      "avg_logprob": -0.1534375061094761,
+      "no_speech_prob": 0.347900390625,
+      "text_raw": "いつも私を支えてくれてありがとうございます",
+      "flags": []
+    },
+    {
+      "start": 37.46,
+      "end": 44.36,
+      "text": "その肩たたき券遠慮なく使ってくださいね",
+      "avg_logprob": -0.1534375061094761,
+      "no_speech_prob": 0.347900390625,
+      "proofread_note": "The gift is the 肩たたき犬 named in seg 0 and the call title; '剣' is a garble",
+      "text_raw": "その肩たたき剣遠慮なく使ってくださいね",
+      "flags": []
+    },
+    {
+      "start": 44.36,
+      "end": 47.6,
+      "text": "歌とダンスで身につけたリズム感で",
+      "avg_logprob": -0.1534375061094761,
+      "no_speech_prob": 0.347900390625,
+      "text_raw": "歌とダンスで身につけたリズム感で",
+      "flags": []
+    },
+    {
+      "start": 47.6,
+      "end": 50.24,
+      "text": "マネージャーさんを癒してみせますから",
+      "avg_logprob": -0.1534375061094761,
+      "no_speech_prob": 0.347900390625,
+      "text_raw": "マネージャーさんを癒してみせますから",
+      "flags": []
+    },
+    {
+      "start": 50.24,
+      "end": 51.42,
+      "text": "それでは",
+      "avg_logprob": -0.1534375061094761,
+      "no_speech_prob": 0.347900390625,
+      "text_raw": "それでは",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}

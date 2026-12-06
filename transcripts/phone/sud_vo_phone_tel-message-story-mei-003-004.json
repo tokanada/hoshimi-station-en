@@ -1,0 +1,102 @@
+{
+  "telephone_id": "tel-message-story-mei-003-004",
+  "character_id": "char-mei",
+  "audio_clip_name": "sud_vo_phone_tel-message-story-mei-003-004",
+  "audio_sha256": "f3af864d015b255e911c832f45e5f734c5e762b3482271e89fc6adb3a65a5c99",
+  "model": "faster-whisper/large-v3",
+  "duration": 29.6063125,
+  "processing_seconds": 1.44,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.68,
+      "text": "バッチリ!",
+      "avg_logprob": -0.20077538042140186,
+      "no_speech_prob": 0.544921875,
+      "text_raw": "バッチリ!",
+      "flags": []
+    },
+    {
+      "start": 1.68,
+      "end": 2.52,
+      "text": "ん?",
+      "avg_logprob": -0.20077538042140186,
+      "no_speech_prob": 0.544921875,
+      "text_raw": "ん?",
+      "flags": []
+    },
+    {
+      "start": 2.52,
+      "end": 6.0,
+      "text": "アクシュ会だよ!アクシュ会!",
+      "avg_logprob": -0.20077538042140186,
+      "no_speech_prob": 0.544921875,
+      "text_raw": "アクシュ会だよ!アクシュ会!",
+      "flags": []
+    },
+    {
+      "start": 6.0,
+      "end": 9.78,
+      "text": "リズムで測るテクニックで時間がジャスト!",
+      "avg_logprob": -0.20077538042140186,
+      "no_speech_prob": 0.544921875,
+      "text_raw": "リズムで測るテクニックで時間がジャスト!",
+      "flags": []
+    },
+    {
+      "start": 9.78,
+      "end": 13.94,
+      "text": "ファンのみんなときっちりお話できたんだ!",
+      "avg_logprob": -0.20077538042140186,
+      "no_speech_prob": 0.544921875,
+      "text_raw": "ファンのみんなときっちりお話できたんだ!",
+      "flags": []
+    },
+    {
+      "start": 13.94,
+      "end": 17.02,
+      "text": "これもみんなのおかげ!",
+      "avg_logprob": -0.20077538042140186,
+      "no_speech_prob": 0.544921875,
+      "text_raw": "これもみんなのおかげ!",
+      "flags": []
+    },
+    {
+      "start": 17.02,
+      "end": 21.98,
+      "text": "この技でこれからもいーっぱいおしゃべり楽しむよ!",
+      "avg_logprob": -0.20077538042140186,
+      "no_speech_prob": 0.544921875,
+      "text_raw": "この技でこれからもいーっぱいおしゃべり楽しむよ!",
+      "flags": []
+    },
+    {
+      "start": 21.98,
+      "end": 26.0,
+      "text": "マネージャーも相談に乗ってくれてありがとうね!",
+      "avg_logprob": -0.20077538042140186,
+      "no_speech_prob": 0.544921875,
+      "text_raw": "マネージャーも相談に乗ってくれてありがとうね!",
+      "flags": []
+    },
+    {
+      "start": 26.0,
+      "end": 28.46,
+      "text": "今度事務所でメイと握手!",
+      "avg_logprob": -0.20077538042140186,
+      "no_speech_prob": 0.544921875,
+      "text_raw": "今度事務所でメイと握手!",
+      "flags": []
+    },
+    {
+      "start": 28.46,
+      "end": 29.5,
+      "text": "それじゃあねー",
+      "avg_logprob": -0.32421875851494925,
+      "no_speech_prob": 0.08062744140625,
+      "text_raw": "それじゃあねー",
+      "flags": []
+    }
+  ],
+  "proofread": "whisper-proofread-v1"
+}
