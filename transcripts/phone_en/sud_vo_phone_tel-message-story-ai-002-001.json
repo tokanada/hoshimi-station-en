@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-ai-002-001",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:18:27+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? My dancing... um, I haven't been able to dance all that well lately."
+    },
+    {
+      "line": 2,
+      "en": "No, um, I'm confident in my stamina and athleticism, and I can dance well enough."
+    },
+    {
+      "line": 3,
+      "en": "But compared to Aoi-san's level, I feel like something's missing."
+    },
+    {
+      "line": 4,
+      "en": "Do you think hard work just can't beat talent?"
+    },
+    {
+      "line": 5,
+      "en": "Hmm, what should I do..."
+    },
+    {
+      "line": 6,
+      "en": "F-For now, I'll practice. I'll go do some strength training, since it calms me down a little. Well then, goodbye."
+    }
+  ]
+}

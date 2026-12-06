@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-hrk-05-link-00",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:53:09+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? There's something I'd like to talk to you about. Do you have a moment?"
+    },
+    {
+      "line": 2,
+      "en": "I want to practice for my upcoming musical, and I can't quite get a feel for the atmosphere on my own, so I was hoping someone could help me out."
+    },
+    {
+      "line": 3,
+      "en": "Huh? Have Sumire-chan play opposite me?"
+    },
+    {
+      "line": 4,
+      "en": "Well, it's true that as a former child actress, Sumire-chan might be right for it, but the scene I want to practice is a back-and-forth with a man. So..."
+    },
+    {
+      "line": 5,
+      "en": "What about Aoi-chan, then?"
+    },
+    {
+      "line": 6,
+      "en": "I'm not looking for someone boyish!"
+    },
+    {
+      "line": 7,
+      "en": "Saegusa-san?"
+    },
+    {
+      "line": 8,
+      "en": "No, not him! I want to ask you!"
+    },
+    {
+      "line": 9,
+      "en": "Honestly, why are you so dense when it's about yourself?"
+    },
+    {
+      "line": 10,
+      "en": "Anyway, I'll be staying late to practice by myself tonight, so could you come by once you have some free time?"
+    },
+    {
+      "line": 11,
+      "en": "Okay, I'll be waiting. Bye for now."
+    }
+  ]
+}

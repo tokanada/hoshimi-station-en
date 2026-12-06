@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-card-kan-05-idol-00",
+  "character_id": "char-kan",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:54:13+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? I'm done filming the show."
+    },
+    {
+      "line": 2,
+      "en": "What, my voice sounds weird?"
+    },
+    {
+      "line": 3,
+      "en": "Of course it does! I literally just finished a crazy, insanely spicy bowl of ramen!"
+    },
+    {
+      "line": 4,
+      "en": "Yeah, I went and ate the whole thing."
+    },
+    {
+      "line": 5,
+      "en": "Man, kana really is amazing, huh. If this doesn't go viral, it won't even be worth it."
+    },
+    {
+      "line": 6,
+      "en": "I put up with it this time to save face for the station director, but"
+    },
+    {
+      "line": 7,
+      "en": "whenever you take on jobs, you better run it by kana first."
+    },
+    {
+      "line": 8,
+      "en": "And just so we're clear, I mean before the other two."
+    },
+    {
+      "line": 9,
+      "en": "fran just jumps at anything if the pay's good,"
+    },
+    {
+      "line": 10,
+      "en": "and miho sucks so bad at saying no."
+    },
+    {
+      "line": 11,
+      "en": "Those two are completely hopeless without kana."
+    },
+    {
+      "line": 12,
+      "en": "Oh, my taxi's here, so I'm heading back to the office now."
+    },
+    {
+      "line": 13,
+      "en": "See you later."
+    }
+  ]
+}

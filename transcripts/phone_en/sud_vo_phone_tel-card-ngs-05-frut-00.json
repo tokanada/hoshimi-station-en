@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-ngs-05-frut-00",
+  "character_id": "char-ngs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:00:12+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, good work today, Manager."
+    },
+    {
+      "line": 2,
+      "en": "Ever since I tried that one-day manager job the other day, I've been hooked on making drinks,"
+    },
+    {
+      "line": 3,
+      "en": "so lately I've been making fruit juices and experimenting with black tea."
+    },
+    {
+      "line": 4,
+      "en": "Then Kotono-chan got interested too, so we tried making a juice with cotton candy together."
+    },
+    {
+      "line": 5,
+      "en": "I finally got to do a joint project with Kotono-chan!"
+    },
+    {
+      "line": 6,
+      "en": "When I said that, Kotono-chan scolded me and said, \"Stop messing around,\" though."
+    },
+    {
+      "line": 7,
+      "en": "Still, it turned out really delicious, so if you have some time after this, would you like to come try some?"
+    },
+    {
+      "line": 8,
+      "en": "I'll be waiting for you, okay? See you soon!"
+    }
+  ]
+}

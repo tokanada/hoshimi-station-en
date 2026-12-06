@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-card-mei-05-fest-00",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:58:00+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Hey, you know how after Tsukisto's live battle the other day, you carried me in your arms to the infirmary?"
+    },
+    {
+      "line": 2,
+      "en": "It seems like Kotono-chan and Saki-chan saw us. Both Kotono-chan and Saki-chan looked a liiittle bit mad..."
+    },
+    {
+      "line": 3,
+      "en": "Yeah, yeah. Don't worry, I made sure to tell them! I said, \"Manager is surprisingly strong~\""
+    },
+    {
+      "line": 4,
+      "en": "Huh? That's not the issue? Still, nobody knows how strong you are, so Mei thinks it's better to tell everyone."
+    },
+    {
+      "line": 5,
+      "en": "Ahaha, just kidding! I told them Mei got hurt so it was an emergency, so you can relax."
+    },
+    {
+      "line": 6,
+      "en": "Still, if I ever get hurt again, I'm counting on you! Bye-bye~"
+    }
+  ]
+}

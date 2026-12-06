@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-yu-05-nurs-00",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:10:33+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? You have to hear this. Mama's being so awful. Every single time something comes up, she tells Papa I'm always getting clingy with you, Manager. Because of that, Papa gets terribly depressed every time, and it's such a handful."
+    },
+    {
+      "line": 2,
+      "en": "He even gets lonely worrying that one day I'll rely on you instead of him for manga stuff too,"
+    },
+    {
+      "line": 3,
+      "en": "so I told Mama to stop saying things like that, but..."
+    },
+    {
+      "line": 4,
+      "en": "then Mama just laughed and said, \"Papa just wants your attention, Yu. He's just being clingy.\""
+    },
+    {
+      "line": 5,
+      "en": "Turns out Papa's surprisingly clingy."
+    },
+    {
+      "line": 6,
+      "en": "Huh? Just like me?"
+    },
+    {
+      "line": 7,
+      "en": "Do you mean Papa, or Mama?"
+    },
+    {
+      "line": 8,
+      "en": "I'll have you explain that in detail next time."
+    },
+    {
+      "line": 9,
+      "en": "See you later!"
+    }
+  ]
+}

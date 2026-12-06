@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-aoi-005-003",
+  "character_id": "char-aoi",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:19:11+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hey there, Big Shot-kun, how's it going?"
+    },
+    {
+      "line": 2,
+      "en": "Hm? I'm talking about you."
+    },
+    {
+      "line": 3,
+      "en": "I just thought it might be refreshing for you to be called something different once in a while."
+    },
+    {
+      "line": 4,
+      "en": "As a test, I even tried calling my older brother \"Onii-chan\" on the phone the other day."
+    },
+    {
+      "line": 5,
+      "en": "He just got genuinely creeped out and asked, \"What's gotten into you?\""
+    },
+    {
+      "line": 6,
+      "en": "Well, I suppose calling out \"Onii-chaaan!\" like Sumire does really doesn't suit me."
+    },
+    {
+      "line": 7,
+      "en": "Oh, by the way, I heard Sumire calls you \"Onii-chan\" sometimes. Don't tell me you're making her call you that?"
+    },
+    {
+      "line": 8,
+      "en": "Oh, you're not? Come on, really? Well, if that's what you're into, I guess that's fine. Anyway, see you later, Onii-chan-kun."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "telephone_id": "tel-card-chs-05-flow-00",
+  "character_id": "char-chs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:52:18+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, everyone at the dorm made dinner together, so would you like to come eat with us?"
+    },
+    {
+      "line": 2,
+      "en": "Oh, there's no hidden meaning or anything. We just wanted to treat you to a nice meal as a thank-you for always taking care of us."
+    },
+    {
+      "line": 3,
+      "en": "Huh? Yes, the prank show I was on aired today."
+    },
+    {
+      "line": 4,
+      "en": "It was fun watching it with everyone, but"
+    },
+    {
+      "line": 5,
+      "en": "Suzu-chan started saying, \"I'd simply love to try pulling a prank myself~\" and..."
+    },
+    {
+      "line": 6,
+      "en": "That's..."
+    },
+    {
+      "line": 7,
+      "en": "Oh, I'm sorry."
+    },
+    {
+      "line": 8,
+      "en": "Please forget what I just said."
+    },
+    {
+      "line": 9,
+      "en": "It really has nothing to do with this at all."
+    },
+    {
+      "line": 10,
+      "en": "Anyway, please come to the dorm."
+    },
+    {
+      "line": 11,
+      "en": "Suzu-chan is lying in wait for you too, Manager..."
+    },
+    {
+      "line": 12,
+      "en": "No, that's not what I meant."
+    },
+    {
+      "line": 13,
+      "en": "I wonder if I'm just not cut out for pranks..."
+    },
+    {
+      "line": 14,
+      "en": "Um, well, I'll be waiting at the dorm just in case, okay?"
+    }
+  ]
+}

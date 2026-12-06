@@ -1,0 +1,64 @@
+{
+  "telephone_id": "tel-card-kkr-05-casl-04",
+  "character_id": "char-kkr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:54:55+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo, this is Kokoro. Manager, please respond immediately."
+    },
+    {
+      "line": 2,
+      "en": "Heeey, don't ignore me!"
+    },
+    {
+      "line": 3,
+      "en": "Oh, you finally answered. When's our next outing?"
+    },
+    {
+      "line": 4,
+      "en": "When I told everyone in Pajapa about how you bought me clothes, we decided all five of us should go next time."
+    },
+    {
+      "line": 5,
+      "en": "Huh? We can't go for a while?"
+    },
+    {
+      "line": 6,
+      "en": "Why not?"
+    },
+    {
+      "line": 7,
+      "en": "\"If I give them to you every week, they're not rewards\"?"
+    },
+    {
+      "line": 8,
+      "en": "That's not true at all!"
+    },
+    {
+      "line": 9,
+      "en": "Rewards make you happy no matter how many you get, don't they?"
+    },
+    {
+      "line": 10,
+      "en": "As far as Kokoro's concerned, even getting one every day--"
+    },
+    {
+      "line": 11,
+      "en": "Please don't hang up!"
+    },
+    {
+      "line": 12,
+      "en": "If that's how you want to play it, all five of us in Pajapa are coming over right now"
+    },
+    {
+      "line": 13,
+      "en": "to beg you for a \"Super Begging Time\", okay?"
+    },
+    {
+      "line": 14,
+      "en": "Well then!"
+    }
+  ]
+}

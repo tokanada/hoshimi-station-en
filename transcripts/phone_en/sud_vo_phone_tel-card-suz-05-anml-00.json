@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-suz-05-anml-00",
+  "character_id": "char-suz",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:07:47+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello! I see right through you!"
+    },
+    {
+      "line": 2,
+      "en": "Do not play innocent with me! Confess at once!"
+    },
+    {
+      "line": 3,
+      "en": "Today's concert was a prank, I know it!"
+    },
+    {
+      "line": 4,
+      "en": "After all, those three in the front row were dancing more fervently than I have ever seen and shouting my name!"
+    },
+    {
+      "line": 5,
+      "en": "We have never had anyone like that at a Tsukisto concert before, so I caught on right away!"
+    },
+    {
+      "line": 6,
+      "en": "Those people were plants, were they not? Still, as the rightful successor to the Starry Miracle,"
+    },
+    {
+      "line": 7,
+      "en": "I put on an even more passionate dance than usual to liven up the show, so the footage is absolutely golden!"
+    },
+    {
+      "line": 8,
+      "en": "Eh?! You didn't plant them?"
+    },
+    {
+      "line": 9,
+      "en": "You mean they are genuine fans?! I-I have gone and done it again!"
+    },
+    {
+      "line": 10,
+      "en": "If you knew, you should have told me sooner! Good day!"
+    }
+  ]
+}

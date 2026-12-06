@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-card-rui-05-idol-00",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:03:54+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, good work today. I know this is sudden, um... I happened to mention to Yu and Sumire about the day we walked through the park at night and shouted together, Manager, and Yu teased me, saying, \"That's basically a date, hiding it from us.\""
+    },
+    {
+      "line": 2,
+      "en": "And Sumire even said, \"I'm glad the tabloids didn't spot you.\""
+    },
+    {
+      "line": 3,
+      "en": "They seem to have gotten the wrong idea somehow."
+    },
+    {
+      "line": 4,
+      "en": "They might say something to you about it, so"
+    },
+    {
+      "line": 5,
+      "en": "please just brush it off."
+    },
+    {
+      "line": 6,
+      "en": "Actually, I'm sorry for causing you trouble."
+    },
+    {
+      "line": 7,
+      "en": "Well then."
+    }
+  ]
+}

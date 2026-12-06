@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-hbd-skr-22-0403",
+  "character_id": "char-skr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:16:16+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello! Bzz-bzz-bzzz!"
+    },
+    {
+      "line": 2,
+      "en": "Manager, can you feel how moved I am?"
+    },
+    {
+      "line": 3,
+      "en": "Whoa, I'm so glad! It really did get through to you."
+    },
+    {
+      "line": 4,
+      "en": "Once again, thank you so much for the birthday present."
+    },
+    {
+      "line": 5,
+      "en": "So, there's one thing I wanted to ask you about..."
+    },
+    {
+      "line": 6,
+      "en": "I was wondering if you'd come with me on Gyogyotto-san's food tour, Manager."
+    },
+    {
+      "line": 7,
+      "en": "Well, going all by myself would be a little lonely,"
+    },
+    {
+      "line": 8,
+      "en": "and it's hard to line up days off with everyone else, too."
+    },
+    {
+      "line": 9,
+      "en": "Oh, you don't have to overthink it or anything!"
+    },
+    {
+      "line": 10,
+      "en": "If you're busy, I'll still have tons of fun on my own!"
+    },
+    {
+      "line": 11,
+      "en": "I'd just be really happy if you gave it a teeeeny bit of thought."
+    },
+    {
+      "line": 12,
+      "en": "I'll ask you about it again later!"
+    },
+    {
+      "line": 13,
+      "en": "Well then, goodbye for now!"
+    }
+  ]
+}

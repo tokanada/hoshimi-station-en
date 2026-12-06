@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-kor-05-poli-00",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:56:29+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, hello? Excuse me for calling so suddenly. Um, I just got back to my place, and I sense a strange presence in my room. Ah, no, I think I might be sensing a presence."
+    },
+    {
+      "line": 2,
+      "en": "Don't give me such a lukewarm response! This is an emergency! I definitely brought something bad back with me from the inn!"
+    },
+    {
+      "line": 3,
+      "en": "Huh? You're saying talking about this stuff will attract them?"
+    },
+    {
+      "line": 4,
+      "en": "Please don't add fuel to the fire."
+    },
+    {
+      "line": 5,
+      "en": "Ugh, what am I supposed to do..."
+    },
+    {
+      "line": 6,
+      "en": "What would miho and kana think if they saw me like this?"
+    },
+    {
+      "line": 7,
+      "en": "Ah, picturing that annoyed me so much I actually calmed down."
+    },
+    {
+      "line": 8,
+      "en": "Thank you very much."
+    },
+    {
+      "line": 9,
+      "en": "I'll see you at the office, then."
+    },
+    {
+      "line": 10,
+      "en": "Sorry for all the trouble."
+    }
+  ]
+}

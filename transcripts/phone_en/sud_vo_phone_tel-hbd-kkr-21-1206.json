@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-hbd-kkr-21-1206",
+  "character_id": "char-kkr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:12:48+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Mr. Manager. I ate the baked pudding I got for Kokoro's Birthday Fest~"
+    },
+    {
+      "line": 2,
+      "en": "As expected of the chief manager at an agency with hotshot idols, you really know what you're doing~"
+    },
+    {
+      "line": 3,
+      "en": "Researching your idol's favorite treat, dashing out to buy it first thing in the morning, and then making your move at the perfect moment."
+    },
+    {
+      "line": 4,
+      "en": "What a cunning scheme."
+    },
+    {
+      "line": 5,
+      "en": "I took a bite thinking, \"As if a mere baked pudding could ever sway Kokoro's heart,\" but"
+    },
+    {
+      "line": 6,
+      "en": "I almost fell for it right on the spot!"
+    },
+    {
+      "line": 7,
+      "en": "I can just picture that smug \"gotcha\" look on your face, and it's seriously frustrating."
+    },
+    {
+      "line": 8,
+      "en": "By the way, I'm accepting pudding like that anytime, not just for my Birthday Fest, so I'm counting on you."
+    },
+    {
+      "line": 9,
+      "en": "Well then."
+    }
+  ]
+}

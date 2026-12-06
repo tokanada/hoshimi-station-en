@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-hrk-05-sail-00",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:53:51+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo. Hm? It's noisy behind me?"
+    },
+    {
+      "line": 2,
+      "en": "Sharp as ever, aren't you?"
+    },
+    {
+      "line": 3,
+      "en": "When I mentioned we had dinner together at the dorm the other day, everyone in SunnyP and Tsukisto started saying it wasn't fair."
+    },
+    {
+      "line": 4,
+      "en": "So right now, we're all cooking together."
+    },
+    {
+      "line": 5,
+      "en": "Earlier today, didn't you think it was strange how everyone kept checking your evening plans?"
+    },
+    {
+      "line": 6,
+      "en": "We've all been so busy lately, so don't you think something like this is nice once in a while?"
+    },
+    {
+      "line": 7,
+      "en": "If you turned us down after we went to all this trouble, everyone might just start crying, you know?"
+    },
+    {
+      "line": 8,
+      "en": "Look, Chisa-chan and Shizuku-chan are fake-crying right next to me..."
+    },
+    {
+      "line": 9,
+      "en": "Ahem... anyway, what do you say?"
+    },
+    {
+      "line": 10,
+      "en": "Oh, you'll come? Yay! We'll be waiting for you, then."
+    }
+  ]
+}

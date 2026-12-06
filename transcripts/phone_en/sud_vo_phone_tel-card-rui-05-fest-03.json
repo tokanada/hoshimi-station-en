@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-card-rui-05-fest-03",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:03:19+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Manager, apologies for calling so suddenly. I wanted to ask your advice on something."
+    },
+    {
+      "line": 2,
+      "en": "To make up for worrying Yu the other day, I'm thinking of treating her to a homemade hot pot. What ingredients do you think would be best?"
+    },
+    {
+      "line": 3,
+      "en": "I want to make it a special hot pot to show my everyday gratitude as well, so I'm thinking of adding things like cabbage-flavored gummies and meatball-flavored gummies."
+    },
+    {
+      "line": 4,
+      "en": "Huh? I should pass on hot pot because it's summer?"
+    },
+    {
+      "line": 5,
+      "en": "True, it has been getting warm lately, so something else might be better."
+    },
+    {
+      "line": 6,
+      "en": "In that case, I'll save the hot pot for when it gets cold again, and treat her to an Extra-Gummy Mountain Crepe topped with ice cream instead."
+    },
+    {
+      "line": 7,
+      "en": "Thank you for the advice."
+    }
+  ]
+}

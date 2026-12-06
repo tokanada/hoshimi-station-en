@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-yu-05-vlnt-00",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:10:50+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? About TriAile's Valentine's song, you helped me dig into the lyrics, right?"
+    },
+    {
+      "line": 2,
+      "en": "After that, when I explained the song's feel to Rui-chan and the others, they praised me for making it so easy to understand."
+    },
+    {
+      "line": 3,
+      "en": "That's all thanks to the advice you gave me about love, Manager."
+    },
+    {
+      "line": 4,
+      "en": "Getting twenty chocolates on Valentine's Day wasn't just for show after all, huh?"
+    },
+    {
+      "line": 5,
+      "en": "All twenty were just obligation chocolates, though."
+    },
+    {
+      "line": 6,
+      "en": "Hehehe, I'm kidding. Knowing you, Manager, I bet there was some true-love chocolate mixed in there too."
+    },
+    {
+      "line": 7,
+      "en": "Who knows? Maybe you just haven't noticed, and you've already gotten a true-love chocolate."
+    },
+    {
+      "line": 8,
+      "en": "Well then, if anything else comes up, be sure to keep me company again, okay? Bye-bye~"
+    }
+  ]
+}

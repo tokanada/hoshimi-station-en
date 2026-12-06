@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-hbd-chs-24-1122",
+  "character_id": "char-chs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:11:52+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? There was something I forgot to tell you. When you gave me that present today, Manager, it gave me such a warm feeling that it reminded me of a birthday from when I was little."
+    },
+    {
+      "line": 2,
+      "en": "Back then, my dad secretly bought me a big stuffed bear,"
+    },
+    {
+      "line": 3,
+      "en": "and when he gave it to me, I was so happy that I walked around bragging about it to the neighbors."
+    },
+    {
+      "line": 4,
+      "en": "I realized I was just as happy today."
+    },
+    {
+      "line": 5,
+      "en": "You're asking if I bragged about it today? Of course I don't do that anymore."
+    },
+    {
+      "line": 6,
+      "en": "Oh, actually, I did brag to my onee-chan earlier."
+    },
+    {
+      "line": 7,
+      "en": "It's so embarrassing."
+    },
+    {
+      "line": 8,
+      "en": "Huh? You're glad I was happy enough to brag about it?"
+    },
+    {
+      "line": 9,
+      "en": "If you're happy, Manager, then I'm glad."
+    },
+    {
+      "line": 10,
+      "en": "Well then, I'll be counting on you going forward too."
+    }
+  ]
+}

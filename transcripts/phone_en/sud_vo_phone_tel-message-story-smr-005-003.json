@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-message-story-smr-005-003",
+  "character_id": "char-smr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:26:06+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, thank you for your hard work! About my friend from class, I tried playing together with them after that."
+    },
+    {
+      "line": 2,
+      "en": "When I tried imitating them with lines like \"This power... could it be them?!\" and \"I have no choice but to unleash the power sealed in my right eye!\", they seemed so happy!"
+    },
+    {
+      "line": 3,
+      "en": "Also, they showed me a notebook with a magic circle drawn on the cover,"
+    },
+    {
+      "line": 4,
+      "en": "and it was filled with all kinds of difficult-looking words."
+    },
+    {
+      "line": 5,
+      "en": "When I said, \"You could become a novelist if you can write this much!\", their face turned bright red and they got all bashful."
+    },
+    {
+      "line": 6,
+      "en": "I hope I can be in a movie based on their story someday."
+    },
+    {
+      "line": 7,
+      "en": "Thanks to you, Manager, I was able to become good friends with them again."
+    },
+    {
+      "line": 8,
+      "en": "Thank you so much!"
+    },
+    {
+      "line": 9,
+      "en": "Well then, talk to you later!"
+    }
+  ]
+}

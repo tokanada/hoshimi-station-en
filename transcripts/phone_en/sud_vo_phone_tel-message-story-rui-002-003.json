@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-rui-002-003",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:24:33+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Um, there's a Jizo statue I've casually seen around for ages, and I never realized its charm until Yu and Sumire called it cute."
+    },
+    {
+      "line": 2,
+      "en": "Indeed, it's rounder than an ordinary Jizo statue, with a lovely face--truly divine. Being a Buddha, after all. I was surprised to find I even had that kind of sensibility."
+    },
+    {
+      "line": 3,
+      "en": "They also took a liking to the shops I used to frequent"
+    },
+    {
+      "line": 4,
+      "en": "Excuse me, I've gone on for quite a while, haven't I?"
+    },
+    {
+      "line": 5,
+      "en": "Please let me tell you more another time."
+    },
+    {
+      "line": 6,
+      "en": "Well then."
+    }
+  ]
+}

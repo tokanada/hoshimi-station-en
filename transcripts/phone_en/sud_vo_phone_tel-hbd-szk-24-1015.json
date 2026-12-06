@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-hbd-szk-24-1015",
+  "character_id": "char-szk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:17:52+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. Messaging you made me want to talk. It's my birthday, so that makes it special, right?"
+    },
+    {
+      "line": 2,
+      "en": "Right now, I was reading the issue of \"Monthly Onitsuri\" I got at the fishing show taping cover to cover."
+    },
+    {
+      "line": 3,
+      "en": "The \"100 Angler Snaps\" special feature is the best. Everything from how they wear their vests and hats to how they shoulder their rods for photos is super helpful."
+    },
+    {
+      "line": 4,
+      "en": "It really hit home how much of a novice I still am."
+    },
+    {
+      "line": 5,
+      "en": "Do people really care that much?"
+    },
+    {
+      "line": 6,
+      "en": "They do."
+    },
+    {
+      "line": 7,
+      "en": "You can tell if someone's a true veteran just from how they dress and carry themselves."
+    },
+    {
+      "line": 8,
+      "en": "Manager, you should come to a tackle shop with me sometime."
+    },
+    {
+      "line": 9,
+      "en": "I'm sure you'll understand then."
+    },
+    {
+      "line": 10,
+      "en": "Well then, see you tomorrow."
+    }
+  ]
+}

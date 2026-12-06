@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-rei-05-idol-00",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:01:19+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, hello. Um, do you remember after the outdoor festival, when you told me that at their core, dancing on stage and exciting the crowd is the same for both idols and dancers?"
+    },
+    {
+      "line": 2,
+      "en": "Back then, I was still wavering between being a dancer and an idol, so those words really put my mind at ease."
+    },
+    {
+      "line": 3,
+      "en": "Lately, I've been enjoying my work as an idol so much,"
+    },
+    {
+      "line": 4,
+      "en": "and it suddenly crossed my mind in the dressing room, so I thought I'd give you a call."
+    },
+    {
+      "line": 5,
+      "en": "Though, I feel like you haven't said anything quite that inspiring to me since then, Manager."
+    },
+    {
+      "line": 6,
+      "en": "Don't you think you could say something to boost my motivation once in a while?"
+    },
+    {
+      "line": 7,
+      "en": "With that said, I'll be counting on your continued support, Manager."
+    },
+    {
+      "line": 8,
+      "en": "Goodbye for now."
+    }
+  ]
+}

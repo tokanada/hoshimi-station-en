@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-szk-05-snro-00",
+  "character_id": "char-szk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:09:28+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. Thank you for adjusting my schedule the other day."
+    },
+    {
+      "line": 2,
+      "en": "Thanks to that, I got to have lots of fun at the amusement park with my onee-chan for the first time in a while."
+    },
+    {
+      "line": 3,
+      "en": "I took lots of photos with Cinnamon-kun too, so I'll send them to you sometime."
+    },
+    {
+      "line": 4,
+      "en": "So, I bought a souvenir at the amusement park and wanted to give it to you... Will you be at the office after this?"
+    },
+    {
+      "line": 5,
+      "en": "Oh, good. Then I'll head over to the office now to drop off the souvenir."
+    },
+    {
+      "line": 6,
+      "en": "My onee-chan told me consumables are best for souvenirs like this, so I picked cookies."
+    },
+    {
+      "line": 7,
+      "en": "I ate some I bought separately and they were delicious, so I'm sure you'll like them too, Manager."
+    },
+    {
+      "line": 8,
+      "en": "Okay, see you in a bit."
+    }
+  ]
+}

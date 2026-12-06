@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-hbd-rio-25-0828",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:15:31+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, sorry for calling out of the blue."
+    },
+    {
+      "line": 2,
+      "en": "Actually, when I was on the phone with my mom, she said she wants to celebrate my birthday back home, even though it'll be past the actual day."
+    },
+    {
+      "line": 3,
+      "en": "Since she brought it up, I'd like to take some time off and go back to Okayama."
+    },
+    {
+      "line": 4,
+      "en": "Thank you. Please go ahead and adjust my schedule then."
+    },
+    {
+      "line": 5,
+      "en": "Um, also, about what I sent you in that message,"
+    },
+    {
+      "line": 6,
+      "en": "Mom keeps asking whether you're coming with me too."
+    },
+    {
+      "line": 7,
+      "en": "I've told her over and over that you're too busy, but she kept nagging me to ask you anyway."
+    },
+    {
+      "line": 8,
+      "en": "Huh? You don't want to intrude on our mother-daughter time?"
+    },
+    {
+      "line": 9,
+      "en": "R-Right, I thought that would be best too."
+    },
+    {
+      "line": 10,
+      "en": "The two of us will just relax together."
+    },
+    {
+      "line": 11,
+      "en": "Don't just work all the time either, and get some proper rest once in a while, okay?"
+    },
+    {
+      "line": 12,
+      "en": "Bye then."
+    }
+  ]
+}

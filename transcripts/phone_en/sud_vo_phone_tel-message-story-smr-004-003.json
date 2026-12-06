@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-message-story-smr-004-003",
+  "character_id": "char-smr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:25:46+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, hello! Thank you for your hard work."
+    },
+    {
+      "line": 2,
+      "en": "Um, I came to check out Ginza, but it's somehow different from what I imagined. It feels like a really homey shopping street."
+    },
+    {
+      "line": 3,
+      "en": "It's a part of Ginza called Togoshi, though."
+    },
+    {
+      "line": 4,
+      "en": "What?! Ginza and Togoshi Ginza are different places?!"
+    },
+    {
+      "line": 5,
+      "en": "Come to think of it, Kokoro-chan said, \"Let's go to the more grown-up Ginza,\" so"
+    },
+    {
+      "line": 6,
+      "en": "Suzu-chan and I just tagged along without really knowing any better."
+    },
+    {
+      "line": 7,
+      "en": "Hmm, having more than one Ginza... Tokyo sure is tricky."
+    },
+    {
+      "line": 8,
+      "en": "Oh, but still, the croquettes were super delicious!"
+    },
+    {
+      "line": 9,
+      "en": "I'll buy some to bring back for you too, Manager!"
+    },
+    {
+      "line": 10,
+      "en": "Well then, see you soon!"
+    }
+  ]
+}

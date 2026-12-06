@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-card-ai-05-idol-00",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:49:53+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "H-H-Hello? I'm s-sorry for calling so suddenly."
+    },
+    {
+      "line": 2,
+      "en": "I'll hang up right after I tell you what I called about."
+    },
+    {
+      "line": 3,
+      "en": "I was so happy that you watched today's show. Thank you very much."
+    },
+    {
+      "line": 4,
+      "en": "I still have a long way to go as a member of LizNoir, but I'll keep doing my best with Kokoro."
+    },
+    {
+      "line": 5,
+      "en": "I could have just told you at the office, but I really wanted to tell you as soon as possible."
+    },
+    {
+      "line": 6,
+      "en": "Goodbye, then."
+    }
+  ]
+}

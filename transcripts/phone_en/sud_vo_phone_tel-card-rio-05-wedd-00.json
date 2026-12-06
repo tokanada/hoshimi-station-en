@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-rio-05-wedd-00",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:03:07+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hey, do you have a minute? You remember that bridal job I had the other day, right?"
+    },
+    {
+      "line": 2,
+      "en": "Apparently, a girl who's a fan of mine wore the same wedding dress as me for her ceremony."
+    },
+    {
+      "line": 3,
+      "en": "She posted a photo on social media with a message saying, \"It's the same dress as my favorite, Rio-san from LizNoir.\""
+    },
+    {
+      "line": 4,
+      "en": "Seeing that moved me so much that I ended up commenting, \"Congratulations.\""
+    },
+    {
+      "line": 5,
+      "en": "Ah, doing something like that isn't a problem at Hoshimi Pro., is it?"
+    },
+    {
+      "line": 6,
+      "en": "It's fine? I see, that's a relief."
+    },
+    {
+      "line": 7,
+      "en": "Seeing someone look so happy really makes you happy too, doesn't it?"
+    },
+    {
+      "line": 8,
+      "en": "I'm glad I took that job."
+    },
+    {
+      "line": 9,
+      "en": "Sorry, I got carried away and kept you talking."
+    },
+    {
+      "line": 10,
+      "en": "Well then, talk to you later."
+    }
+  ]
+}

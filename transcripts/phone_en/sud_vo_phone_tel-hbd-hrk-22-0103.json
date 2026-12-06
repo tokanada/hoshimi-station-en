@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-hbd-hrk-22-0103",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:12:06+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, hello? Listen, it's not like I was waiting around for my birthday or anything, okay?"
+    },
+    {
+      "line": 2,
+      "en": "It's just, you celebrate it for me every time. So I guess I ended up overthinking things, like when it'd be easiest for you to give me something."
+    },
+    {
+      "line": 3,
+      "en": "Um... that's right, you're the one who turned me into this kind of woman. Is this what you wanted?"
+    },
+    {
+      "line": 4,
+      "en": "Wait, no, that's not right. What am I even saying..."
+    },
+    {
+      "line": 5,
+      "en": "I mean, uh..."
+    },
+    {
+      "line": 6,
+      "en": "I guess what I mean is, I'm happy enough to get all flustered? Did that get across? Come on, get across~."
+    },
+    {
+      "line": 7,
+      "en": "Anyway, thank you so much. Bye for now."
+    }
+  ]
+}

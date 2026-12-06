@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-card-kor-05-xmas-00",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:56:36+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Good work today."
+    },
+    {
+      "line": 2,
+      "en": "Was today's live flawless too? Of course it was."
+    },
+    {
+      "line": 3,
+      "en": "Still, why does Japan go on about couples this, couples that at Christmas?"
+    },
+    {
+      "line": 4,
+      "en": "Over in Europe where it all started, all the shops close on the day itself, and it's normal to spend it at home with family or friends, though."
+    },
+    {
+      "line": 5,
+      "en": "Don't I need to go back to my parents'?"
+    },
+    {
+      "line": 6,
+      "en": "They know full well I have a lot of work over the year-end and New Year's."
+    },
+    {
+      "line": 7,
+      "en": "Well, I'm thinking of at least dropping by to show my face on my next day off."
+    },
+    {
+      "line": 8,
+      "en": "What about you, Manager? Are you going back to your parents' for New Year's?"
+    },
+    {
+      "line": 9,
+      "en": "You're working the very next day?"
+    },
+    {
+      "line": 10,
+      "en": "Well, that's just how this industry is."
+    },
+    {
+      "line": 11,
+      "en": "Anyway, I'll be heading straight home from here."
+    },
+    {
+      "line": 12,
+      "en": "Yes, see you tomorrow."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-hbd-kor-23-0611",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:13:06+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Good work today, it's fran. Thank you for the present."
+    },
+    {
+      "line": 2,
+      "en": "Also, um... I'm sorry for reading too much into it."
+    },
+    {
+      "line": 3,
+      "en": "To be honest, I've received gifts from Preta Porte executives in the past, too."
+    },
+    {
+      "line": 4,
+      "en": "Only, they'd keep pestering me with \"How about dinner while we're at it?\" and the like, so it's been a while since I received a gift with no ulterior motives."
+    },
+    {
+      "line": 5,
+      "en": "I mean, if you did have ulterior motives, there are, well, nowhere near enough zeros on this card. I couldn't help laughing when I saw it."
+    },
+    {
+      "line": 6,
+      "en": "You really are just hopelessly good-natured, aren't you, Manager?"
+    },
+    {
+      "line": 7,
+      "en": "There happens to be a book I've been wanting to read, so I'll gratefully put it to use."
+    },
+    {
+      "line": 8,
+      "en": "Oh, and next time, please address it \"To fran-sama\" instead of \"To Yamada-sama.\" Make sure you don't mess that up."
+    },
+    {
+      "line": 9,
+      "en": "Well then, excuse me."
+    }
+  ]
+}

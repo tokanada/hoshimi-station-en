@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-hbd-ski-25-0926",
+  "character_id": "char-ski",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:16:34+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Thank you very much for celebrating with me today. Now, about returning the favor..."
+    },
+    {
+      "line": 2,
+      "en": "Huh? Me staying healthy is thanks enough? That's my line. You always push yourself too hard the moment no one's watching."
+    },
+    {
+      "line": 3,
+      "en": "There were nothing but nutrition drinks on your desk again, too. You really need to eat proper meals."
+    },
+    {
+      "line": 4,
+      "en": "Oh, I know! Maybe I should hold a study session on nutritional balance. I'll study up so I can teach you, Manager!"
+    },
+    {
+      "line": 5,
+      "en": "Also, about the party I mentioned in my message earlier, it sounds like everyone teamed up to make a cake for me."
+    },
+    {
+      "line": 6,
+      "en": "Hehe, it makes me so happy. Oh, I'll make sure to save a piece for you too, Manager. Goodbye."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-rui-05-xmas-00",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:04:04+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Thank you for your hard work."
+    },
+    {
+      "line": 2,
+      "en": "Sorry for calling out of the blue. Manager, it looks like work is tough for you this month too. Yu and Sumire were worried about you as well."
+    },
+    {
+      "line": 3,
+      "en": "I love my work too, of course, but let's both take care of our health."
+    },
+    {
+      "line": 4,
+      "en": "If we aren't careful, we might end up like the president of a certain major agency."
+    },
+    {
+      "line": 5,
+      "en": "Ah, but lately, I've found something just as important to me as my work."
+    },
+    {
+      "line": 6,
+      "en": "You don't know?"
+    },
+    {
+      "line": 7,
+      "en": "Here's a hint: it's something warm that you wrap around your neck."
+    },
+    {
+      "line": 8,
+      "en": "I'm wearing it right now, actually."
+    },
+    {
+      "line": 9,
+      "en": "Well then, until next time."
+    }
+  ]
+}

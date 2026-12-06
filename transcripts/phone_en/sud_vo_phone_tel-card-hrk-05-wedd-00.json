@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-hrk-05-wedd-00",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:53:50+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager-kun. Sorry for calling while you're busy. You know that photoshoot I have coming up for a magazine's June Bride feature, right?"
+    },
+    {
+      "line": 2,
+      "en": "I just can't decide on the dress to wear for it on my own. If you don't mind, Manager-kun, could you help me pick one out?"
+    },
+    {
+      "line": 3,
+      "en": "Ah, well, it's always better to get different perspectives for things like this, isn't it? So, you know..."
+    },
+    {
+      "line": 4,
+      "en": "I was hoping I could ask you~"
+    },
+    {
+      "line": 5,
+      "en": "Oh? You will? Thank you!"
+    },
+    {
+      "line": 6,
+      "en": "Then you'll come along with me to tomorrow's fitting, alright?"
+    },
+    {
+      "line": 7,
+      "en": "Make sure you pick a dress that suits Haruko, the number one idol people want to marry, okay?"
+    },
+    {
+      "line": 8,
+      "en": "See you tomorrow, then."
+    }
+  ]
+}

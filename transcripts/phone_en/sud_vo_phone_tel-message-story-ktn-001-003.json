@@ -1,0 +1,24 @@
+{
+  "telephone_id": "tel-message-story-ktn-001-003",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:37+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, thank you for your hard work. Just as you advised, I put everything else out of my mind and tried my best to smile."
+    },
+    {
+      "line": 2,
+      "en": "How should I put it... little by little, like slowly easing the furrow between my brows, I feel like it's somehow started to come more naturally."
+    },
+    {
+      "line": 3,
+      "en": "Just as you said, Manager, I think I was overthinking things. Thank you very much."
+    },
+    {
+      "line": 4,
+      "en": "Goodbye."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-mei-05-vlnt-00",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:58:35+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager? Did you eat Mei's true-love chocolate yet?"
+    },
+    {
+      "line": 2,
+      "en": "Ehehe, sorry! I know I said you could eat it whenever, but I just couldn't wait to hear what you thought!"
+    },
+    {
+      "line": 3,
+      "en": "You ate it? So, how was it? Mei's chocolate!"
+    },
+    {
+      "line": 4,
+      "en": "Huh? You're putting your thoughts together? \"Since you put so much heart into it, I want to give you lots of thoughts in return.\""
+    },
+    {
+      "line": 5,
+      "en": "Oh, I see! That means since Mei's being totally serious, you're gonna answer her just as seriously, right, Manager!"
+    },
+    {
+      "line": 6,
+      "en": "Hehehe, that makes me so happy! I'm really glad I worked so hard on it!"
+    },
+    {
+      "line": 7,
+      "en": "In that case, Mei'll be waiting for you to get your thoughts together, Manager!"
+    },
+    {
+      "line": 8,
+      "en": "I'm super excited for it, so tell me as soon as you can, okay?"
+    },
+    {
+      "line": 9,
+      "en": "It's a promise!"
+    }
+  ]
+}

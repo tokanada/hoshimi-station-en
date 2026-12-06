@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-mna-05-idol-00",
+  "character_id": "char-mna",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:59:46+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo? Hey, listen?"
+    },
+    {
+      "line": 2,
+      "en": "Hm, huh? Are you listening?"
+    },
+    {
+      "line": 3,
+      "en": "Oh, good. If you can hear me, answer right away!"
+    },
+    {
+      "line": 4,
+      "en": "Ummm, what was it again?"
+    },
+    {
+      "line": 5,
+      "en": "Oh, right, right! Haven't you been forgetting that thing lately?"
+    },
+    {
+      "line": 6,
+      "en": "Huh? Wait, did you seriously forget?"
+    },
+    {
+      "line": 7,
+      "en": "So mean! My pre-live good-luck charm! The one where you give me a pat on the back!"
+    },
+    {
+      "line": 8,
+      "en": "I'm gonna be in trouble if you don't do that for me, okay?"
+    },
+    {
+      "line": 9,
+      "en": "Anyway, please, okay? I'm counting on you for the next live. That's all. See you at the office!"
+    }
+  ]
+}

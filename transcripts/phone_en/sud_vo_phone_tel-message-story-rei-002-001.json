@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-rei-002-001",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:23:31+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, well, at today's handshake event, a fan told me, \"You're always talking about dance,\""
+    },
+    {
+      "line": 2,
+      "en": "and it got me a little worried that the public might think I'm only interested in dance, like some kind of, um, dance maniac..."
+    },
+    {
+      "line": 3,
+      "en": "Am I overthinking it? I am overthinking it, right? No."
+    },
+    {
+      "line": 4,
+      "en": "I hope I'm just overthinking it."
+    },
+    {
+      "line": 5,
+      "en": "Ah, I'm sorry, I got a little worked up."
+    },
+    {
+      "line": 6,
+      "en": "I'll go cool my head. Goodbye."
+    }
+  ]
+}

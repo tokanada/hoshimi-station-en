@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-card-smr-05-idol-04",
+  "character_id": "char-smr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:06:58+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, thank you for your hard work today."
+    },
+    {
+      "line": 2,
+      "en": "Um, sorry to ask something out of the blue, but"
+    },
+    {
+      "line": 3,
+      "en": "do you have any room in your fridge at home?"
+    },
+    {
+      "line": 4,
+      "en": "When I told my dad how you missed out on trying our sake the other day,"
+    },
+    {
+      "line": 5,
+      "en": "he said he'd send some over soon for you to try, and"
+    },
+    {
+      "line": 6,
+      "en": "if possible, I'd really like you to keep it in the fridge."
+    },
+    {
+      "line": 7,
+      "en": "Oh, but still, I had him pick out a sake that's also delicious warmed up on cold days, either hot or gently warm."
+    },
+    {
+      "line": 8,
+      "en": "My family was really happy that you came to visit Okuyama Brewery, Manager."
+    },
+    {
+      "line": 9,
+      "en": "It was the first time anyone from work had ever come to tour the place like that,"
+    },
+    {
+      "line": 10,
+      "en": "and you ate so much of our food, too."
+    },
+    {
+      "line": 11,
+      "en": "They said they want to thank you, so please do accept it."
+    },
+    {
+      "line": 12,
+      "en": "So once it arrives, please come by the dorm to pick it up, okay?"
+    },
+    {
+      "line": 13,
+      "en": "Goodbye for now."
+    }
+  ]
+}

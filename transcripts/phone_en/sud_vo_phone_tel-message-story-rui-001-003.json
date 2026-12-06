@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-rui-001-003",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:24:20+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Thank you for your hard work."
+    },
+    {
+      "line": 2,
+      "en": "I talked it over with Yu and Sumire too."
+    },
+    {
+      "line": 3,
+      "en": "When I did, we realized that ever since our BanPro days, TriAile has just been nonstop lessons and work,"
+    },
+    {
+      "line": 4,
+      "en": "and whenever we got a rare day off, it was just hot pot after hot pot."
+    },
+    {
+      "line": 5,
+      "en": "We agreed that we really don't do things girls our age do, and we haven't had much of a breather."
+    },
+    {
+      "line": 6,
+      "en": "So, on our next day off, the three of us decided to try something new."
+    },
+    {
+      "line": 7,
+      "en": "I wanted to tell you right away, so I called."
+    },
+    {
+      "line": 8,
+      "en": "Well then, see you at the office."
+    }
+  ]
+}

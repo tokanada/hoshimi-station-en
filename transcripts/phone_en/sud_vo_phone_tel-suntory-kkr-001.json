@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-suntory-kkr-22-0801",
+  "character_id": "char-kkr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:28:17+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo, it's me! It's Kokoro-chan~"
+    },
+    {
+      "line": 2,
+      "en": "Hm? You seem kinda down. Did you stub your pinky toe on the corner of a dresser or something?"
+    },
+    {
+      "line": 3,
+      "en": "Yep, just kidding~ Rio-san was worried about you, you know~"
+    },
+    {
+      "line": 4,
+      "en": "\"Manager seems to have been feeling a bit down lately."
+    },
+    {
+      "line": 5,
+      "en": "But I'm not up to the task. Kokoro, please cheer him up.\""
+    },
+    {
+      "line": 6,
+      "en": "...is what she said."
+    },
+    {
+      "line": 7,
+      "en": "And that's why I'm calling you personally."
+    },
+    {
+      "line": 8,
+      "en": "But hearing your voice, you sound totally fine, so I'm relieved."
+    },
+    {
+      "line": 9,
+      "en": "I wouldn't mind treating you to a can of coffee or something, so"
+    },
+    {
+      "line": 10,
+      "en": "give me a call if you feel like it."
+    },
+    {
+      "line": 11,
+      "en": "Well then."
+    }
+  ]
+}

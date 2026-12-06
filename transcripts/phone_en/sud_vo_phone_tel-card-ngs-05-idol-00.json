@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-ngs-05-idol-00",
+  "character_id": "char-ngs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:00:13+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Do you have a moment right now?"
+    },
+    {
+      "line": 2,
+      "en": "We've both been so busy lately, and I realized we haven't had much chance to talk, so I ended up calling you."
+    },
+    {
+      "line": 3,
+      "en": "Hehe, sorry. That sounded a bit like a couple in a rut, didn't it?"
+    },
+    {
+      "line": 4,
+      "en": "Oh, by the way, how's your love life going, Manager?"
+    },
+    {
+      "line": 5,
+      "en": "You dodged the question last time I asked."
+    },
+    {
+      "line": 6,
+      "en": "I'm just kidding."
+    },
+    {
+      "line": 7,
+      "en": "Let's just say work is still your sweetheart, as always."
+    },
+    {
+      "line": 8,
+      "en": "I really enjoyed getting to talk with you again after so long."
+    },
+    {
+      "line": 9,
+      "en": "Goodbye."
+    }
+  ]
+}

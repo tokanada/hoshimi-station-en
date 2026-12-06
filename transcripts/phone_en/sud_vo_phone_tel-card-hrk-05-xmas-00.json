@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-hrk-05-xmas-00",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:53:46+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello?"
+    },
+    {
+      "line": 2,
+      "en": "That voice... it's you, isn't it?"
+    },
+    {
+      "line": 3,
+      "en": "Huh? You're saying I'm drunk?"
+    },
+    {
+      "line": 4,
+      "en": "Ooh~! You really know me after all these years!"
+    },
+    {
+      "line": 5,
+      "en": "That's right! Haruko Saeki is druuunk!"
+    },
+    {
+      "line": 6,
+      "en": "I was drinking the wine we couldn't finish the other day and messing around on my phone, and your name popped up, so I went ahead and called you~"
+    },
+    {
+      "line": 7,
+      "en": "Um, anyway, never mind all that,"
+    },
+    {
+      "line": 8,
+      "en": "uh, well, I had so much fun spending even a little bit of Christmas night with you~"
+    },
+    {
+      "line": 9,
+      "en": "And back then, you were, how should I put it, super... wait, what was I saying? Hmm, maybe I drank a bit too much. Sorry, I'll contact you again later."
+    }
+  ]
+}

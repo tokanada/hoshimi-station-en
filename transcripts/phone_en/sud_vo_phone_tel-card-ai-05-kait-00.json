@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-card-ai-05-kait-00",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:49:54+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, I wanted to ask you for a favor... If I start rushing ahead on my own like I did the other day, could you please let me know?"
+    },
+    {
+      "line": 2,
+      "en": "I understand that I need to rely on my teammates, it's just that I'm still not very good at flipping that switch."
+    },
+    {
+      "line": 3,
+      "en": "Kokoro said, \"If Ai's solo practice goes over 15 hours, I'd probably stop her,\" so at this rate, I might really end up dancing for 15 hours straight."
+    },
+    {
+      "line": 4,
+      "en": "So I'd be really happy if you could keep a close eye on me, Manager."
+    },
+    {
+      "line": 5,
+      "en": "I'm really counting on you."
+    },
+    {
+      "line": 6,
+      "en": "Well then, I'd really appreciate your help."
+    }
+  ]
+}

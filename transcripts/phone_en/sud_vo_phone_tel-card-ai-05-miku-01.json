@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-ai-05-miku-01",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:50:00+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Sorry to bother you when you're busy. Do you have a moment?"
+    },
+    {
+      "line": 2,
+      "en": "I'm really sorry for putting you through so much trouble this time with going around eating ramen, my diet, and everything!"
+    },
+    {
+      "line": 3,
+      "en": "Huh? You don't mind? Can I really rely on you even more?"
+    },
+    {
+      "line": 4,
+      "en": "Ehehehe, if you say something so kind, I really am going to rely on you again, you know."
+    },
+    {
+      "line": 5,
+      "en": "Oh, by the way, my family finished their new ramen!"
+    },
+    {
+      "line": 6,
+      "en": "Please be sure to come try it, okay?"
+    },
+    {
+      "line": 7,
+      "en": "I'll pile on plenty of our signature chashu on the house!"
+    },
+    {
+      "line": 8,
+      "en": "Thank you so much for everything again this time."
+    },
+    {
+      "line": 9,
+      "en": "Yes, I'll see you at work again. Goodbye!"
+    }
+  ]
+}

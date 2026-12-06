@@ -1,0 +1,64 @@
+{
+  "telephone_id": "tel-card-ngs-05-flow-00",
+  "character_id": "char-ngs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:00:02+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Why didn't you tell me?"
+    },
+    {
+      "line": 2,
+      "en": "I heard about it from Hashimoto-san."
+    },
+    {
+      "line": 3,
+      "en": "Honestly, I was so surprised."
+    },
+    {
+      "line": 4,
+      "en": "To think that just from filling in at rehearsal the other day,"
+    },
+    {
+      "line": 5,
+      "en": "I'd get a web interview."
+    },
+    {
+      "line": 6,
+      "en": "Oh, although..."
+    },
+    {
+      "line": 7,
+      "en": "with the theme being \"Idols Who Support the Center From the Shadows,\""
+    },
+    {
+      "line": 8,
+      "en": "it really hit me that my own individuality still isn't showing through."
+    },
+    {
+      "line": 9,
+      "en": "Huh?"
+    },
+    {
+      "line": 10,
+      "en": "The angle doesn't matter?"
+    },
+    {
+      "line": 11,
+      "en": "I see. You're right."
+    },
+    {
+      "line": 12,
+      "en": "No matter the angle, it's still a fact that they chose to feature me."
+    },
+    {
+      "line": 13,
+      "en": "Since it's such a great opportunity, I'm going to make sure I leave my own mark too, not just talk about Kotono-chan."
+    },
+    {
+      "line": 14,
+      "en": "Well then, let's go over the details together again soon, okay?"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-rui-000-001",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:24:17+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. A thought just crossed my mind, and I wanted to ask--is there really any meaning in attending school?"
+    },
+    {
+      "line": 2,
+      "en": "Um, I don't dislike studying, nor do I have any complaints about it. It's just that it doesn't teach me anything necessary for being an idol, and if I'm aiming to be a top idol, I thought I could spend this time more meaningfully on lessons and idol work."
+    },
+    {
+      "line": 3,
+      "en": "We move on in school and attend as if it's a given, but is it really necessary?"
+    },
+    {
+      "line": 4,
+      "en": "Ah, it must put you on the spot to be asked something like this all of a sudden."
+    },
+    {
+      "line": 5,
+      "en": "I'll think it over on my own for a little while."
+    },
+    {
+      "line": 6,
+      "en": "Well then, I'll see you at the office."
+    }
+  ]
+}

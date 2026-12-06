@@ -1,0 +1,24 @@
+{
+  "telephone_id": "tel-card-yu-05-mizg-01",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:10:26+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, it's me. Hey, hey, when are we making it?"
+    },
+    {
+      "line": 2,
+      "en": "What am I talking about? Oh, come on, Manager. Memories of our Okinawa trip, of course. Anytime works for me."
+    },
+    {
+      "line": 3,
+      "en": "Hm? You're busy?"
+    },
+    {
+      "line": 4,
+      "en": "Phew, you sure know how to tease, don't you? Fine, I'll wait patiently, just don't forget, okay? I'll remind you every now and then. Bye now~"
+    }
+  ]
+}

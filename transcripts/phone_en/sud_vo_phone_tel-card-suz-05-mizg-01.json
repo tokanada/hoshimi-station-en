@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-suz-05-mizg-01",
+  "character_id": "char-suz",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:08:21+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. Might you have a moment?"
+    },
+    {
+      "line": 2,
+      "en": "You remember our conversation at the beach the other day, do you not?"
+    },
+    {
+      "line": 3,
+      "en": "About making fun memories together from now on."
+    },
+    {
+      "line": 4,
+      "en": "You do remember?"
+    },
+    {
+      "line": 5,
+      "en": "Then why did you not reach out to me sooner!"
+    },
+    {
+      "line": 6,
+      "en": "I look quite the fool for waiting around restlessly every single day!"
+    },
+    {
+      "line": 7,
+      "en": "We are going to the beach, the mountains, or on an adventure at once!"
+    },
+    {
+      "line": 8,
+      "en": "Kindly make the plans posthaste and invite me."
+    },
+    {
+      "line": 9,
+      "en": "I shall be waiting."
+    },
+    {
+      "line": 10,
+      "en": "That is all."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-yu-002-002",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:27:03+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Oh, are you worried about me? No, no, the interview went just fine."
+    },
+    {
+      "line": 2,
+      "en": "It's just, the more top-tier people I meet, the more half-baked I start to feel."
+    },
+    {
+      "line": 3,
+      "en": "Makes me wonder if being cute is really all I've got going for me."
+    },
+    {
+      "line": 4,
+      "en": "Hello? That's your cue to jump in, Manager."
+    },
+    {
+      "line": 5,
+      "en": "Man, I'm kinda off my game."
+    },
+    {
+      "line": 6,
+      "en": "Sorry, forget I said anything. Catch you later."
+    }
+  ]
+}

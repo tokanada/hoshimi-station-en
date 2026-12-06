@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-hbd-skr-25-0403",
+  "character_id": "char-skr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:16:40+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo! This is the happiness-sharing service!"
+    },
+    {
+      "line": 2,
+      "en": "When I got back to the dorm after that, everyone at Hoshimi Pro. celebrated with me too!"
+    },
+    {
+      "line": 3,
+      "en": "Having everyone tell me \"Happy birthday\" over and over made my heart feel so warm!"
+    },
+    {
+      "line": 4,
+      "en": "So tomorrow, I'm thinking of making tonkatsu rice balls for everyone as a thank-you gift!"
+    },
+    {
+      "line": 5,
+      "en": "And of course, one for you too, Manager--"
+    },
+    {
+      "line": 6,
+      "en": "--oh, I meant to keep that a secret, and I just blurted it out!"
+    },
+    {
+      "line": 7,
+      "en": "Please pretend you didn't hear that!"
+    },
+    {
+      "line": 8,
+      "en": "Anyway, I'm going to pour lots of love into my thank-you gift, so please look forward to it, okay?"
+    },
+    {
+      "line": 9,
+      "en": "Bye for now!"
+    }
+  ]
+}

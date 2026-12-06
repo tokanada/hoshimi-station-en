@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-card-aoi-05-circ-00",
+  "character_id": "char-aoi",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:50:45+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, got a minute? Actually, I just watched that movie with everyone in LizNoir, and we've got a bit of a situation."
+    },
+    {
+      "line": 2,
+      "en": "No, it's not that they didn't like it. Quite the opposite--they said it was really good."
+    },
+    {
+      "line": 3,
+      "en": "Because of that, Kokoro and Ai are worried I might quit being an idol and become an actress."
+    },
+    {
+      "line": 4,
+      "en": "No matter how much I tell them LizNoir comes first, they still seem uneasy."
+    },
+    {
+      "line": 5,
+      "en": "So, for a little while, could you let me focus on LizNoir's work?"
+    },
+    {
+      "line": 6,
+      "en": "I just wanted to tell you that in front of everyone."
+    },
+    {
+      "line": 7,
+      "en": "See you at work tomorrow."
+    }
+  ]
+}

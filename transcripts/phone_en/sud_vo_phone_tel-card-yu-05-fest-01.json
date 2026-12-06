@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-yu-05-fest-01",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:10:07+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, it's me. Can you hear me? Got a minute right now?"
+    },
+    {
+      "line": 2,
+      "en": "Yeah, thanks."
+    },
+    {
+      "line": 3,
+      "en": "Remember how we were on that music show's finale the other day?"
+    },
+    {
+      "line": 4,
+      "en": "Well, the show's producer called me afterward, and guess what they told me?"
+    },
+    {
+      "line": 5,
+      "en": "They actually thanked me, saying they were so glad they chose TriAile as their guests."
+    },
+    {
+      "line": 6,
+      "en": "Even though we're the ones who owe them so much, it honestly made me so happy."
+    },
+    {
+      "line": 7,
+      "en": "It really made me want to work even harder."
+    },
+    {
+      "line": 8,
+      "en": "I just wanted to give you that little update."
+    },
+    {
+      "line": 9,
+      "en": "Did you think there was some kind of mishap?"
+    },
+    {
+      "line": 10,
+      "en": "Hehe, you're such a worrywart, Manager."
+    },
+    {
+      "line": 11,
+      "en": "Well, that's alright. Bye for now."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "telephone_id": "tel-message-story-ai-003-004",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:18:36+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, hello, hello? Just like we talked about, um, I interacted with the fans at a distance that felt right for me."
+    },
+    {
+      "line": 2,
+      "en": "Oh, but when I made sure to mix in just a pinch of Kokoro's flavor, people told me I came across as much more approachable."
+    },
+    {
+      "line": 3,
+      "en": "Huh? Well, everything is all about balance, right? Even with ramen, a dash of pepper and a pinch of garlic completely change the punch of the flavor."
+    },
+    {
+      "line": 4,
+      "en": "Am I wrong? It really clicked for me, though..."
+    },
+    {
+      "line": 5,
+      "en": "Well then, I'll keep doing my best."
+    }
+  ]
+}

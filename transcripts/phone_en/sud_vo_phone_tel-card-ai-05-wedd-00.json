@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-ai-05-wedd-00",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:50:24+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, excuse me, could you please come to my family's ramen shop after this?"
+    },
+    {
+      "line": 2,
+      "en": "You know those wedding photos I took in a dress the other day?"
+    },
+    {
+      "line": 3,
+      "en": "My dad saw them, and it's turned into a huge mess."
+    },
+    {
+      "line": 4,
+      "en": "He's furious, saying, \"This guy's Manager, right? Are you planning to get married?!\""
+    },
+    {
+      "line": 5,
+      "en": "He won't listen to a single word I say!"
+    },
+    {
+      "line": 6,
+      "en": "So could you please explain things to my dad with me?"
+    },
+    {
+      "line": 7,
+      "en": "Huh? My dad might punch you?"
+    },
+    {
+      "line": 8,
+      "en": "My dad would never do something like that!"
+    },
+    {
+      "line": 9,
+      "en": "Besides, maybe he'll give us his blessing instead... for us to get married."
+    },
+    {
+      "line": 10,
+      "en": "Wait, no, that's wrong! We aren't getting married!"
+    },
+    {
+      "line": 11,
+      "en": "Anyway, please help me! I'll be waiting for you!"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-card-hrk-05-casl-04",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:52:52+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Sorry for calling out of the blue, but are you free tonight?"
+    },
+    {
+      "line": 2,
+      "en": "The bar in Okinawa was so lovely that I thought I'd try out a bar in Tokyo too, but"
+    },
+    {
+      "line": 3,
+      "en": "going alone feels a bit intimidating..."
+    },
+    {
+      "line": 4,
+      "en": "If you'd like, maybe you could join me tonight...?"
+    },
+    {
+      "line": 5,
+      "en": "Huh?! Really?! Thank you!"
+    },
+    {
+      "line": 6,
+      "en": "Then I'll head back to the dorm first and change."
+    },
+    {
+      "line": 7,
+      "en": "Since we're going to a stylish bar, I should dress up too."
+    },
+    {
+      "line": 8,
+      "en": "By the way, I asked miho-san, who seems like she'd suit a bar best out of anyone at Hoshimi Pro.,"
+    },
+    {
+      "line": 9,
+      "en": "for a spot where we can have some delicious drinks."
+    },
+    {
+      "line": 10,
+      "en": "Since miho-san recommended it, I'm sure it must be a wonderful bar with a mature atmosphere."
+    },
+    {
+      "line": 11,
+      "en": "I'm getting so excited wondering what kinds of drinks we'll get to try."
+    },
+    {
+      "line": 12,
+      "en": "Well then, I'm looking forward to enjoying some delicious drinks with you tonight."
+    }
+  ]
+}

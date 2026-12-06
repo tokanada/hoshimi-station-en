@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-hbd-mhk-23-0125",
+  "character_id": "char-mhk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:14:12+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. I thought it would be best to ask you directly after all. Um... thank you for the birthday present."
+    },
+    {
+      "line": 2,
+      "en": "After opening the present, I reconsidered things a bit."
+    },
+    {
+      "line": 3,
+      "en": "These glasses frames... they're from the brand I mentioned in a magazine interview quite a while ago, aren't they?"
+    },
+    {
+      "line": 4,
+      "en": "To dig it up from such an old article... you actually researched my tastes and chose these for me, didn't you?"
+    },
+    {
+      "line": 5,
+      "en": "I see. Thank you."
+    },
+    {
+      "line": 6,
+      "en": "When you gave it to me at the office, I kept my guard up, thinking this was just one of your tactics, but it seems I misunderstood. I'm sorry."
+    },
+    {
+      "line": 7,
+      "en": "In case I ever lose my contacts, I'll make sure to get prescription lenses put in them and carry them around."
+    },
+    {
+      "line": 8,
+      "en": "Well then, goodbye."
+    }
+  ]
+}

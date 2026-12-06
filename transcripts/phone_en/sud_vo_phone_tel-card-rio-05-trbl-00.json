@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-rio-05-trbl-00",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:03:08+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? I have a favor to ask of you, if that's alright."
+    },
+    {
+      "line": 2,
+      "en": "Tonight, when we head to our next job site, I'd like to make a detour along the way."
+    },
+    {
+      "line": 3,
+      "en": "Remember when we had the tree-lighting ceremony at our Christmas concert the other day?"
+    },
+    {
+      "line": 4,
+      "en": "The lights on that tree were so beautiful, I've been wanting to go see them outside of work."
+    },
+    {
+      "line": 5,
+      "en": "I just haven't been able to find the time, though."
+    },
+    {
+      "line": 6,
+      "en": "It'll be a bit out of the way, but would you mind coming with me?"
+    },
+    {
+      "line": 7,
+      "en": "I see. Thank you."
+    },
+    {
+      "line": 8,
+      "en": "Wait, that tree's been a popular date spot lately?"
+    },
+    {
+      "line": 9,
+      "en": "Oh... I had no idea."
+    },
+    {
+      "line": 10,
+      "en": "In that case, people might think we're a couple, too."
+    },
+    {
+      "line": 11,
+      "en": "I'm joking. Well then, I'm counting on you tonight. I'm looking forward to it."
+    }
+  ]
+}

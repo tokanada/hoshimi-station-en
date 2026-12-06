@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-chs-05-yukt-00",
+  "character_id": "char-chs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:52:45+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, thank you so much for going around the summer festival with me the other day."
+    },
+    {
+      "line": 2,
+      "en": "I had so much fun visiting all the stalls with everyone."
+    },
+    {
+      "line": 3,
+      "en": "Um, about the goldfish I got from goldfish scooping back then..."
+    },
+    {
+      "line": 4,
+      "en": "Actually, I stopped by my parents' house after the festival."
+    },
+    {
+      "line": 5,
+      "en": "My dad happened to come home right then, and when I explained the situation, he agreed to keep the goldfish at home for me."
+    },
+    {
+      "line": 6,
+      "en": "That day, I chatted with my dad while we moved the goldfish into a tank and fed it together."
+    },
+    {
+      "line": 7,
+      "en": "The goldfish swimming around so energetically in the tank was super cute."
+    },
+    {
+      "line": 8,
+      "en": "My dad said, \"Please definitely come visit our house next time too, Manager.\""
+    },
+    {
+      "line": 9,
+      "en": "If you ever get the chance to come over, please say hello to the goldfish from the summer festival too, okay?"
+    },
+    {
+      "line": 10,
+      "en": "Well then, goodbye."
+    }
+  ]
+}

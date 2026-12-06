@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-message-story-kan-005-003",
+  "character_id": "char-kan",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:20:30+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Did you find a replacement driver yet?"
+    },
+    {
+      "line": 2,
+      "en": "Huh? Did you even look properly?"
+    },
+    {
+      "line": 3,
+      "en": "Kana doesn't wanna drive. Too busy checking social media."
+    },
+    {
+      "line": 4,
+      "en": "Don't wanna ride in fran's car either. If Kana says one thing, she'll totally snap."
+    },
+    {
+      "line": 5,
+      "en": "No way, miho driving is totally out of the question. Her type's personality completely changes behind the wheel."
+    },
+    {
+      "line": 6,
+      "en": "\"Don't cut me off, you fool! Go back to driving school!\" You know she'd be yelling stuff like that the whole time."
+    },
+    {
+      "line": 7,
+      "en": "Plus, if her contacts fell out while driving, it'd be a total disaster."
+    },
+    {
+      "line": 8,
+      "en": "Man, when taking the train is the least awful option..."
+    },
+    {
+      "line": 9,
+      "en": "...this agency is seriously pathetic."
+    },
+    {
+      "line": 10,
+      "en": "Oh, did you hear that?"
+    },
+    {
+      "line": 11,
+      "en": "It was just a joke, so you don't need to worry about it."
+    },
+    {
+      "line": 12,
+      "en": "Well then, if you'll excuse me."
+    }
+  ]
+}

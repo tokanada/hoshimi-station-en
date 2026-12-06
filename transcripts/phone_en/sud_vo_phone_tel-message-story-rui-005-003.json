@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-message-story-rui-005-003",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:24:40+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Thank you for your hard work."
+    },
+    {
+      "line": 2,
+      "en": "The dance shoes Rio-san recommended were a bit expensive, but they're built very sturdy to match."
+    },
+    {
+      "line": 3,
+      "en": "With these, it doesn't look like they'll wear out in a week."
+    },
+    {
+      "line": 4,
+      "en": "However, I got so excited that I ended up practicing late every day,"
+    },
+    {
+      "line": 5,
+      "en": "and Satomi-san scolded me, saying, \"Resting is part of the job, you know.\""
+    },
+    {
+      "line": 6,
+      "en": "Though she laughed and said she was just quoting a certain someone."
+    },
+    {
+      "line": 7,
+      "en": "You're asking who?"
+    },
+    {
+      "line": 8,
+      "en": "I wonder who."
+    },
+    {
+      "line": 9,
+      "en": "I'm just quoting Satomi-san here, but"
+    },
+    {
+      "line": 10,
+      "en": "please take a break yourself from time to time, Manager."
+    },
+    {
+      "line": 11,
+      "en": "Until next time."
+    }
+  ]
+}

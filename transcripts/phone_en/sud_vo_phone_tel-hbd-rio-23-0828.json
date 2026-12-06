@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-hbd-rio-23-0828",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:15:25+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, good work today. Sorry to ask so suddenly, Manager, but is there anywhere you'd like to go?"
+    },
+    {
+      "line": 2,
+      "en": "To thank you for your present, I thought maybe a little trip would be nice."
+    },
+    {
+      "line": 3,
+      "en": "You have work? Don't you realize I'm bringing this up so you'll take a break from it?"
+    },
+    {
+      "line": 4,
+      "en": "Heh, you've been working too hard lately, so I'm making you take a break, even if I have to force you."
+    },
+    {
+      "line": 5,
+      "en": "It's not that easy to get time off?"
+    },
+    {
+      "line": 6,
+      "en": "You always have an excuse for everything. In that case, I'm definitely making you take a break. No--I'll grab you by the scruff of your neck and drag you on a trip if I have to."
+    },
+    {
+      "line": 7,
+      "en": "Huh? Am I supposed to go too?"
+    },
+    {
+      "line": 8,
+      "en": "I-I'm not going! Don't say weird things! Anyway, decide where you want to go by tomorrow. I'll look through your options carefully."
+    },
+    {
+      "line": 9,
+      "en": "What? I told you, I'm not going!"
+    },
+    {
+      "line": 10,
+      "en": "I'm strictly the sponsor."
+    },
+    {
+      "line": 11,
+      "en": "Bye, then."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-rui-05-miku-00",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:03:35+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, thank you for your hard work. We didn't get a chance to talk properly, so I called."
+    },
+    {
+      "line": 2,
+      "en": "I sincerely apologize for making a mistake at the live show the other day."
+    },
+    {
+      "line": 3,
+      "en": "And yet, you worried about me and even went out of your way to arrange a chance for me to talk with her."
+    },
+    {
+      "line": 4,
+      "en": "Lately, I've been leaning on you far too much, haven't I, Manager?"
+    },
+    {
+      "line": 5,
+      "en": "You're so kind, Manager, so I can't help relying on you... That isn't right, is it?"
+    },
+    {
+      "line": 6,
+      "en": "Still, I'm starting to understand why Sumire calls you \"Tokyo Onii-chan.\""
+    },
+    {
+      "line": 7,
+      "en": "Um, I also, well..."
+    },
+    {
+      "line": 8,
+      "en": "No, it's nothing. Well then, excuse me."
+    }
+  ]
+}

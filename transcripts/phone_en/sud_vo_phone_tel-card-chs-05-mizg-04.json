@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-card-chs-05-mizg-04",
+  "character_id": "char-chs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:52:19+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. Sorry for the sudden call. Actually, I heard a rumor that a ghost appeared at the beach in Hoshimi City, and I thought I wanted to see it with my own eyes."
+    },
+    {
+      "line": 2,
+      "en": "But apparently it only appears at night, so I really can't go all by myself..."
+    },
+    {
+      "line": 3,
+      "en": "So, if you don't mind, Manager, would you come with me to see the ghost?"
+    },
+    {
+      "line": 4,
+      "en": "Of course, it's not just going to be me. Onee-chan is coming too."
+    },
+    {
+      "line": 5,
+      "en": "Even though she said she's not really good with horror, she's apparently coming along because she's worried about me."
+    },
+    {
+      "line": 6,
+      "en": "So, what do you think?"
+    },
+    {
+      "line": 7,
+      "en": "You will? Thank you. Well then, I'll contact you again once our plans are set. Bye-bye."
+    }
+  ]
+}

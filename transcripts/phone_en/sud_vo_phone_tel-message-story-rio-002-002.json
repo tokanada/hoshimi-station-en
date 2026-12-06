@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-rio-002-002",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:23:58+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Truth be told, I tried out a few different ways to communicate, but... hmm, it didn't really go well."
+    },
+    {
+      "line": 2,
+      "en": "In fact, Aoi actually got worried about me and said, \"You're acting weird, Rio. If something's possessing you, we need to go get you exorcised.\""
+    },
+    {
+      "line": 3,
+      "en": "This is humiliating. Did I go about it the wrong way?"
+    },
+    {
+      "line": 4,
+      "en": "However, victory belongs to those who never give up."
+    },
+    {
+      "line": 5,
+      "en": "I'll think it over a bit more on my own."
+    },
+    {
+      "line": 6,
+      "en": "See you later, then."
+    }
+  ]
+}

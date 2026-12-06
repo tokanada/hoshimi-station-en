@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-rio-004-003",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:24:09+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, hello. Sorry for the sudden call. I'm teaching Rui how to cook right now. It's on the stove and all that's left is to wait, though it took way more out of me than I expected."
+    },
+    {
+      "line": 2,
+      "en": "I mean, Rui tried to mix gummies into every dish with a completely straight face. She said it'd brighten up the colors, so I told her mixed vegetables would work just fine, right? \"Then let's meet in the middle and use vegetable-flavored gummies.\""
+    },
+    {
+      "line": 3,
+      "en": "She wouldn't back down from that, so after talking it over, we ended up finely chopping the gummies and mixing them into the potato salad."
+    },
+    {
+      "line": 4,
+      "en": "I managed to balance the flavor somehow, though. Honestly, who did she get that stubbornness from?"
+    },
+    {
+      "line": 5,
+      "en": "Wait, Rui! Don't take the lid off yet! You don't need to add gummies to that either!"
+    },
+    {
+      "line": 6,
+      "en": "I have to hang up for now. Good work today."
+    }
+  ]
+}

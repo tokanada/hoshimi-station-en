@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-hbd-smr-25-0505",
+  "character_id": "char-smr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:16:59+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello! Thank you so much for a wonderful day today!"
+    },
+    {
+      "line": 2,
+      "en": "The present was wonderful, of course, and getting to eat lots of oshiruko together made me so happy!"
+    },
+    {
+      "line": 3,
+      "en": "When I'm with you, Manager, it really feels like being with my real onii-chan, and it's so comforting!"
+    },
+    {
+      "line": 4,
+      "en": "Oh, I just thought of something! If I hung out with both my Yamagata onii-chan and my Tokyo onii-chan, wouldn't it be way too comforting to handle?!"
+    },
+    {
+      "line": 5,
+      "en": "If we ever get the chance, could we try doing that?"
+    },
+    {
+      "line": 6,
+      "en": "Okay! I'm so happy! I'll let my Yamagata onii-chan know too! Bye for now!"
+    }
+  ]
+}

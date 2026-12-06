@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-kor-004-003",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:18+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, good work today. About that manga I borrowed, should I leave it on your desk?"
+    },
+    {
+      "line": 2,
+      "en": "Yes, understood."
+    },
+    {
+      "line": 3,
+      "en": "Oh, no need for the rest. I'll buy it myself."
+    },
+    {
+      "line": 4,
+      "en": "Just what do you take me for? I'm willing to pay for the things I like."
+    },
+    {
+      "line": 5,
+      "en": "Oh, I know. If you're going to insist, why don't you let me design the costumes?"
+    },
+    {
+      "line": 6,
+      "en": "The clothing designs in that manga are great, and if we count it as reference material for making costumes, I might be able to expense it."
+    },
+    {
+      "line": 7,
+      "en": "And since it's outside my contract, I'll bill you separately for the design fee too..."
+    },
+    {
+      "line": 8,
+      "en": "Yes, quite rational of me. Well then, I'll be waiting for a favorable reply. Goodbye."
+    }
+  ]
+}

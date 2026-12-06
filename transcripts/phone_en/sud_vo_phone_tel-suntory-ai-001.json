@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-suntory-ai-22-0801",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:27:32+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, thank you for your hard work today. I just happened to hear something--is it true that you're working out, Manager?"
+    },
+    {
+      "line": 2,
+      "en": "Hm? You're not working out?"
+    },
+    {
+      "line": 3,
+      "en": "Ah, Kokoro tricked me again."
+    },
+    {
+      "line": 4,
+      "en": "She told me that since you started working out to get buff, Manager,"
+    },
+    {
+      "line": 5,
+      "en": "you were going to put a vending machine stocked only with protein and soy milk at Hoshimi Pro."
+    },
+    {
+      "line": 6,
+      "en": "I got my hopes up for nothing."
+    },
+    {
+      "line": 7,
+      "en": "Oh, but maybe this really is a good chance for you to start working out."
+    },
+    {
+      "line": 8,
+      "en": "You know, like turning a lie into the truth."
+    },
+    {
+      "line": 9,
+      "en": "I'll help out too, so"
+    },
+    {
+      "line": 10,
+      "en": "let's surprise Kokoro with some nice bulk!"
+    },
+    {
+      "line": 11,
+      "en": "Then I'll give you my recommended protein as a gift right away."
+    },
+    {
+      "line": 12,
+      "en": "Goodbye for now."
+    }
+  ]
+}

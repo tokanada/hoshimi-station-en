@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-message-story-mei-000-001",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:48+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo! Ehehe, sorry for calling all of a sudden."
+    },
+    {
+      "line": 2,
+      "en": "Yesterday, Mana-chan showed up in my dream."
+    },
+    {
+      "line": 3,
+      "en": "We played games together and went to see a movie just like before, and it was so much fun!"
+    },
+    {
+      "line": 4,
+      "en": "And then, I started wondering what Mana-chan would say if she saw my dream now, and just as I went to ask her, I woke up!"
+    },
+    {
+      "line": 5,
+      "en": "What do you think, Manager?"
+    },
+    {
+      "line": 6,
+      "en": "Are you jealous Mana-chan showed up in my dream?"
+    },
+    {
+      "line": 7,
+      "en": "If Mana-chan shows up in your dream,"
+    },
+    {
+      "line": 8,
+      "en": "ask her what she thinks of me, okay?"
+    },
+    {
+      "line": 9,
+      "en": "Bye-bye!"
+    }
+  ]
+}

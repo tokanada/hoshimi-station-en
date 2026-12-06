@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-ktn-002-002",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:44+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Um, about what we talked about the other day--bringing everyone together as the leader."
+    },
+    {
+      "line": 2,
+      "en": "The more I try to be mindful of it, the more I end up reprimanding Suzu and Mei."
+    },
+    {
+      "line": 3,
+      "en": "A-And finally, Suzu blew up and said, \"Are you some kind of nagging old lady?!\""
+    },
+    {
+      "line": 4,
+      "en": "Suzu... Honestly, it's backfiring on me and I don't know what to do. I just wanted to tell you that."
+    },
+    {
+      "line": 5,
+      "en": "Please let me ask for your advice again later."
+    },
+    {
+      "line": 6,
+      "en": "Goodbye."
+    }
+  ]
+}

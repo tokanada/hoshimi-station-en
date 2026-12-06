@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-mei-05-wdnc-00",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:58:57+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager?"
+    },
+    {
+      "line": 2,
+      "en": "That was super thrilling and fun the other day!"
+    },
+    {
+      "line": 3,
+      "en": "It sounds like the regulars at Shikatoge Castle really loved it too,"
+    },
+    {
+      "line": 4,
+      "en": "and apparently there's even a fan club now for the stray idols Mei-Mei, Rei-Rei, and Ao-Ao!"
+    },
+    {
+      "line": 5,
+      "en": "Rei-Rei and Ao-Ao still haven't decided what they're gonna do, though,"
+    },
+    {
+      "line": 6,
+      "en": "but since you gave me permission, Manager, maybe I'll show up as Mei-Mei every now and then from here on out!"
+    },
+    {
+      "line": 7,
+      "en": "Sounds like you'd rather forget about it, Manager, but Makibushibal was seriously popular too!"
+    },
+    {
+      "line": 8,
+      "en": "It'd be such a waste if it was only for one night! Let's form a unit and battle together sometime!"
+    },
+    {
+      "line": 9,
+      "en": "Ahaha, it's a promise! Well then, see ya later!"
+    }
+  ]
+}

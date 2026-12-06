@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-card-rei-05-trbl-00",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:01:49+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Excuse me for calling so suddenly. Actually, I wanted to apologize for the other day."
+    },
+    {
+      "line": 2,
+      "en": "Yes, that's right. It's regarding the towel."
+    },
+    {
+      "line": 3,
+      "en": "I've calmed down since then, and I realized it isn't possible to tie me up like a ribbon with a towel."
+    },
+    {
+      "line": 4,
+      "en": "I got flustered without thinking back then, and I'm truly sorry. I intend to train my mind first so that I won't lose to my own imagination."
+    },
+    {
+      "line": 5,
+      "en": "Not to dwell on it too much... Thank you very much."
+    },
+    {
+      "line": 6,
+      "en": "Still, please let me do my best. After all, Yui entrusted me with the role of a public morals committee member."
+    },
+    {
+      "line": 7,
+      "en": "Down with indecency! Now then, excuse me."
+    }
+  ]
+}

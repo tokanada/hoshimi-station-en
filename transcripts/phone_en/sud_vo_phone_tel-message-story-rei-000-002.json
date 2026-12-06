@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-message-story-rei-000-002",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:23:23+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Um, I was messaging with my mother earlier, and, well, I heard about my father."
+    },
+    {
+      "line": 2,
+      "en": "To put it briefly, \"How long are you going to keep doing something as pointless as dancing?"
+    },
+    {
+      "line": 3,
+      "en": "If you don't study properly and get into a good university, you'll be left behind,\" or something along those lines."
+    },
+    {
+      "line": 4,
+      "en": "Everyone else's parents are much more understanding and supportive, aren't they?"
+    },
+    {
+      "line": 5,
+      "en": "To be honest, I'm envious."
+    },
+    {
+      "line": 6,
+      "en": "I'm sorry, I just felt like telling someone."
+    },
+    {
+      "line": 7,
+      "en": "It's difficult to bring up personal issues like this with the other members, too."
+    },
+    {
+      "line": 8,
+      "en": "I would be grateful if we could talk it over when you have some time."
+    },
+    {
+      "line": 9,
+      "en": "Well then, I'll see you at the office."
+    }
+  ]
+}

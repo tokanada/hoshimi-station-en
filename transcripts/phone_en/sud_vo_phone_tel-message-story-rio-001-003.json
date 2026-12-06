@@ -1,0 +1,28 @@
+{
+  "telephone_id": "tel-message-story-rio-001-003",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:23:53+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. I read the web magazine that published the interview."
+    },
+    {
+      "line": 2,
+      "en": "I was concerned about how they'd write it, but it looks like they were careful not to play up the domestic angle too much and kept my image from being tarnished."
+    },
+    {
+      "line": 3,
+      "en": "For now, it looks like the tabloids won't be coming around, so I suppose that's a relief."
+    },
+    {
+      "line": 4,
+      "en": "I have the reporter's skill to thank for that."
+    },
+    {
+      "line": 5,
+      "en": "Bye."
+    }
+  ]
+}

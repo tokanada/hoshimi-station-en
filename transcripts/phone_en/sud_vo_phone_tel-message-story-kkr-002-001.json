@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-message-story-kkr-002-001",
+  "character_id": "char-kkr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:20:38+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello?"
+    },
+    {
+      "line": 2,
+      "en": "Ta-da!"
+    },
+    {
+      "line": 3,
+      "en": "Actually, I came up with a brand-new pose!"
+    },
+    {
+      "line": 4,
+      "en": "It's a super cute pose that mixes in a bit of what's trendy, too, but"
+    },
+    {
+      "line": 5,
+      "en": "everyone in LizNoir refuses to do it!"
+    },
+    {
+      "line": 6,
+      "en": "But somehow I'll trap... no, not that,"
+    },
+    {
+      "line": 7,
+      "en": "cook up a scheme... not that either,"
+    },
+    {
+      "line": 8,
+      "en": "I'll beg them and definitely get them to show it off, so"
+    },
+    {
+      "line": 9,
+      "en": "look forward to it, okay!"
+    },
+    {
+      "line": 10,
+      "en": "Well then!"
+    }
+  ]
+}

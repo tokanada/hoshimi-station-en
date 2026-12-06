@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-message-story-mna-003-004",
+  "character_id": "char-mna",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:23:05+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, hello? I just had to call and tell you! Wanna know what a fan said to me? They told me that looking at my smile makes them feel happy."
+    },
+    {
+      "line": 2,
+      "en": "Mmm, that makes me so happy! Smiles really are wonderful, aren't they? I just came up with another goal."
+    },
+    {
+      "line": 3,
+      "en": "As an idol, I'll make everyone smile,"
+    },
+    {
+      "line": 4,
+      "en": "and make my eyes"
+    },
+    {
+      "line": 5,
+      "en": "the eyes that have reflected the most smiles in the world."
+    },
+    {
+      "line": 6,
+      "en": "What do you think of that?"
+    },
+    {
+      "line": 7,
+      "en": "Pretty good goal, right?"
+    },
+    {
+      "line": 8,
+      "en": "Anyway, that's the plan, so"
+    },
+    {
+      "line": 9,
+      "en": "make sure you don't forget either."
+    },
+    {
+      "line": 10,
+      "en": "See you later!"
+    }
+  ]
+}

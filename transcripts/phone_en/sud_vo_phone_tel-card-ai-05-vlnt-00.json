@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-card-ai-05-vlnt-00",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:50:13+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? I'm sorry for calling so suddenly."
+    },
+    {
+      "line": 2,
+      "en": "Um, you see, what I wanted to ask about is Kokoro."
+    },
+    {
+      "line": 3,
+      "en": "Ever since that Valentine's incident, she's been acting strange again."
+    },
+    {
+      "line": 4,
+      "en": "It's like she's gotten strangely nice, or something..."
+    },
+    {
+      "line": 5,
+      "en": "Even just now, she headed out saying, \"I'll grab you a drink while I'm out, Ai-chan.\""
+    },
+    {
+      "line": 6,
+      "en": "She's started blurting out things Kokoro never would have said before."
+    },
+    {
+      "line": 7,
+      "en": "It's not a bad thing, of course, but it's just kind of eerie..."
+    },
+    {
+      "line": 8,
+      "en": "It makes me wonder if she's using this as a chance to plot something outrageous."
+    },
+    {
+      "line": 9,
+      "en": "Huh? You think Kokoro's just matured a little?"
+    },
+    {
+      "line": 10,
+      "en": "No way, there's no chance of that!"
+    },
+    {
+      "line": 11,
+      "en": "I mean, this is Kokoro we're talking about! If it were true, I'd be really happy, though."
+    },
+    {
+      "line": 12,
+      "en": "Oh, she's back. I'll call you again with an update later, okay?"
+    },
+    {
+      "line": 13,
+      "en": "Goodbye for now."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "telephone_id": "tel-message-story-rui-003-002",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:24:23+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Um, apparently I suddenly slipped into Sleeping Beauty mode again, and Yu stayed with me the whole time."
+    },
+    {
+      "line": 2,
+      "en": "Yu laughed and forgave me, saying \"It's fine just like that,\" and smiled, saying \"It's a perk of the job.\" It pains me to think she's probably just saying that to spare my feelings, so I may need to take some serious measures."
+    },
+    {
+      "line": 3,
+      "en": "I'll give it some serious thought on my end."
+    },
+    {
+      "line": 4,
+      "en": "Well then."
+    }
+  ]
+}

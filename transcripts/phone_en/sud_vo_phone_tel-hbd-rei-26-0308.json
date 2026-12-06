@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-hbd-rei-26-0308",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:15:15+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, excuse me for calling so suddenly. It's nothing urgent, but... thank you for celebrating my birthday today. I was very happy with the present."
+    },
+    {
+      "line": 2,
+      "en": "You're asking why I'm being so formal?"
+    },
+    {
+      "line": 3,
+      "en": "Nothing in particular. I just felt like I'd forgotten to tell you."
+    },
+    {
+      "line": 4,
+      "en": "Besides, weren't you the one who said what kind of person I am, Manager? So I thought I'd try speaking honestly and directly."
+    },
+    {
+      "line": 5,
+      "en": "Hey, you don't have to be so surprised. Even I'm a little surprised at myself, you know."
+    },
+    {
+      "line": 6,
+      "en": "Still, being able to show this side of myself might be a sign of growth, I suppose."
+    },
+    {
+      "line": 7,
+      "en": "Well, I'll continue to speak my mind clearly from now on, so I'm counting on you, okay?"
+    },
+    {
+      "line": 8,
+      "en": "Well then."
+    }
+  ]
+}

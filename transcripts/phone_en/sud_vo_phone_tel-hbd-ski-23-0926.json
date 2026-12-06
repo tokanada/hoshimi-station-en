@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-hbd-ski-23-0926",
+  "character_id": "char-ski",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:16:09+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Good work today, Manager. Thank you again for the birthday present."
+    },
+    {
+      "line": 2,
+      "en": "Also, I apologize for losing my composure right before the live show."
+    },
+    {
+      "line": 3,
+      "en": "It was something I really wanted, so I couldn't help getting carried away."
+    },
+    {
+      "line": 4,
+      "en": "Maybe because people see me as serious, I usually get books or stationery, so it felt refreshing in that way too."
+    },
+    {
+      "line": 5,
+      "en": "You even keep track of my specific preferences, don't you, Manager?"
+    },
+    {
+      "line": 6,
+      "en": "It's a little embarrassing that you know me that well, but it made me happy."
+    },
+    {
+      "line": 7,
+      "en": "If you don't mind, please tell me what you like sometime too, Manager."
+    },
+    {
+      "line": 8,
+      "en": "Yes. I need to know so I can return the favor. Sorry for taking up so much of your time. Well then, goodbye."
+    }
+  ]
+}

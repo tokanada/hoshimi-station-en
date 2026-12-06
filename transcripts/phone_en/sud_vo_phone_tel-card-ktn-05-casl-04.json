@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-card-ktn-05-casl-04",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:56:52+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Actually, there's something I wanted to discuss with you."
+    },
+    {
+      "line": 2,
+      "en": "Our old office back in Hoshimi City is still looking for a tenant, right?"
+    },
+    {
+      "line": 3,
+      "en": "I've been talking about this with everyone in Tsukisto for a while now, and"
+    },
+    {
+      "line": 4,
+      "en": "do you think we could create a place where we can preserve memories of my onee-chan?"
+    },
+    {
+      "line": 5,
+      "en": "Since fans of Hoshimi Pro. thankfully visit Hoshimi City so often,"
+    },
+    {
+      "line": 6,
+      "en": "if they could connect with our old office and my onee-chan while visiting the landmarks,"
+    },
+    {
+      "line": 7,
+      "en": "I think that would make both us and the fans really happy."
+    },
+    {
+      "line": 8,
+      "en": "I know things like expenses would be difficult, but"
+    },
+    {
+      "line": 9,
+      "en": "Saki came up with the idea of compiling my onee-chan's and our journey so far"
+    },
+    {
+      "line": 10,
+      "en": "into a memorial book to sell."
+    },
+    {
+      "line": 11,
+      "en": "Please consider it."
+    },
+    {
+      "line": 12,
+      "en": "Goodbye."
+    }
+  ]
+}

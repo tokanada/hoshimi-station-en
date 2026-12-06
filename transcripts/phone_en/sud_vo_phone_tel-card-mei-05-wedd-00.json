@@ -1,0 +1,64 @@
+{
+  "telephone_id": "tel-card-mei-05-wedd-00",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:58:58+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Manager?"
+    },
+    {
+      "line": 2,
+      "en": "I was looking at some photos of myself, and"
+    },
+    {
+      "line": 3,
+      "en": "I've taken a bunch with everyone at Hoshimi Pro., too, but"
+    },
+    {
+      "line": 4,
+      "en": "the one in the most photos with me was you, Manager!"
+    },
+    {
+      "line": 5,
+      "en": "There are some photos I really love, so"
+    },
+    {
+      "line": 6,
+      "en": "can I send them to my mom and dad?"
+    },
+    {
+      "line": 7,
+      "en": "By the way, I'd like to hear what kind of photos you're planning to send."
+    },
+    {
+      "line": 8,
+      "en": "Let's see~ There's the one I took with you while you were nodding off on the train, right?"
+    },
+    {
+      "line": 9,
+      "en": "And then there's the one where I rested my head on your shoulder, right?"
+    },
+    {
+      "line": 10,
+      "en": "And also~"
+    },
+    {
+      "line": 11,
+      "en": "Huh? Let you check all of them before I send them?"
+    },
+    {
+      "line": 12,
+      "en": "Aw, you don't have to be shy~ !"
+    },
+    {
+      "line": 13,
+      "en": "Ahaha, don't get mad! I'll make sure to send them!"
+    },
+    {
+      "line": 14,
+      "en": "I'll pick out the photos where your expression is super cute, Manager, so look forward to it!"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "telephone_id": "tel-card-szk-05-goch-00",
+  "character_id": "char-szk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:09:31+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Good work today."
+    },
+    {
+      "line": 2,
+      "en": "I sent Cocoa-chan and the others the recording of your singing, Manager,"
+    },
+    {
+      "line": 3,
+      "en": "and a requested setlist came back."
+    },
+    {
+      "line": 4,
+      "en": "They said they want you to sing it."
+    },
+    {
+      "line": 5,
+      "en": "But I can't accept something like this on my own, so I wanted to ask you."
+    },
+    {
+      "line": 6,
+      "en": "Is it a no, after all?"
+    },
+    {
+      "line": 7,
+      "en": "They said they wanted to use it as in-store BGM at Rabbit House."
+    },
+    {
+      "line": 8,
+      "en": "Even more of a no?"
+    },
+    {
+      "line": 9,
+      "en": "I see."
+    },
+    {
+      "line": 10,
+      "en": "Then I'll make sure to turn them down properly."
+    },
+    {
+      "line": 11,
+      "en": "Manager's idol debut is postponed."
+    },
+    {
+      "line": 12,
+      "en": "When you do debut, do it somewhere I can observe you."
+    },
+    {
+      "line": 13,
+      "en": "After all, I want to be your number one fan."
+    },
+    {
+      "line": 14,
+      "en": "Well then, see you later."
+    }
+  ]
+}

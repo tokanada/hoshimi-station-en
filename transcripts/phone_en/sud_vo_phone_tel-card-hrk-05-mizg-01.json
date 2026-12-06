@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-card-hrk-05-mizg-01",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:53:12+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, hello? Listen, I've been thinking since we got back from Okinawa, and I realized I want to support you too."
+    },
+    {
+      "line": 2,
+      "en": "Remember how you said I'm everyone's onee-san? So I thought I could put that to good use, or rather, maybe you need someone you can lean on too."
+    },
+    {
+      "line": 3,
+      "en": "So whenever things get tough, don't hold back, okay?"
+    },
+    {
+      "line": 4,
+      "en": "You can dive right into Haruko-san's arms anytime."
+    },
+    {
+      "line": 5,
+      "en": "Okay."
+    },
+    {
+      "line": 6,
+      "en": "Talk to you later, then."
+    }
+  ]
+}

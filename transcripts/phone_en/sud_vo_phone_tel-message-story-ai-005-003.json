@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-ai-005-003",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:18:47+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, thank you for your hard work! No, I-I'm okay! I-It's nothing!"
+    },
+    {
+      "line": 2,
+      "en": "I was thinking of inviting you somewhere today, Manager."
+    },
+    {
+      "line": 3,
+      "en": "Actually, someone told me about a place that serves delicious cake the other day."
+    },
+    {
+      "line": 4,
+      "en": "So, sometime soon, w-would you like to go with me?"
+    },
+    {
+      "line": 5,
+      "en": "No, I haven't been there before either."
+    },
+    {
+      "line": 6,
+      "en": "I just thought I'd like my first time to be with you, Manager..."
+    },
+    {
+      "line": 7,
+      "en": "No, I can't, I can't! I'm too embarrassed to say something like that!"
+    },
+    {
+      "line": 8,
+      "en": "I'm sorry! I'll send you the details in a message! Excuse me!"
+    }
+  ]
+}

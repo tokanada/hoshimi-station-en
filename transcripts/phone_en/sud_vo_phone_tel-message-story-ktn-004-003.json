@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-ktn-004-003",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:51+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, Manager, thank you for your hard work. Sorry, I ended up calling you just from how things went."
+    },
+    {
+      "line": 2,
+      "en": "Oh, thanks, Sakura. Ah, no, Sakura just served me some salad. She's beaming right in front of me."
+    },
+    {
+      "line": 3,
+      "en": "About what it means to be a leader? I was thinking of asking her about that next."
+    },
+    {
+      "line": 4,
+      "en": "Eh, w-wait, Sakura, y-you're too close!"
+    },
+    {
+      "line": 5,
+      "en": "\"What are we talking about?\"..."
+    },
+    {
+      "line": 6,
+      "en": "I-I'll tell you later, Sakura, so don't try to listen in!"
+    },
+    {
+      "line": 7,
+      "en": "Um, s-sorry about that."
+    },
+    {
+      "line": 8,
+      "en": "Well then, until next time."
+    }
+  ]
+}

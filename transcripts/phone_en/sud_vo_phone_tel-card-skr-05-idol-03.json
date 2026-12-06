@@ -1,0 +1,64 @@
+{
+  "telephone_id": "tel-card-skr-05-idol-03",
+  "character_id": "char-skr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:05:56+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello! I had something I absolutely had to tell you, Manager, so I gave you a call!"
+    },
+    {
+      "line": 2,
+      "en": "\"What is it?\""
+    },
+    {
+      "line": 3,
+      "en": "Ahem! Listen and be amazed!"
+    },
+    {
+      "line": 4,
+      "en": "Actually, the MV we released the other day is already having an effect!"
+    },
+    {
+      "line": 5,
+      "en": "Um, well, first a friend from school who watched it told the tonkatsu restaurant in Hoshimi,"
+    },
+    {
+      "line": 6,
+      "en": "and that tonkatsu restaurant told the manager of the karaoke place,"
+    },
+    {
+      "line": 7,
+      "en": "and while they were playing the MV at the karaoke place,"
+    },
+    {
+      "line": 8,
+      "en": "a fisherman from Hoshimi Fishing Port who saw it..."
+    },
+    {
+      "line": 9,
+      "en": "Wait, or was it the school principal?"
+    },
+    {
+      "line": 10,
+      "en": "Anyway, it sounds like they're all coming to our next live show!"
+    },
+    {
+      "line": 11,
+      "en": "Little by little, the pieces are connecting!"
+    },
+    {
+      "line": 12,
+      "en": "I'm just so, so happy!"
+    },
+    {
+      "line": 13,
+      "en": "I'll keep on connecting even more pieces just like this!"
+    },
+    {
+      "line": 14,
+      "en": "Well then, see you at the office!"
+    }
+  ]
+}

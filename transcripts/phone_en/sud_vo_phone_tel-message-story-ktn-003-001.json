@@ -1,0 +1,16 @@
+{
+  "telephone_id": "tel-message-story-ktn-003-001",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:27+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, my exams are coming up, so I was studying even in the waiting room, and a staff member said to me, \"It's admirable how you study everywhere--you must be good at schoolwork too!\" And before I knew it, I went, \"Well, this much is nothing,\" and acted like some super capable girl."
+    },
+    {
+      "line": 2,
+      "en": "Huh? Do you think it'll be okay? The entertainment industry is really sensitive about things like falsifying academic records, so I'm starting to get worried. I'll contact you again."
+    }
+  ]
+}

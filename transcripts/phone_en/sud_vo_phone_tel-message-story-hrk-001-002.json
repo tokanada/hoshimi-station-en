@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-message-story-hrk-001-002",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:20:10+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, you see..."
+    },
+    {
+      "line": 2,
+      "en": "About how I've been feeling a bit jealous of Mana-chan and Sakura-chan..."
+    },
+    {
+      "line": 3,
+      "en": "I actually let it slip to Sakura-chan during a lesson, and she started tiptoeing around me. I made a younger girl worry about me~"
+    },
+    {
+      "line": 4,
+      "en": "I-It's so embarrassing~"
+    },
+    {
+      "line": 5,
+      "en": "Being in such a sorry state, can I really keep being everyone's onee-san..."
+    },
+    {
+      "line": 6,
+      "en": "I-I'm starting to worry..."
+    },
+    {
+      "line": 7,
+      "en": "I just wanted to tell you that. See you at the office!"
+    }
+  ]
+}

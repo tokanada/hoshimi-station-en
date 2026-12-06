@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-kan-05-fest-02",
+  "character_id": "char-kan",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:54:19+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, Manager? You have work in Shibuya today, right? That streamer who's trending right now should have limited merch at their pop-up store, so go buy it for me~"
+    },
+    {
+      "line": 2,
+      "en": "Hm? \"You found your dad, so you're still doing social media?\" Well, sure, maybe I don't need to stand out anymore, though."
+    },
+    {
+      "line": 3,
+      "en": "There are still sooo many fans who enjoy checking out kana's socials,"
+    },
+    {
+      "line": 4,
+      "en": "and it'd leave a bad taste to just ditch them and stop posting out of nowhere."
+    },
+    {
+      "line": 5,
+      "en": "I'm planning to keep it up a little while longer."
+    },
+    {
+      "line": 6,
+      "en": "\"You really care about your fans,\" huh?"
+    },
+    {
+      "line": 7,
+      "en": "Well, obviously. They're waaaay more important than fran, miho, or especially you."
+    },
+    {
+      "line": 8,
+      "en": "So hurry up and go buy it."
+    },
+    {
+      "line": 9,
+      "en": "I won't accept \"It was sold out\" as an excuse."
+    }
+  ]
+}

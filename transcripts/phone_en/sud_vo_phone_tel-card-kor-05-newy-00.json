@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-kor-05-newy-00",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:56:47+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello?"
+    },
+    {
+      "line": 2,
+      "en": "Hey, did you see the view count on that video?"
+    },
+    {
+      "line": 3,
+      "en": "Judging from the comments and social media reactions, it looks like it racked up those views thanks to me."
+    },
+    {
+      "line": 4,
+      "en": "Thanks to that, the promotional effect was spot-on, and best of all, the ad revenue is rolling right in."
+    },
+    {
+      "line": 5,
+      "en": "Heh, those sore losers are still howling and mocking me like crazy, though it doesn't faze me one bit anymore."
+    },
+    {
+      "line": 6,
+      "en": "Even though it's their own fault for taking the easy way out with safe content."
+    },
+    {
+      "line": 7,
+      "en": "Heh, serves them right. That said, there were a few comments here and there worrying about me, though."
+    },
+    {
+      "line": 8,
+      "en": "Well, I'll just count all of that as a win for me."
+    },
+    {
+      "line": 9,
+      "en": "At this rate, I'd love to shoot another fun video next time. When we do, I'll be counting on your cooperation."
+    },
+    {
+      "line": 10,
+      "en": "Now if you'll excuse me."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-hbd-rio-22-0828",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:15:16+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. It's about that matter. Don't you dare say you forgot. You might think a surprise present was enough to smooth things over, but I'm not letting you off that easily."
+    },
+    {
+      "line": 2,
+      "en": "Dozing off during a broadcast is disgraceful behavior for LizNoir's manager. Besides, you're now the Chief Mana..."
+    },
+    {
+      "line": 3,
+      "en": "Huh? You were picking out a present with Hashimoto-san late the night before, and you just...?"
+    },
+    {
+      "line": 4,
+      "en": "Ugh, ah, seriously, what's with that! That's unfair! That's underhanded! Pulling something like that again so I can't stay mad at you!"
+    },
+    {
+      "line": 5,
+      "en": "And now you're even bringing Satomi-san into this! If you say something like that, I have no choice but to forget about it!"
+    },
+    {
+      "line": 6,
+      "en": "That's enough! Just be more careful next time! Bye!"
+    }
+  ]
+}

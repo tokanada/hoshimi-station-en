@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-message-story-yu-000-002",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:26:44+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? So, about my day off... Some fans called out to me, and I was signing autographs and all."
+    },
+    {
+      "line": 2,
+      "en": "Yeah, and they kept following me around for a while after that. Even when I told them, \"I'm off duty today~\" it didn't work at all."
+    },
+    {
+      "line": 3,
+      "en": "Hmm, I was planning to buy a limited-edition item at a shop I wanted to visit today, too, but since it's a hobby I don't even have on my profile, I figured it might not be a good look and passed on it."
+    },
+    {
+      "line": 4,
+      "en": "Huh? You want to know what I was planning to buy?"
+    },
+    {
+      "line": 5,
+      "en": "Pfft, come on, that's a secret."
+    },
+    {
+      "line": 6,
+      "en": "Still, this makes me pretty sad, you know."
+    },
+    {
+      "line": 7,
+      "en": "I called the shop just now, and it was already sold out."
+    },
+    {
+      "line": 8,
+      "en": "It's pretty suffocating when I can't even buy what I want without worrying."
+    },
+    {
+      "line": 9,
+      "en": "Oh, that's no good. There's no point complaining to you about this, Manager."
+    },
+    {
+      "line": 10,
+      "en": "I'm sorry. Anyway, talk to you later."
+    }
+  ]
+}

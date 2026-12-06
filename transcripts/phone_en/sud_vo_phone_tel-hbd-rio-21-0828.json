@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-hbd-rio-21-0828",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:15:12+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? About the sweets you gave me for my birthday--imagine my surprise when I opened them. I know every single item that shop sells, yet there was a waffle in there I didn't recognize. Don't tell me this is a new item?"
+    },
+    {
+      "line": 2,
+      "en": "I knew it. Putting out a new item without clearing it with me first is simply unforgivable."
+    },
+    {
+      "line": 3,
+      "en": "Well, never mind that. As for the taste, it lived up to expectations--no, it went even beyond them. I'm thoroughly satisfied."
+    },
+    {
+      "line": 4,
+      "en": "Choosing the new item over their regular lineup... You're pretty good, aren't you."
+    },
+    {
+      "line": 5,
+      "en": "Maybe you're more of the adventurous type than you look."
+    },
+    {
+      "line": 6,
+      "en": "I'd love to have you bring those as a treat again sometime."
+    },
+    {
+      "line": 7,
+      "en": "I just had to call and tell you that. Bye now."
+    }
+  ]
+}

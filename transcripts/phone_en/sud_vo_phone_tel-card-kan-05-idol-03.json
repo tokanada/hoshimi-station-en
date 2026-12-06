@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-kan-05-idol-03",
+  "character_id": "char-kan",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:54:26+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hey, Manager. Are you serious about another magazine offer? Tell me that stuff sooner. I've got plenty of prep to do on my end, you know."
+    },
+    {
+      "line": 2,
+      "en": "I mean, last time was a level of quality fran and miho could never pull off, so it just proves kana's charm got through to people outside the fanbase, right~?"
+    },
+    {
+      "line": 3,
+      "en": "What? The new offer is for all of IIIX?!"
+    },
+    {
+      "line": 4,
+      "en": "Whaaat?! Stuck with them outside of live shows? Such a buzzkill. Whatever, can't be helped. I'll take it."
+    },
+    {
+      "line": 5,
+      "en": "Man, not being able to pick my own jobs sucks, so I need to climb the rankings quick and get back into the Big Four."
+    },
+    {
+      "line": 6,
+      "en": "Actually, come to think of it, isn't all of this your fault for not landing any huge jobs, Manager?"
+    },
+    {
+      "line": 7,
+      "en": "It's tough? Finding a way to make it happen is your job, isn't it?"
+    },
+    {
+      "line": 8,
+      "en": "If you get it, then hurry up and start pitching! I'll be waiting for some good offers."
+    }
+  ]
+}

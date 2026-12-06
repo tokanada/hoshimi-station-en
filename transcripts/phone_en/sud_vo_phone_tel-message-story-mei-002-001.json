@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-message-story-mei-002-001",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:53+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hey hey, listen! Actually, I'm having a bit of trouble in lessons,"
+    },
+    {
+      "line": 2,
+      "en": "every time I try putting my own spin on the dance or vocals, our teacher, Kotono-chan, and Saki-chan get mad at me."
+    },
+    {
+      "line": 3,
+      "en": "How mad are they? Like, seriously, they've practically got horns sprouting out of their heads!"
+    },
+    {
+      "line": 4,
+      "en": "Even though I'm totally making it better, getting yelled at like that..."
+    },
+    {
+      "line": 5,
+      "en": "It's so unfaiiiir!"
+    },
+    {
+      "line": 6,
+      "en": "Help me out here, Manager!"
+    },
+    {
+      "line": 7,
+      "en": "Well then, think something up for me, okay?"
+    }
+  ]
+}

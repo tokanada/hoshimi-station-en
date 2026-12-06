@@ -1,0 +1,68 @@
+{
+  "telephone_id": "tel-message-story-mhk-003-003",
+  "character_id": "char-mhk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:22:24+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, excuse me. I'm just about to leave, but I can't find my contacts, so I might cut it close for call time. I thought I should let you know."
+    },
+    {
+      "line": 2,
+      "en": "Ah, Hashimoto-san is in charge today? Then could you pass that along?"
+    },
+    {
+      "line": 3,
+      "en": "No, don't worry about me. I have glasses, and I dropped them inside the house anyway."
+    },
+    {
+      "line": 4,
+      "en": "Er, well, yes."
+    },
+    {
+      "line": 5,
+      "en": "Right now, I'm looking for the glasses I need to find them, though."
+    },
+    {
+      "line": 6,
+      "en": "I'm telling you, it's not a problem."
+    },
+    {
+      "line": 7,
+      "en": "I had them on just a moment ago..."
+    },
+    {
+      "line": 8,
+      "en": "Oh, I-I'm fine."
+    },
+    {
+      "line": 9,
+      "en": "I just bumped into the desk, that's all."
+    },
+    {
+      "line": 10,
+      "en": "I'm sure they were right on here..."
+    },
+    {
+      "line": 11,
+      "en": "I-I told you, I'm fine."
+    },
+    {
+      "line": 12,
+      "en": "By call time, I'll..."
+    },
+    {
+      "line": 13,
+      "en": "Wait, it's that late already?"
+    },
+    {
+      "line": 14,
+      "en": "Understood. So Hashimoto-san is coming over, then."
+    },
+    {
+      "line": 15,
+      "en": "Just this once, I'd appreciate it. Goodbye, then."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "telephone_id": "tel-message-story-ai-004-003",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:18:36+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, thank you for your hard work. About my height, when I stood next to Chisa-san, I really was so much bigger than her."
+    },
+    {
+      "line": 2,
+      "en": "But Chisa-san looked up at me with sparkling eyes and said, \"It must be nice being so big,\" and when I gave her a ride on my shoulders, she was really happy."
+    },
+    {
+      "line": 3,
+      "en": "I've always wished I were smaller, so it turns out there are people out there who actually want to be bigger."
+    },
+    {
+      "line": 4,
+      "en": "Since she went out of her way to tell me \"it must be nice,\" I started thinking maybe I could have a little more confidence... Well, that might be presumptuous of me to say, but that's how I feel. I'm sorry for rambling on for so long. Goodbye!"
+    }
+  ]
+}

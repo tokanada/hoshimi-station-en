@@ -1,0 +1,72 @@
+{
+  "telephone_id": "tel-suntory-aoi-22-0801",
+  "character_id": "char-aoi",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:27:42+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, it's me, it's me. Rio Kanzaki."
+    },
+    {
+      "line": 2,
+      "en": "Say something. I'm kidding."
+    },
+    {
+      "line": 3,
+      "en": "Are you so tired you can't even call me out on that?"
+    },
+    {
+      "line": 4,
+      "en": "This is worse than I thought."
+    },
+    {
+      "line": 5,
+      "en": "Sorry, sorry. After rehearsal earlier, you looked like you had something heavy on your mind."
+    },
+    {
+      "line": 6,
+      "en": "I was thinking of bringing you a juice or something."
+    },
+    {
+      "line": 7,
+      "en": "Huh, you just bought one?"
+    },
+    {
+      "line": 8,
+      "en": "Wouldn't it be cooler not to mention that?"
+    },
+    {
+      "line": 9,
+      "en": "Don't apologize, you didn't do anything wrong."
+    },
+    {
+      "line": 10,
+      "en": "Still, let's see..."
+    },
+    {
+      "line": 11,
+      "en": "Then I'll take this juice for myself, so..."
+    },
+    {
+      "line": 12,
+      "en": "can we drink together?"
+    },
+    {
+      "line": 13,
+      "en": "I'll come to you. Tell me where you are."
+    },
+    {
+      "line": 14,
+      "en": "Yeah, got it."
+    },
+    {
+      "line": 15,
+      "en": "I'm heading over now."
+    },
+    {
+      "line": 16,
+      "en": "See you."
+    }
+  ]
+}

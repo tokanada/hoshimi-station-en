@@ -1,0 +1,16 @@
+{
+  "telephone_id": "tel-message-story-ai-001-001",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:18:18+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? This is a big problem! Lately I'd been thinking I might be getting a little, um, muscular, and at the fan event the other day, someone finally told me, \"You look strong.\" What should I do?"
+    },
+    {
+      "line": 2,
+      "en": "Please let me ask your advice on whether I should slim down, or just go ahead and aim to become a female martial artist like this. Talk to you soon."
+    }
+  ]
+}

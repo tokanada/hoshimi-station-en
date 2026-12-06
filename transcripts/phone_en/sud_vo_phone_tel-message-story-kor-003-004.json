@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-message-story-kor-003-004",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:05+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. About that stock that crashed and burned--it turns out Hashimoto-san bought it too. She barely put any money into it, though, so her losses were only around 900 yen."
+    },
+    {
+      "line": 2,
+      "en": "Yes, I was surprised. Apparently she only bought it because I recommended it, and she says she has no intention of selling."
+    },
+    {
+      "line": 3,
+      "en": "It seems she's the type who wants whatever celebrities recommend, or matching items with them. That's really not how stocks work, though."
+    },
+    {
+      "line": 4,
+      "en": "Well, I'm just glad she didn't take a huge loss. Even I wouldn't sleep well over something like that."
+    },
+    {
+      "line": 5,
+      "en": "Huh?"
+    },
+    {
+      "line": 6,
+      "en": "Of course I'll keep recommending them to you, Manager."
+    },
+    {
+      "line": 7,
+      "en": "After all, you actually know how to take a joke."
+    },
+    {
+      "line": 8,
+      "en": "I'll let you know whenever I find another promising stock."
+    },
+    {
+      "line": 9,
+      "en": "Until then."
+    }
+  ]
+}

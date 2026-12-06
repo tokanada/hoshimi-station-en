@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-rei-05-fest-00",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:01:09+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. I have a favor to ask. Could you hear me out?"
+    },
+    {
+      "line": 2,
+      "en": "It looks like I'll be getting a little bit of prize money for winning the dance competition, but there isn't anything I particularly want."
+    },
+    {
+      "line": 3,
+      "en": "So, hoping to get some ideas, I asked everyone what they'd buy if they came into some extra money."
+    },
+    {
+      "line": 4,
+      "en": "Then Chisa didn't hesitate to say clothes, Shizuku said rare idol merch, and Haruko-san said she'd use it for camping trip expenses. Everyone sounded so happy talking about it, but"
+    },
+    {
+      "line": 5,
+      "en": "I don't really have anything like that myself. Then, at the end, Sakura said she'd want to give a gift to thank someone who's looked after her, and I thought, \"That's it.\""
+    },
+    {
+      "line": 6,
+      "en": "So, with that said, would you accompany me on a shopping trip on our next day off?"
+    },
+    {
+      "line": 7,
+      "en": "You understand what I mean, don't you?"
+    },
+    {
+      "line": 8,
+      "en": "Well then, I'll be counting on you."
+    }
+  ]
+}

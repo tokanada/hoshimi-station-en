@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-hbd-ai-25-0209",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:11:09+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Thank you so much for the present today. It really motivated me to work hard at tomorrow's practice, too."
+    },
+    {
+      "line": 2,
+      "en": "Oh, um, the reason I called is... earlier, when I told Kokoro about the present I got, she said it'd be bad if R-san heard about it."
+    },
+    {
+      "line": 3,
+      "en": "That R-san, driven totally mad with jealousy, might prowl around the dorm carrying a bloodstained bat."
+    },
+    {
+      "line": 4,
+      "en": "Huh? That was a lie?"
+    },
+    {
+      "line": 5,
+      "en": "Thank goodness..."
+    },
+    {
+      "line": 6,
+      "en": "Now that I think about it, there's no way someone like R-san could even get into this dorm in the first place, right?"
+    },
+    {
+      "line": 7,
+      "en": "I was a little scared, so I was thinking about staying over at the office tonight."
+    },
+    {
+      "line": 8,
+      "en": "I thought I'd be safe if you were there, Manager."
+    },
+    {
+      "line": 9,
+      "en": "But now I can sleep peacefully."
+    }
+  ]
+}

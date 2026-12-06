@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-hbd-ktn-21-1225",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:13:23+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Sorry for calling out of the blue, Manager."
+    },
+    {
+      "line": 2,
+      "en": "Thank you very much for the birthday wishes."
+    },
+    {
+      "line": 3,
+      "en": "I wanted to make sure I thanked you properly."
+    },
+    {
+      "line": 4,
+      "en": "Um, when I was little, my Christmas present and birthday present often got combined into one."
+    },
+    {
+      "line": 5,
+      "en": "But my onee-chan was the only one who always made sure to prepare them separately."
+    },
+    {
+      "line": 6,
+      "en": "\"This one's what Santa left with me for you,\" she'd say."
+    },
+    {
+      "line": 7,
+      "en": "Onee-chan is pretty silly, isn't she?"
+    },
+    {
+      "line": 8,
+      "en": "Even so, it's a really precious memory to me now."
+    },
+    {
+      "line": 9,
+      "en": "I just felt like I wanted you to hear about it too, Manager."
+    },
+    {
+      "line": 10,
+      "en": "That's all."
+    },
+    {
+      "line": 11,
+      "en": "Well then, see you later."
+    }
+  ]
+}

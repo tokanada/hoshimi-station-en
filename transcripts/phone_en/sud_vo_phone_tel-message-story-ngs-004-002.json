@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-ngs-004-002",
+  "character_id": "char-ngs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:23:13+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, good work today. Well then, let me jump right in and tell you about a novel I recommend."
+    },
+    {
+      "line": 2,
+      "en": "It's a romance novel, and the heroine is super cool."
+    },
+    {
+      "line": 3,
+      "en": "She's kind of like Rio-san, maybe? And her love interest is a cool character like Aoi-san, and"
+    },
+    {
+      "line": 4,
+      "en": "at first they don't get along, but they're drawn to each other and get all lovey-dovey."
+    },
+    {
+      "line": 5,
+      "en": "The Rio-san one is usually all prickly, but when they're alone together, she acts all spoiled with Aoi-san, and the contrast is just way too cute! Their first kiss had my heart pounding so much."
+    },
+    {
+      "line": 6,
+      "en": "Huh? What am I talking about?"
+    },
+    {
+      "line": 7,
+      "en": "Whoa, Rio-san, wait, that's not it! That was just a comparison! Sorry, Manager, it looks like Rio-san was listening..."
+    },
+    {
+      "line": 8,
+      "en": "Um, I'll go explain!"
+    }
+  ]
+}

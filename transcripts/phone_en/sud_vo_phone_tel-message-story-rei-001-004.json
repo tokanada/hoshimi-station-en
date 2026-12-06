@@ -1,0 +1,28 @@
+{
+  "telephone_id": "tel-message-story-rei-001-004",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:23:26+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, hello. At the dance lesson the other day, I tried conveying it just as you advised, and it went well. I suppose that shows just how spot-on your attentiveness is, Manager..."
+    },
+    {
+      "line": 2,
+      "en": "Just as dance and being an idol have such depth, I was impressed by how deep the path of a manager is as well."
+    },
+    {
+      "line": 3,
+      "en": "Um, thank you very much."
+    },
+    {
+      "line": 4,
+      "en": "That is all."
+    },
+    {
+      "line": 5,
+      "en": "Goodbye."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-hrk-002-001",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:19:44+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, hello? Um, sorry to call out of the blue. Lately, Sakura-chan and the others seem to be growing so fast. I wonder if they won't need my support much longer."
+    },
+    {
+      "line": 2,
+      "en": "Is Haruko about to be out of a job?"
+    },
+    {
+      "line": 3,
+      "en": "No, I mustn't lose heart like this."
+    },
+    {
+      "line": 4,
+      "en": "Anyway, I'll just give it my best."
+    },
+    {
+      "line": 5,
+      "en": "That was just a little declaration of resolve."
+    },
+    {
+      "line": 6,
+      "en": "See you later."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-aoi-05-past-00",
+  "character_id": "char-aoi",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:51:31+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, yeah, Manager-kun. I look kind of sleepy, huh? Rio and I were up talking at the hotel until dawn. Still, it's been ages since we talked that much about the old days. Yeah, thanks to you, I had a good time."
+    },
+    {
+      "line": 2,
+      "en": "By the way, did Kokoro and the others get carried away at the dorm just because Rio wasn't around?"
+    },
+    {
+      "line": 3,
+      "en": "What's that? They teamed up with SunnyP and were making noise late at night, and you've been getting reports since earlier?"
+    },
+    {
+      "line": 4,
+      "en": "Good grief. By the way, have you told Rio about that? Not yet?"
+    },
+    {
+      "line": 5,
+      "en": "Then tell them I'll keep it from Rio in exchange for an extra five kilometers of running."
+    },
+    {
+      "line": 6,
+      "en": "Unlike Rio, I'm an adult, after all."
+    },
+    {
+      "line": 7,
+      "en": "I'll go easy on them with the punishment."
+    },
+    {
+      "line": 8,
+      "en": "Well, I'll head to the studio ahead of you."
+    },
+    {
+      "line": 9,
+      "en": "See you later."
+    }
+  ]
+}

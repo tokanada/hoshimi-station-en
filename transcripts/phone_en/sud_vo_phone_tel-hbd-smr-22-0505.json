@@ -1,0 +1,28 @@
+{
+  "telephone_id": "tel-hbd-smr-22-0505",
+  "character_id": "char-smr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:16:49+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello! Did Rui-chan and Yu-chan tell you I was looking for the English vocabulary reference book you gave me for my birthday?"
+    },
+    {
+      "line": 2,
+      "en": "Huh? You noticed I've been studying English lately, so you went out of your way to find a popular one..."
+    },
+    {
+      "line": 3,
+      "en": "That solves the mystery and makes me twice as happy, though I can't help feeling bad that you ran around for my birthday when you're always so busy, Manager."
+    },
+    {
+      "line": 4,
+      "en": "Now I just have to keep raising my English grades to repay you."
+    },
+    {
+      "line": 5,
+      "en": "I'll definitely get 100 on the next test and show you first, Manager. I'll do my best!"
+    }
+  ]
+}

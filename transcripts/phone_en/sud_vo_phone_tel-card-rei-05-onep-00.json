@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-rei-05-onep-00",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:01:32+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello?"
+    },
+    {
+      "line": 2,
+      "en": "Um, there was one thing I wanted to ask you."
+    },
+    {
+      "line": 3,
+      "en": "The other day, when I was struggling to smile naturally, you took me somewhere with beautiful night cherry blossoms, didn't you?"
+    },
+    {
+      "line": 4,
+      "en": "Manager, I was wondering if you already knew about that place."
+    },
+    {
+      "line": 5,
+      "en": "After all, I figured you wouldn't normally know a place like that unless you went with girls."
+    },
+    {
+      "line": 6,
+      "en": "And I've never heard anything like that from you, Manager."
+    },
+    {
+      "line": 7,
+      "en": "Huh? A staff member told you about it during rehearsal?"
+    },
+    {
+      "line": 8,
+      "en": "Hehe, of course. Phew..."
+    },
+    {
+      "line": 9,
+      "en": "Ah, wait. It's strange for me to feel relieved about that, isn't it?"
+    },
+    {
+      "line": 10,
+      "en": "I'm sorry for asking such a trivial question. Well then, goodbye."
+    }
+  ]
+}

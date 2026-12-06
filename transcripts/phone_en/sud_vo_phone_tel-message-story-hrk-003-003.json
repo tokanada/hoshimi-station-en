@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-message-story-hrk-003-003",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:19:55+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Listen, in exchange for narrowing down the topics, um... how should I put it..."
+    },
+    {
+      "line": 2,
+      "en": "Oh, right! We decided to really dig into them instead."
+    },
+    {
+      "line": 3,
+      "en": "First up, absolute must-have camping gear."
+    },
+    {
+      "line": 4,
+      "en": "We decided to talk about tents and sleeping bags, and do a thorough comparison too, that sort of thing."
+    },
+    {
+      "line": 5,
+      "en": "This should actually give us plenty to talk about and turn out nicely."
+    },
+    {
+      "line": 6,
+      "en": "I'm really looking forward to the real thing."
+    },
+    {
+      "line": 7,
+      "en": "Anyway, that's the gist of it. Talk to you later!"
+    }
+  ]
+}

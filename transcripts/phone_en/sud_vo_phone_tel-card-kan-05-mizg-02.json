@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-card-kan-05-mizg-02",
+  "character_id": "char-kan",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:54:31+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager."
+    },
+    {
+      "line": 2,
+      "en": "I met up with the friends who helped out the other day, so I gave them back their spare clothes and handed over some thank-you sweets."
+    },
+    {
+      "line": 3,
+      "en": "I treated everyone to a meal, and the bill ended up getting pretty steep."
+    },
+    {
+      "line": 4,
+      "en": "Huh? \"Should the agency pitch in a little too?\""
+    },
+    {
+      "line": 5,
+      "en": "Ugh, what's with acting like a parent meddling in their kid's friendships?! So annoying!"
+    },
+    {
+      "line": 6,
+      "en": "They're my friends, so I'm the one paying."
+    },
+    {
+      "line": 7,
+      "en": "They asked, \"Why don't you invite Manager out for drinks next time too?\" but"
+    },
+    {
+      "line": 8,
+      "en": "I made sure to turn them down for you."
+    },
+    {
+      "line": 9,
+      "en": "My friends are all total elites, after all,"
+    },
+    {
+      "line": 10,
+      "en": "and someone like you would just feel hopelessly out of place."
+    },
+    {
+      "line": 11,
+      "en": "Yeah, yeah. Please do your best working overtime on that measly salary, Manager."
+    },
+    {
+      "line": 12,
+      "en": "See ya."
+    }
+  ]
+}

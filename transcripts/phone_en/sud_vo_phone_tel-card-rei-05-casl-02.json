@@ -1,0 +1,88 @@
+{
+  "telephone_id": "tel-card-rei-05-casl-02",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:00:54+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, I have a favor to ask, if that's alright?"
+    },
+    {
+      "line": 2,
+      "en": "You know that romance game from the other day--there's a scene where they go on a date at a theme park, right?"
+    },
+    {
+      "line": 3,
+      "en": "Watching that made me want to go to a theme park for the first time in a while."
+    },
+    {
+      "line": 4,
+      "en": "So, I had made plans for just Mei and me to go together, but..."
+    },
+    {
+      "line": 5,
+      "en": "an urgent job came up for Mei,"
+    },
+    {
+      "line": 6,
+      "en": "and since I already have tickets for two,"
+    },
+    {
+      "line": 7,
+      "en": "I thought about inviting someone else, but"
+    },
+    {
+      "line": 8,
+      "en": "nobody else's schedule lined up."
+    },
+    {
+      "line": 9,
+      "en": "So..."
+    },
+    {
+      "line": 10,
+      "en": "Um..."
+    },
+    {
+      "line": 11,
+      "en": "If you'd like, Manager, would you..."
+    },
+    {
+      "line": 12,
+      "en": "Huh?"
+    },
+    {
+      "line": 13,
+      "en": "Mei's schedule"
+    },
+    {
+      "line": 14,
+      "en": "can be adjusted,"
+    },
+    {
+      "line": 15,
+      "en": "you say?"
+    },
+    {
+      "line": 16,
+      "en": "I see..."
+    },
+    {
+      "line": 17,
+      "en": "No, I'm happy! I'm really, really happy, it's just..."
+    },
+    {
+      "line": 18,
+      "en": "I feel strangely unsettled about it."
+    },
+    {
+      "line": 19,
+      "en": "Ah, yes. Thank you very much."
+    },
+    {
+      "line": 20,
+      "en": "Goodbye, then."
+    }
+  ]
+}

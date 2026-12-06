@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-card-yu-05-mizg-02",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:10:52+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? I was talking with my dad earlier, and you came up in conversation, Manager."
+    },
+    {
+      "line": 2,
+      "en": "Remember how we took a photo together in Kyoto a while back, with me in a white wedding kimono?"
+    },
+    {
+      "line": 3,
+      "en": "Since he finally got to meet the real Manager this time, my dad was thrilled."
+    },
+    {
+      "line": 4,
+      "en": "Hm? You're asking if showing that photo to my parents wasn't a joke?"
+    },
+    {
+      "line": 5,
+      "en": "Oh, talking about setting a wedding date was a joke, but"
+    },
+    {
+      "line": 6,
+      "en": "I wasn't lying about showing him the photo."
+    },
+    {
+      "line": 7,
+      "en": "You're scared to hear what he said about you?"
+    },
+    {
+      "line": 8,
+      "en": "Hehe, he had a big laugh over the sugar-daddy mix-up, though."
+    },
+    {
+      "line": 9,
+      "en": "Someone who really gives his all for his idols--"
+    },
+    {
+      "line": 10,
+      "en": "he praised you, saying you're a really good guy."
+    },
+    {
+      "line": 11,
+      "en": "He said if you ever come to Kyoto, please be sure to stop by our place."
+    },
+    {
+      "line": 12,
+      "en": "Ahh, I'd love to head back home for a visit once in a while."
+    },
+    {
+      "line": 13,
+      "en": "I'll be waiting for another job in Kyoto, okay? Bye for now!"
+    }
+  ]
+}

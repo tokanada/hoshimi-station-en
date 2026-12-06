@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-hbd-mei-24-0707",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:13:51+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo! It's Mei! I just felt like chatting on the phone!"
+    },
+    {
+      "line": 2,
+      "en": "I said it in my message earlier too, but thanks for the present! It made this the best birthday ever!"
+    },
+    {
+      "line": 3,
+      "en": "Everyone at the office celebrated with me today, so I gave them a big hug to say thank you!"
+    },
+    {
+      "line": 4,
+      "en": "I'll give you one tomorrow too, Manager!"
+    },
+    {
+      "line": 5,
+      "en": "Huh? I don't have to?"
+    },
+    {
+      "line": 6,
+      "en": "You don't need to hold back, you know."
+    },
+    {
+      "line": 7,
+      "en": "You really are shy, Manager."
+    },
+    {
+      "line": 8,
+      "en": "If you ever feel okay with it, just tell me anytime!"
+    },
+    {
+      "line": 9,
+      "en": "Well then, see you tomorrow!"
+    }
+  ]
+}

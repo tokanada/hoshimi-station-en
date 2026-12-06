@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-rui-05-trbl-01",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:04:00+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, sorry for the sudden call. Um, this might come as a surprise, but lately I've been thinking maybe going to college wouldn't be so bad."
+    },
+    {
+      "line": 2,
+      "en": "Experiencing Lala-san's inventions--feeling that sense of wonder, and laughing together even when things fail--is really wonderful, and I wanted to try it myself."
+    },
+    {
+      "line": 3,
+      "en": "Also, watching Yumi-san's athleticism, I thought researching how the body moves might be interesting too..."
+    },
+    {
+      "line": 4,
+      "en": "Is it strange for someone like me, who never cared about school, to be thinking about things like this?"
+    },
+    {
+      "line": 5,
+      "en": "Thank you."
+    },
+    {
+      "line": 6,
+      "en": "I figured you would hear me out seriously, Manager, so I'm glad I got to talk with you."
+    },
+    {
+      "line": 7,
+      "en": "I'll take more time to think about which path to pursue,"
+    },
+    {
+      "line": 8,
+      "en": "and start by putting more effort into my studies."
+    },
+    {
+      "line": 9,
+      "en": "Goodbye, then."
+    }
+  ]
+}

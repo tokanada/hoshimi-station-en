@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-message-story-aoi-000-002",
+  "character_id": "char-aoi",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:18:48+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Yeah, it's me. I really needed to vent, so I called."
+    },
+    {
+      "line": 2,
+      "en": "Earlier, I passed by the park where I used to practice. It felt nostalgic, and I got in such a good mood that I started dancing."
+    },
+    {
+      "line": 3,
+      "en": "Then, before I knew it, a crowd had gathered, so I ran all the way home drenched in sweat."
+    },
+    {
+      "line": 4,
+      "en": "And when I checked social media, people were posting things like \"Spotted Aoi Igawa\" and \"Igawa dancing live.\""
+    },
+    {
+      "line": 5,
+      "en": "It felt way more open and refreshing than the studio, too, and now it's ruined. What a stifling world we live in, not even being able to dance wherever I want."
+    },
+    {
+      "line": 6,
+      "en": "I know complaining to you won't help, though who am I supposed to take this up with? Rio, maybe?"
+    },
+    {
+      "line": 7,
+      "en": "Well, that's all. See you later."
+    }
+  ]
+}

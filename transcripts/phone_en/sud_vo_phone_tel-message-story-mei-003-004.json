@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-message-story-mei-003-004",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:59+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Nailed it!"
+    },
+    {
+      "line": 2,
+      "en": "Hm?"
+    },
+    {
+      "line": 3,
+      "en": "The handshake event! The handshake event!"
+    },
+    {
+      "line": 4,
+      "en": "With my rhythm-timing technique, my timing was right on the dot!"
+    },
+    {
+      "line": 5,
+      "en": "I got to have a proper chat with all the fans!"
+    },
+    {
+      "line": 6,
+      "en": "It's all thanks to everyone!"
+    },
+    {
+      "line": 7,
+      "en": "With this trick, I'm gonna enjoy chatting loooots more from now on!"
+    },
+    {
+      "line": 8,
+      "en": "Thanks for giving me advice too, Manager!"
+    },
+    {
+      "line": 9,
+      "en": "Next time at the office, shake hands with Mei!"
+    },
+    {
+      "line": 10,
+      "en": "See ya~"
+    }
+  ]
+}

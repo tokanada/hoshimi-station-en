@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-hbd-hrk-24-0103",
+  "character_id": "char-hrk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:12:04+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, hello? Sorry to call out of the blue. After messaging you a few times, I ended up wanting to talk."
+    },
+    {
+      "line": 2,
+      "en": "Having everyone celebrate with me really made it sink in just how much Hoshimi Pro. has grown."
+    },
+    {
+      "line": 3,
+      "en": "There weren't many of us back in the day, but now there are 17 of us just living together in the dorm."
+    },
+    {
+      "line": 4,
+      "en": "When we all got together at once it was honestly pretty cramped, but it was lively and so much fun."
+    },
+    {
+      "line": 5,
+      "en": "You didn't come because you didn't want to intrude, but it'd make me really happy if you didn't hold back and came next year, you know."
+    },
+    {
+      "line": 6,
+      "en": "And next year, I'm definitely having IIIX-san come too."
+    },
+    {
+      "line": 7,
+      "en": "Well then, I'll be looking forward to next year."
+    },
+    {
+      "line": 8,
+      "en": "Oh, and I'm looking forward to working with you this year too. I'm counting on you."
+    }
+  ]
+}

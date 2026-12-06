@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-card-rui-05-fest-04",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:03:29+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, sorry to call so suddenly. There's something from our messages earlier that's been bothering me."
+    },
+    {
+      "line": 2,
+      "en": "I take it you don't consider kissing to be an important ritual, so... could it be that you have experience?"
+    },
+    {
+      "line": 3,
+      "en": "Otherwise, you wouldn't be able to accurately judge whether it's a ritual or not, would you?"
+    },
+    {
+      "line": 4,
+      "en": "N-No, it's not that I care whether you have kissing experience or not, Manager... Well, no, I do care."
+    },
+    {
+      "line": 5,
+      "en": "Anyway, may I ask what criteria led you to conclude that kissing isn't an important ritual?"
+    },
+    {
+      "line": 6,
+      "en": "If it's hard to explain verbally, writing it out is fine too. I'd like to use it as reference for writing lyrics, so thank you in advance."
+    },
+    {
+      "line": 7,
+      "en": "Goodbye."
+    }
+  ]
+}

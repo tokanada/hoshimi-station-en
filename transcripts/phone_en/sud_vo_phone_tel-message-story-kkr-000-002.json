@@ -1,0 +1,24 @@
+{
+  "telephone_id": "tel-message-story-kkr-000-002",
+  "character_id": "char-kkr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:20:34+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo, I just finished recording the show~ You have to hear this! When I greeted that idol girl from my training school days on set, she stepped on my foot and ground her heel right in~ Showbiz is such a scary place~ Isn't that just awful?"
+    },
+    {
+      "line": 2,
+      "en": "Sure, Kokoro is way cuter and has way more momentum right now, but that's still a cruel thing to do. I tried firing back with a low kick on instinct, though Kokoro's legs were too short to reach~"
+    },
+    {
+      "line": 3,
+      "en": "Manager, I'm so mad! Is Kokoro just supposed to take this lying down? I won't even be able to sleep tonight if I don't get payback!"
+    },
+    {
+      "line": 4,
+      "en": "Anyway, that's my report for now. Bye."
+    }
+  ]
+}

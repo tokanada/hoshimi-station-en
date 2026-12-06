@@ -1,0 +1,28 @@
+{
+  "telephone_id": "tel-message-story-ski-001-003",
+  "character_id": "char-ski",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:24:46+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, thank you for your hard work. I had a discussion with everyone about the common areas I consulted you on."
+    },
+    {
+      "line": 2,
+      "en": "At first, Shizuku-chan's teeth were chattering, so I unfurrowed my brow, and I think I managed to speak with a lovable face."
+    },
+    {
+      "line": 3,
+      "en": "As a result, things are moving in a direction where not just me, but everyone will remind one another and be mindful of how we put things away."
+    },
+    {
+      "line": 4,
+      "en": "I don't think I'll be flying into a towering rage anymore. I'll monitor our progress and report back to you."
+    },
+    {
+      "line": 5,
+      "en": "Goodbye, then."
+    }
+  ]
+}

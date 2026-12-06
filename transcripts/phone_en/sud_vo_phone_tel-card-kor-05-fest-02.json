@@ -1,0 +1,64 @@
+{
+  "telephone_id": "tel-card-kor-05-fest-02",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:56:10+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, Manager? Were you the one who put a blanket over me and left snacks while I was sleeping on the office sofa earlier?"
+    },
+    {
+      "line": 2,
+      "en": "Ah, I thought so. There wasn't anyone else left at the office who'd do something like that, and kana and miho wouldn't be caught dead doing it."
+    },
+    {
+      "line": 3,
+      "en": "No, I just had to rush to sew some outfit samples,"
+    },
+    {
+      "line": 4,
+      "en": "and I pulled all-nighters both yesterday and the day before,"
+    },
+    {
+      "line": 5,
+      "en": "so I was just terribly sleepy."
+    },
+    {
+      "line": 6,
+      "en": "I only meant to rest for a moment, and it seems I fell fast asleep."
+    },
+    {
+      "line": 7,
+      "en": "I apologize for the trouble."
+    },
+    {
+      "line": 8,
+      "en": "\"Try not to overdo it...\""
+    },
+    {
+      "line": 9,
+      "en": "Yes, I'll make the effort."
+    },
+    {
+      "line": 10,
+      "en": "Besides, I would never let anyone see me looking sleepy during the actual show."
+    },
+    {
+      "line": 11,
+      "en": "That's not the point?"
+    },
+    {
+      "line": 12,
+      "en": "Yes."
+    },
+    {
+      "line": 13,
+      "en": "Yes, I'll go to bed early tonight for sure."
+    },
+    {
+      "line": 14,
+      "en": "Well then."
+    }
+  ]
+}

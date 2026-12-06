@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-mhk-05-idol-03",
+  "character_id": "char-mhk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:59:25+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, Manager. Good work today."
+    },
+    {
+      "line": 2,
+      "en": "Yes, I'm done with work."
+    },
+    {
+      "line": 3,
+      "en": "Actually, I just ran into a producer at the TV station who used to look out for me."
+    },
+    {
+      "line": 4,
+      "en": "They knew about you, too."
+    },
+    {
+      "line": 5,
+      "en": "They suggested the three of us get a meal sometime to talk work."
+    },
+    {
+      "line": 6,
+      "en": "*sigh*"
+    },
+    {
+      "line": 7,
+      "en": "Yo-chan's gone, I left Preta Porte too, and now I'm working with you. What am I even doing, really?"
+    },
+    {
+      "line": 8,
+      "en": "To break Mana Nagase's record?"
+    },
+    {
+      "line": 9,
+      "en": "That's right. Still, you're a fine one to say that. You're the one who'd want to get in my way the most."
+    },
+    {
+      "line": 10,
+      "en": "\"I'll do my job as manager.\" Well, thank you."
+    },
+    {
+      "line": 11,
+      "en": "Very well. Then please contact that producer. I'll message you their contact info just in case. Until tomorrow, then."
+    }
+  ]
+}

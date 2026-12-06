@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-mei-05-idol-00",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:58:10+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager? Help me!"
+    },
+    {
+      "line": 2,
+      "en": "At this rate, I might not be able to keep being an idol!"
+    },
+    {
+      "line": 3,
+      "en": "I can't finish my homework!"
+    },
+    {
+      "line": 4,
+      "en": "Hey, help me! Help me with my homework!"
+    },
+    {
+      "line": 5,
+      "en": "Huh? Wait, didn't something like this happen before too?"
+    },
+    {
+      "line": 6,
+      "en": "Oh, right! That time, Manager, you told me if I worked hard I'd get all-you-can-eat donuts, right?"
+    },
+    {
+      "line": 7,
+      "en": "Then it's a deal! Somehow I'm feeling all energized already!"
+    },
+    {
+      "line": 8,
+      "en": "Thanks, Manager! I'll call you again, bye-bye!"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-card-chs-05-alic-00",
+  "character_id": "char-chs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:51:49+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. About our next day off, do you think I could borrow a little bit of your time?"
+    },
+    {
+      "line": 2,
+      "en": "Um, actually, it looks like a DVD of \"Raburabi\" turned up at my parents' house, so before we go see the 4K remastered version, would you watch it with me?"
+    },
+    {
+      "line": 3,
+      "en": "I thought comparing how the original and the re-release differ as we watch would be one of the best parts."
+    },
+    {
+      "line": 4,
+      "en": "Ah, of course, if you'd prefer to see the re-release first, it's completely fine to say no."
+    },
+    {
+      "line": 5,
+      "en": "Still, since we have the chance, I'd really like to watch it with you, Manager. What do you think?"
+    },
+    {
+      "line": 6,
+      "en": "Huh? Really? Yay! Thank you so much. Then, on our next day off. Yes, I'm looking forward to it."
+    }
+  ]
+}

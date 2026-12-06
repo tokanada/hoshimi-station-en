@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-kan-004-002",
+  "character_id": "char-kan",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:20:31+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, Manager? About fran--seriously, what's her deal? She hassled me again today."
+    },
+    {
+      "line": 2,
+      "en": "I'm telling you, I didn't do anything."
+    },
+    {
+      "line": 3,
+      "en": "Kana was just eating some catering cake when she snapped at me, \"You'll be in big trouble if you don't cut back on carbs a little.\""
+    },
+    {
+      "line": 4,
+      "en": "Apparently she's counting every single calorie over there."
+    },
+    {
+      "line": 5,
+      "en": "Like I care, right? Kana doesn't gain weight when she eats anyway."
+    },
+    {
+      "line": 6,
+      "en": "And get this--when I kindly told her, \"Yamada-san, maybe you should stop just trading stocks and move around more,\""
+    },
+    {
+      "line": 7,
+      "en": "she completely blew up! She's way too old to be acting like such a child, right?"
+    },
+    {
+      "line": 8,
+      "en": "Could you give her a talking-to as well, Manager? She's the one at fault here, so I'm counting on you."
+    }
+  ]
+}

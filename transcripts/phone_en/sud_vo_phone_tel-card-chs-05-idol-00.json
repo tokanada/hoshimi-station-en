@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-chs-05-idol-00",
+  "character_id": "char-chs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:52:11+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, thank you for your hard work."
+    },
+    {
+      "line": 2,
+      "en": "Um, just in case Hoshimi Pro. has any joint events in the future, I was thinking of making new scrunchies for everyone, like the ones I made before."
+    },
+    {
+      "line": 3,
+      "en": "We get along with everyone in TriAile and LizNoir, too, but everyone is still holding back just a tiny bit around each other."
+    },
+    {
+      "line": 4,
+      "en": "I was thinking it'd be nice to feel a bit more united,"
+    },
+    {
+      "line": 5,
+      "en": "and I was talking about it with Haruko-san."
+    },
+    {
+      "line": 6,
+      "en": "So I tried thinking about how I could help out too, even just a little."
+    },
+    {
+      "line": 7,
+      "en": "Well then, once I have some design ideas ready, please let me run them by you."
+    },
+    {
+      "line": 8,
+      "en": "Goodbye."
+    }
+  ]
+}

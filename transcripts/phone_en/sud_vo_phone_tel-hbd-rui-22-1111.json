@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-hbd-rui-22-1111",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:15:51+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Sorry for calling while you're busy. As we were messaging, I felt like I should thank you properly. Thank you very much for the luxury hot pot set."
+    },
+    {
+      "line": 2,
+      "en": "It's just a guess, but you heard from Yu and Sumire that we're having my birthday party today and chose it for me, right?"
+    },
+    {
+      "line": 3,
+      "en": "Of course I'm grateful to Yu and Sumire too, but knowing that you thought of it, Manager, makes me really happy."
+    },
+    {
+      "line": 4,
+      "en": "If you'd like, you could join the party too, Manager..."
+    },
+    {
+      "line": 5,
+      "en": "\"Have fun, the three of you\"?"
+    },
+    {
+      "line": 6,
+      "en": "I figured you'd say that."
+    },
+    {
+      "line": 7,
+      "en": "Then I'll take a picture of the hot pot, so make sure you look at it at the office, okay?"
+    },
+    {
+      "line": 8,
+      "en": "Well then, I'll go enjoy myself."
+    }
+  ]
+}

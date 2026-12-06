@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-skr-05-vlnt-00",
+  "character_id": "char-skr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:06:17+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello! Sorry to ask out of the blue, Manager, but do you like sweets?"
+    },
+    {
+      "line": 2,
+      "en": "Actually, we all decided to make chocolates together soon!"
+    },
+    {
+      "line": 3,
+      "en": "We're planning to each bring ingredients and make all kinds of chocolate flavors,"
+    },
+    {
+      "line": 4,
+      "en": "so what's your favorite flavor, Manager?"
+    },
+    {
+      "line": 5,
+      "en": "Oh? Why am I asking...?"
+    },
+    {
+      "line": 6,
+      "en": "Well, of course, it's because you're the most important person in the galaxy to me, Manager."
+    },
+    {
+      "line": 7,
+      "en": "Huh? Wait, was it okay for me to say that?"
+    },
+    {
+      "line": 8,
+      "en": "Wah! Actually, never mind! Anyway, please let me know your favorite flavor soon!"
+    },
+    {
+      "line": 9,
+      "en": "Bye for now!"
+    }
+  ]
+}

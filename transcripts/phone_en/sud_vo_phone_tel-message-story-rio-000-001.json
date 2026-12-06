@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-message-story-rio-000-001",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:23:44+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? I was at the TV station for work today, and someone from one of the companies that sponsored the Next Venus Grand Prix invited me to a dinner meeting."
+    },
+    {
+      "line": 2,
+      "en": "They're a pretty big company, so it was hard to turn down. For now, I told them to contact the office about it."
+    },
+    {
+      "line": 3,
+      "en": "I do think I should put in an appearance for Hoshimi Pro. and LizNoir, though. What do you think?"
+    },
+    {
+      "line": 4,
+      "en": "Huh? I don't seem too eager to go?"
+    },
+    {
+      "line": 5,
+      "en": "Well, I suppose I'm not all that enthusiastic about dinner meetings like this."
+    },
+    {
+      "line": 6,
+      "en": "In any case, if they send over the details, let me know."
+    },
+    {
+      "line": 7,
+      "en": "Bye, then."
+    }
+  ]
+}

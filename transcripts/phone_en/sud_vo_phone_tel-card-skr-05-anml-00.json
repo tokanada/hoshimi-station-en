@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-card-skr-05-anml-00",
+  "character_id": "char-skr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:05:27+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Manager, it's an emergency! I had my costume fitting today, and..."
+    },
+    {
+      "line": 2,
+      "en": "Well, um..."
+    },
+    {
+      "line": 3,
+      "en": "I-it's gotten a bit tight..."
+    },
+    {
+      "line": 4,
+      "en": "I-I know!"
+    },
+    {
+      "line": 5,
+      "en": "That I just got a little too carried away as \"Big-Eater Bear Sakura\" for a while after the commercial shoot..."
+    },
+    {
+      "line": 6,
+      "en": "Still, it was such a huge shock that I just had to tell someone."
+    },
+    {
+      "line": 7,
+      "en": "At least I'm lucky my figure hasn't changed, though I definitely can't leave things like this, so I hereby declare I'll go running every morning."
+    },
+    {
+      "line": 8,
+      "en": "Um, so I wanted to ask you something..."
+    },
+    {
+      "line": 9,
+      "en": "Manager, won't you run with me too?"
+    },
+    {
+      "line": 10,
+      "en": "As my supervisor to make sure I don't slack off."
+    },
+    {
+      "line": 11,
+      "en": "I'd be really happy if you'd think about it."
+    },
+    {
+      "line": 12,
+      "en": "I'm counting on you."
+    }
+  ]
+}

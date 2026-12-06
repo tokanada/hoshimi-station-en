@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-message-story-chs-005-003",
+  "character_id": "char-chs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:19:34+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Thank you for your hard work. Well then, I'll head into the shrine right away."
+    },
+    {
+      "line": 2,
+      "en": "There are couples praying together happily."
+    },
+    {
+      "line": 3,
+      "en": "Huh? Are they really doing a ritual in the middle of all that? I'm starting to wonder about that myself."
+    },
+    {
+      "line": 4,
+      "en": "Ah, wait, I hear the sound of nails being hammered. Could this be..."
+    },
+    {
+      "line": 5,
+      "en": "Oh, it was just construction work on a nearby building."
+    },
+    {
+      "line": 6,
+      "en": "Ah, wait, wait, there's a noise coming from the bushes over there. Oh, it's just a cat. Ah, wait, wait, wait, there's a girl. There's a girl next to the cat. Is that Mei-chan?"
+    },
+    {
+      "line": 7,
+      "en": "Mei-chan is playing with the cat."
+    },
+    {
+      "line": 8,
+      "en": "I thought I'd get to see a real occult scene in person, but not at all."
+    },
+    {
+      "line": 9,
+      "en": "Goodbye."
+    }
+  ]
+}

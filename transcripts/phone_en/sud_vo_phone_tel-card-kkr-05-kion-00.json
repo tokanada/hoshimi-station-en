@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-kkr-05-kion-00",
+  "character_id": "char-kkr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:55:10+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo~ I was on the phone with Yui-san the other day, and she told me they're practicing at a live house the Saturday after next."
+    },
+    {
+      "line": 2,
+      "en": "So I thought maybe I'd sneak over and drop in on them."
+    },
+    {
+      "line": 3,
+      "en": "Huh? \"You're still keeping in touch\"?"
+    },
+    {
+      "line": 4,
+      "en": "Well, I originally thought we'd reunite up on stage, you know, but I messaged her on a whim and we started talking now and then."
+    },
+    {
+      "line": 5,
+      "en": "So anyway, I'll just casually drop by so I don't get in their way."
+    },
+    {
+      "line": 6,
+      "en": "Hehehe, I can't wait to see how they react when Kokoro suddenly shows up!"
+    },
+    {
+      "line": 7,
+      "en": "Anyway, please get my day off sorted out for me, okay?"
+    },
+    {
+      "line": 8,
+      "en": "Bye-bye!"
+    }
+  ]
+}

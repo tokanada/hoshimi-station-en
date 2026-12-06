@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-suntory-ski-22-1004",
+  "character_id": "char-ski",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:28:51+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Good work today."
+    },
+    {
+      "line": 2,
+      "en": "There's something I'd like to ask--Manager, do you like sour things?"
+    },
+    {
+      "line": 3,
+      "en": "I'm sorry, that was rather sudden, wasn't it?"
+    },
+    {
+      "line": 4,
+      "en": "It's just that you looked quite tired when we passed each other earlier, so I thought I'd get you a drink as a pick-me-up."
+    },
+    {
+      "line": 5,
+      "en": "It's called \"Acerola Refresh,\" and it's a slightly sweet-and-sour drink that's apparently packed with vitamin C."
+    },
+    {
+      "line": 6,
+      "en": "I'll leave it on your desk, so please enjoy it if you'd like."
+    },
+    {
+      "line": 7,
+      "en": "I know you're busy, but it would be awful if you caught a cold, so please get some vitamins soon and get plenty of rest."
+    },
+    {
+      "line": 8,
+      "en": "Taking care of your health is part of the job for both managers and idols, you know."
+    },
+    {
+      "line": 9,
+      "en": "Well then, excuse me."
+    }
+  ]
+}

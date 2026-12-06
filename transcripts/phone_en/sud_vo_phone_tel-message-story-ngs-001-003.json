@@ -1,0 +1,24 @@
+{
+  "telephone_id": "tel-message-story-ngs-001-003",
+  "character_id": "char-ngs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:22:55+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Eek, this is terrible! Just like you suggested, Manager, I tried doing things I thought Kotono-chan would like."
+    },
+    {
+      "line": 2,
+      "en": "When it was my turn to make dinner, I gave dessert only to Kotono-chan, and right before she took her bath, I secretly turned it into a yuzu bath, and then..."
+    },
+    {
+      "line": 3,
+      "en": "\"Nagisa, don't do things without asking.\""
+    },
+    {
+      "line": 4,
+      "en": "...she got mad at me like that. She hates me now. What should I do?"
+    }
+  ]
+}

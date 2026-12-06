@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-kor-05-idol-00",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:56:13+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? The more I think about it, the more worried I get."
+    },
+    {
+      "line": 2,
+      "en": "\"What do you mean?\" You're way too half-asleep. I'm talking about your agency's management."
+    },
+    {
+      "line": 3,
+      "en": "Honestly, having the chief manager slurp cup noodles night after night while crying and packing merch is just absurd. Aren't you actually in financial trouble?"
+    },
+    {
+      "line": 4,
+      "en": "It's been blown way out of proportion?"
+    },
+    {
+      "line": 5,
+      "en": "The minor details don't matter. It's practically the same thing anyway, isn't it?"
+    },
+    {
+      "line": 6,
+      "en": "If you're short on staff, just say so."
+    },
+    {
+      "line": 7,
+      "en": "I'll reach out to some girls I know in apparel who'd be willing to help."
+    },
+    {
+      "line": 8,
+      "en": "Having Manager burn out and work grind to a halt would be the absolute worst, so reluctant as I am, I'll pitch in too."
+    },
+    {
+      "line": 9,
+      "en": "Well then, if you'll excuse me."
+    },
+    {
+      "line": 10,
+      "en": "Please make sure to discuss it with Hashimoto-san, okay?"
+    }
+  ]
+}

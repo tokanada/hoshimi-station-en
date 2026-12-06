@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-rio-05-halw-00",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:02:27+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello?"
+    },
+    {
+      "line": 2,
+      "en": "Oh, right, the Underworld Nurse."
+    },
+    {
+      "line": 3,
+      "en": "You think I actually like it? That's not true at all, so don't get the wrong idea."
+    },
+    {
+      "line": 4,
+      "en": "Listen, I called because I wanted to tell you this properly."
+    },
+    {
+      "line": 5,
+      "en": "At first I wasn't sure how it would turn out, but this job gave me some great inspiration."
+    },
+    {
+      "line": 6,
+      "en": "Besides, when I hesitated on stage, you called out to me, and, well..."
+    },
+    {
+      "line": 7,
+      "en": "Thank you. Even I never expected to get that nervous."
+    },
+    {
+      "line": 8,
+      "en": "It gives me chills just thinking about what would've happened if you hadn't come with me."
+    },
+    {
+      "line": 9,
+      "en": "So whenever you're in trouble, I'll be the very first one to treat you, okay?"
+    },
+    {
+      "line": 10,
+      "en": "Huh? You think I do like it after all?"
+    },
+    {
+      "line": 11,
+      "en": "Heh, maybe a little. Well then, see you at the office."
+    }
+  ]
+}

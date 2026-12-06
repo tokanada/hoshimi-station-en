@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-ktn-05-fest-00",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:56:47+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, thank you for taking me on that New Year's shrine visit the other day."
+    },
+    {
+      "line": 2,
+      "en": "So, there was one thing I wanted to ask you."
+    },
+    {
+      "line": 3,
+      "en": "Back then, what did you wish for, Manager?"
+    },
+    {
+      "line": 4,
+      "en": "I realized the conversation had moved on before I asked, and I got really curious about it, so I ended up calling you."
+    },
+    {
+      "line": 5,
+      "en": "Huh? A secret? You'll tell me if I say mine first?"
+    },
+    {
+      "line": 6,
+      "en": "That's unfair. Making a girl tell you her wish first... That's so insensitive."
+    },
+    {
+      "line": 7,
+      "en": "Wait, \"then I won't tell you\"?"
+    },
+    {
+      "line": 8,
+      "en": "Huh? Jeez, I didn't think you were so mean, Manager."
+    },
+    {
+      "line": 9,
+      "en": "I'm going to ask you again tomorrow, okay? Make sure you tell me."
+    }
+  ]
+}

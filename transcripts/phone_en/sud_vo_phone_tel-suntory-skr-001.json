@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-suntory-skr-22-1101",
+  "character_id": "char-skr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:28:28+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, it's Sakura."
+    },
+    {
+      "line": 2,
+      "en": "Manager, is there anything you feel like drinking right now?"
+    },
+    {
+      "line": 3,
+      "en": "I'm just heading back to the office, so I thought I could pick something up for you."
+    },
+    {
+      "line": 4,
+      "en": "Canned coffee?"
+    },
+    {
+      "line": 5,
+      "en": "Um, there are so many kinds, which one should I get?"
+    },
+    {
+      "line": 6,
+      "en": "Got it! Then I'll go with this one called \"Boss Rainbow Mountain\"!"
+    },
+    {
+      "line": 7,
+      "en": "I thought it'd be nice if your heart brightened right up too, Manager, just like a rainbow after the rain!"
+    },
+    {
+      "line": 8,
+      "en": "Ehehe! By the way, it's my treat!"
+    },
+    {
+      "line": 9,
+      "en": "Hehe! Of course I want our fans to smile, but I want you to keep smiling too, Manager!"
+    },
+    {
+      "line": 10,
+      "en": "Okay then, I'll bring it right over!"
+    }
+  ]
+}

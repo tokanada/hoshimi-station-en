@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-hbd-ski-21-0926",
+  "character_id": "char-ski",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:16:07+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager?"
+    },
+    {
+      "line": 2,
+      "en": "Um, about tidying up the desk, I'm still not entirely satisfied with it."
+    },
+    {
+      "line": 3,
+      "en": "Simply gathering things together to clear space can't really be called proper organization."
+    },
+    {
+      "line": 4,
+      "en": "Keeping it up is important too, and as for the documents, I want to sort them properly by type,"
+    },
+    {
+      "line": 5,
+      "en": "or better yet, perhaps we should digitize and store them..."
+    },
+    {
+      "line": 6,
+      "en": "Oh, I can picture the ideal desk now. Just thinking about getting that desk all neat and clean makes me itch to get started. Let's definitely organize it in earnest next time."
+    },
+    {
+      "line": 7,
+      "en": "First, we'll go look at storage supplies together, so please make some time in your schedule. Goodbye for now."
+    }
+  ]
+}

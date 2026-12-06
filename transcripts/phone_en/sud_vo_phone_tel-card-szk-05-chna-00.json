@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-szk-05-chna-00",
+  "character_id": "char-szk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:08:56+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Can you talk right now?"
+    },
+    {
+      "line": 2,
+      "en": "That fan letter made me really happy, and it cheered me up."
+    },
+    {
+      "line": 3,
+      "en": "So I tried writing a letter too."
+    },
+    {
+      "line": 4,
+      "en": "To Mei-chan, asking, \"How can I get good at MCing like you, Mei-chan? I'll be waiting for your reply.\""
+    },
+    {
+      "line": 5,
+      "en": "And then she said that instead of writing letters, it's better to talk a lot."
+    },
+    {
+      "line": 6,
+      "en": "That's true."
+    },
+    {
+      "line": 7,
+      "en": "Since then, Mei-chan comes by to talk with me."
+    },
+    {
+      "line": 8,
+      "en": "I'm grateful."
+    },
+    {
+      "line": 9,
+      "en": "Oh, Mei-chan's here."
+    },
+    {
+      "line": 10,
+      "en": "Hold on, I'm on the phone right now."
+    },
+    {
+      "line": 11,
+      "en": "Ah, um, Mei-chan won't stop talking, so I'll call you again later. Bye."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-card-ngs-05-casl-02",
+  "character_id": "char-ngs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:59:54+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? I'm sorry for calling so suddenly."
+    },
+    {
+      "line": 2,
+      "en": "Actually, when Kotono-chan was playing Rei-chan's game,"
+    },
+    {
+      "line": 3,
+      "en": "she was blushing bright red and looking so shy that it was just too cute,"
+    },
+    {
+      "line": 4,
+      "en": "so I recorded as much of it as I could with photos and videos."
+    },
+    {
+      "line": 5,
+      "en": "Oh, by the way, I also saved the data to the cloud."
+    },
+    {
+      "line": 6,
+      "en": "It's just, maybe she got a tiny bit mad,"
+    },
+    {
+      "line": 7,
+      "en": "because she told me to let her read the questionnaire I wrote instead,"
+    },
+    {
+      "line": 8,
+      "en": "and I barely managed to escape to my room, but..."
+    },
+    {
+      "line": 9,
+      "en": "Huh? What is it, Kotono-chan?"
+    },
+    {
+      "line": 10,
+      "en": "\"I'm coming in after three more knocks\"?"
+    },
+    {
+      "line": 11,
+      "en": "W-What should I do?"
+    },
+    {
+      "line": 12,
+      "en": "Do I have no choice but to give in and show her?"
+    },
+    {
+      "line": 13,
+      "en": "A-Anyway, I have to hang up for now!"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-yu-05-casl-04",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:09:55+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Oh, hello? I was starting to think you wouldn't pick up. Didn't I tell you I wouldn't let you get away?"
+    },
+    {
+      "line": 2,
+      "en": "Hehe, just kidding. About that message from earlier, you seemed like you might've misunderstood, so just to be clear..."
+    },
+    {
+      "line": 3,
+      "en": "You really don't have to aim to complete the set in a single day. We're bound to pull duplicates anyway, so splitting it up over a few trips is totally fine."
+    },
+    {
+      "line": 4,
+      "en": "In fact, if it means I can keep making proper offerings to the official creators, I'd gladly go back as many times as it takes."
+    },
+    {
+      "line": 5,
+      "en": "Besides, if we don't get them all in one go, that just means I get more dates with you, Manager."
+    },
+    {
+      "line": 6,
+      "en": "Truth be told, wouldn't that make you happier too?"
+    },
+    {
+      "line": 7,
+      "en": "So with that settled, let's coordinate our schedules again."
+    },
+    {
+      "line": 8,
+      "en": "I'm really looking forward to it! Both the collab cafe and my date with you, Manager!"
+    },
+    {
+      "line": 9,
+      "en": "Hehe!"
+    }
+  ]
+}

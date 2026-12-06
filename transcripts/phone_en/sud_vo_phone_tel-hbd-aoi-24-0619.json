@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-hbd-aoi-24-0619",
+  "character_id": "char-aoi",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:11:22+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, it's me. About the thank-you I messaged you about earlier, I have two options. I want you to pick one. First, number one."
+    },
+    {
+      "line": 2,
+      "en": "The right to have me be your personal manager for a day. It'd be your first time being managed as a manager, right? You'll be taking on the jobs I produce. And number two."
+    },
+    {
+      "line": 3,
+      "en": "The right to experience my daily routine with me. Wake up in the morning, go for a run, then about eight hours of dance lessons. Sounds pretty fulfilling, right? So, which do you want?"
+    },
+    {
+      "line": 4,
+      "en": "Huh, neither of them is really a thank-you? Can't be helped, then. I'll decide for you. Let's go with the personal manager one."
+    },
+    {
+      "line": 5,
+      "en": "I'm looking forward to managing you."
+    },
+    {
+      "line": 6,
+      "en": "Well then, I'm counting on you."
+    }
+  ]
+}

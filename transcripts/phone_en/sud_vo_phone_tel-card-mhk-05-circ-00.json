@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-mhk-05-circ-00",
+  "character_id": "char-mhk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:59:13+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Good work today. I hear Hashimoto-san will be driving us to today's job in a rental car."
+    },
+    {
+      "line": 2,
+      "en": "However, I understand Hashimoto-san has quite a distinctive driving style."
+    },
+    {
+      "line": 3,
+      "en": "Because of that, fran and kana have been pestering me to drive in Hashimoto-san's place."
+    },
+    {
+      "line": 4,
+      "en": "Well, their petty motive is clearly just to amuse themselves by mocking someone's driving, so I could ignore them, but"
+    },
+    {
+      "line": 5,
+      "en": "it grates on me to just take it lying down, so I was wondering if I might drive."
+    },
+    {
+      "line": 6,
+      "en": "What? You're switching with Hashimoto-san and accompanying us instead?"
+    },
+    {
+      "line": 7,
+      "en": "Well, well. I look forward to seeing our ace Manager's driving skills."
+    },
+    {
+      "line": 8,
+      "en": "Then let's meet downstairs at the office in 30 minutes."
+    },
+    {
+      "line": 9,
+      "en": "Please don't be late."
+    }
+  ]
+}

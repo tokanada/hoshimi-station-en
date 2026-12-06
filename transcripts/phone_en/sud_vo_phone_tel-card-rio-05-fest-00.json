@@ -1,0 +1,68 @@
+{
+  "telephone_id": "tel-card-rio-05-fest-00",
+  "character_id": "char-rio",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:02:21+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Tell me, aren't you taking me a little lightly?"
+    },
+    {
+      "line": 2,
+      "en": "No, you're clearly taking me lightly. What's the meaning of this?"
+    },
+    {
+      "line": 3,
+      "en": "I'm talking about that matter."
+    },
+    {
+      "line": 4,
+      "en": "Don't tell me you don't remember."
+    },
+    {
+      "line": 5,
+      "en": "Huh? You really have no idea?"
+    },
+    {
+      "line": 6,
+      "en": "Unbelievable. Now that I have to say it myself, it's suddenly embarrassing."
+    },
+    {
+      "line": 7,
+      "en": "Well, if we won the very first Live Battle of the New Year,"
+    },
+    {
+      "line": 8,
+      "en": "we promised we'd raise a glass in celebration at that bar, didn't we?"
+    },
+    {
+      "line": 9,
+      "en": "Don't \"Oh!\" me!"
+    },
+    {
+      "line": 10,
+      "en": "How could anyone forget an occasion this important?"
+    },
+    {
+      "line": 11,
+      "en": "As punishment, schedule it right away."
+    },
+    {
+      "line": 12,
+      "en": "My schedule has no openings?"
+    },
+    {
+      "line": 13,
+      "en": "At this point, morning is fine with me."
+    },
+    {
+      "line": 14,
+      "en": "Just put it in whatever slot is open."
+    },
+    {
+      "line": 15,
+      "en": "I'm counting on you, then."
+    }
+  ]
+}

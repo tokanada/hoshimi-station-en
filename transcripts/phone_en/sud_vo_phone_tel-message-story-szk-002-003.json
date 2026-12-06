@@ -1,0 +1,24 @@
+{
+  "telephone_id": "tel-message-story-szk-002-003",
+  "character_id": "char-szk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:26:25+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Just like you suggested the other day, I brought up my questions before the lesson."
+    },
+    {
+      "line": 2,
+      "en": "I had... I'd organized my thoughts properly, so everything got across clearly."
+    },
+    {
+      "line": 3,
+      "en": "From that rift in space-time, I finally caught up to everyone's time."
+    },
+    {
+      "line": 4,
+      "en": "This is thanks to you too, Manager. Thank you. That's all."
+    }
+  ]
+}

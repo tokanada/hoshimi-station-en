@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-ktn-05-wedd-00",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:57:45+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Sorry for calling you so suddenly."
+    },
+    {
+      "line": 2,
+      "en": "Um, you know how we had that shoot at a wedding venue the other day?"
+    },
+    {
+      "line": 3,
+      "en": "Apparently, it's such a popular wedding venue in Tokyo that it makes the rankings every time."
+    },
+    {
+      "line": 4,
+      "en": "It really was gorgeous, though. The way the light streamed in made it feel so magical."
+    },
+    {
+      "line": 5,
+      "en": "So, what did you think, Manager?"
+    },
+    {
+      "line": 6,
+      "en": "What do I mean? Well, um, what you thought about marriage and all that."
+    },
+    {
+      "line": 7,
+      "en": "I just felt like I was the only one talking about all sorts of things, and you never shared your own thoughts, Manager."
+    },
+    {
+      "line": 8,
+      "en": "\"Never mind about me\"?"
+    },
+    {
+      "line": 9,
+      "en": "No way! I'm not letting you off the hook until I hear it!"
+    },
+    {
+      "line": 10,
+      "en": "I'm definitely coming to ask you after today's rehearsal, so be ready!"
+    },
+    {
+      "line": 11,
+      "en": "Well then, goodbye for now."
+    }
+  ]
+}

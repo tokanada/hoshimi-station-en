@@ -1,0 +1,28 @@
+{
+  "telephone_id": "tel-message-story-mna-001-001",
+  "character_id": "char-mna",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:22:39+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Hey, you're worrying way too much. Honestly, I actually wish I had even more time to interact with my fans! Singing on point, dancing perfected, and treasuring my fans more than anyone. That's what makes a super idol, right?"
+    },
+    {
+      "line": 2,
+      "en": "I really wish I had more time, though."
+    },
+    {
+      "line": 3,
+      "en": "I'll try to come up with something too,"
+    },
+    {
+      "line": 4,
+      "en": "so if you have any ideas, think them over, okay?"
+    },
+    {
+      "line": 5,
+      "en": "Alright, I'm counting on you!"
+    }
+  ]
+}

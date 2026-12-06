@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-rei-05-sail-00",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:01:46+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. I'm sorry for calling so suddenly."
+    },
+    {
+      "line": 2,
+      "en": "You mentioned recently that you started studying the language of flowers, didn't you?"
+    },
+    {
+      "line": 3,
+      "en": "I bought an illustrated guide on flower meanings, so I thought maybe you could read it too."
+    },
+    {
+      "line": 4,
+      "en": "If you properly learn about them, Manager, I won't end up feeling embarrassed as often, so I'd really like you to study it."
+    },
+    {
+      "line": 5,
+      "en": "Huh? You're asking for an example of what I mean by feeling embarrassed?"
+    },
+    {
+      "line": 6,
+      "en": "W-Well, that's..."
+    },
+    {
+      "line": 7,
+      "en": "I-I couldn't possibly tell you that! Honestly!"
+    },
+    {
+      "line": 8,
+      "en": "Still, that's very much like you, Manager."
+    },
+    {
+      "line": 9,
+      "en": "Anyway, that's all I wanted to tell you."
+    },
+    {
+      "line": 10,
+      "en": "I'll bring the guide to the office next time."
+    },
+    {
+      "line": 11,
+      "en": "Well then, goodbye!"
+    }
+  ]
+}

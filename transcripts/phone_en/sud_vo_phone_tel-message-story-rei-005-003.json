@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-message-story-rei-005-003",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:24:02+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Good morning... Um... Who did I call again...? Was it Aoi...? We promised to dance together... Huh?"
+    },
+    {
+      "line": 2,
+      "en": "Macaron? Is this a macaron shop?"
+    },
+    {
+      "line": 3,
+      "en": "Oh, Manager."
+    },
+    {
+      "line": 4,
+      "en": "Even if you tell me I'm not making sense..."
+    },
+    {
+      "line": 5,
+      "en": "My head is all foggy..."
+    },
+    {
+      "line": 6,
+      "en": "Hmm."
+    },
+    {
+      "line": 7,
+      "en": "I have work, don't I?"
+    },
+    {
+      "line": 8,
+      "en": "I'm fine. I'll get up."
+    },
+    {
+      "line": 9,
+      "en": "No, I'm awake. Ugh, I'm getting dizzy..."
+    },
+    {
+      "line": 10,
+      "en": "Well then, see you later. Goodbye~."
+    }
+  ]
+}

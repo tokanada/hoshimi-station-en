@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-card-rui-05-newy-00",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:03:47+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. The other day, I thanked the people who built the plane for the \"Let's Give TriAile Wings\" project and told them how I felt."
+    },
+    {
+      "line": 2,
+      "en": "Unlike a large airplane, it felt like I was flying myself, so it was difficult to put into words, but moving my own legs to fly through the sky while feeling the wind felt like flapping my own wings."
+    },
+    {
+      "line": 3,
+      "en": "Oh, you understand, Manager?"
+    },
+    {
+      "line": 4,
+      "en": "I see. My voice sounded upbeat while I was in the plane, so that's how my feelings got across."
+    },
+    {
+      "line": 5,
+      "en": "It's a little embarrassing, but I'm glad it reached you, Manager, and everyone watching."
+    },
+    {
+      "line": 6,
+      "en": "If there's another opportunity, please let me take on the challenge."
+    },
+    {
+      "line": 7,
+      "en": "Goodbye then."
+    }
+  ]
+}

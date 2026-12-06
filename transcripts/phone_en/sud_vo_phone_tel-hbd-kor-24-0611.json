@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-hbd-kor-24-0611",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:13:32+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. May I ask you something?"
+    },
+    {
+      "line": 2,
+      "en": "Was it you? The one who told the Hoshimi girls that I eat dried sardines all the time."
+    },
+    {
+      "line": 3,
+      "en": "Oh, it wasn't?"
+    },
+    {
+      "line": 4,
+      "en": "Hmm, I see. Earlier at the office, Suzu gave me tons of dried sardines."
+    },
+    {
+      "line": 5,
+      "en": "On top of that, Mei told me, \"Fran-chan, you're just like a kitty! Fran-nyan!\" It's truly the worst."
+    },
+    {
+      "line": 6,
+      "en": "Well, it's great that I've got plenty stocked up for a while, isn't it?"
+    },
+    {
+      "line": 7,
+      "en": "Hah. Yes, let's just go with that."
+    },
+    {
+      "line": 8,
+      "en": "Anyway, I used a courier service to send the dried sardines home, so can you reimburse me for the shipping?"
+    },
+    {
+      "line": 9,
+      "en": "Huh? I'll let you know the exact amount later."
+    },
+    {
+      "line": 10,
+      "en": "Yes. Well then, goodbye."
+    }
+  ]
+}

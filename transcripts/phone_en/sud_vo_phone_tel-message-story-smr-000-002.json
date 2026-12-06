@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-message-story-smr-000-002",
+  "character_id": "char-smr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:25:33+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, it turns out we have an event scheduled right on the day of the potato digging contest, don't we?"
+    },
+    {
+      "line": 2,
+      "en": "With the timing, I wouldn't make it unless I left right after the potato digging contest starts, so I think I'll head to Tokyo the day before."
+    },
+    {
+      "line": 3,
+      "en": "Mmm, I haven't been able to take part in a single school event ever since my BanPro days, so I was talking with my school friends about how I'd make it this time for sure, though."
+    },
+    {
+      "line": 4,
+      "en": "Ehehe."
+    },
+    {
+      "line": 5,
+      "en": "Oh, it's a shame, but it can't be helped."
+    },
+    {
+      "line": 6,
+      "en": "It's work, after all."
+    },
+    {
+      "line": 7,
+      "en": "That's all I wanted to say. Bye then."
+    }
+  ]
+}

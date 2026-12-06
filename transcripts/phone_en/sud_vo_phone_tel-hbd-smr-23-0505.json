@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-hbd-smr-23-0505",
+  "character_id": "char-smr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:16:50+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Mr. Turtle, oh, Mr. Turtle~"
+    },
+    {
+      "line": 2,
+      "en": "Whoa, I'm sorry! Was the call already connected?"
+    },
+    {
+      "line": 3,
+      "en": "I was just so happy about the kendama that I started singing."
+    },
+    {
+      "line": 4,
+      "en": "Actually, I've been practicing tricks because I wanted to show you, Manager."
+    },
+    {
+      "line": 5,
+      "en": "I thought maybe I could show you over a video call."
+    },
+    {
+      "line": 6,
+      "en": "But it's really hard to play kendama while holding a phone, isn't it?"
+    },
+    {
+      "line": 7,
+      "en": "Huh? If I set my phone on the desk, it just falls right over, so I really need to buy a phone stand."
+    },
+    {
+      "line": 8,
+      "en": "Oh, I know! Manager, would you like to try Tech-Ken too?"
+    },
+    {
+      "line": 9,
+      "en": "It's fun in a different way from competitive kendama, so let's make it a trend at the office!"
+    },
+    {
+      "line": 10,
+      "en": "Well then, please think about it, okay? Goodbye."
+    }
+  ]
+}

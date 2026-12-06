@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-message-story-kor-005-003",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:21:28+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Good work today. Sigh, this is the worst. I've decided I'm never having packages sent to the office again."
+    },
+    {
+      "line": 2,
+      "en": "No, the package arrived just fine, and I received it. It's just that Hashimoto-san, who took it first, looked at the address label and had no idea who it was for."
+    },
+    {
+      "line": 3,
+      "en": "\"A package arrived, whose is it?"
+    },
+    {
+      "line": 4,
+      "en": "It says 'Kaori Yamada-san' on it,\" she kept saying,"
+    },
+    {
+      "line": 5,
+      "en": "wandering all over the office looking for them."
+    },
+    {
+      "line": 6,
+      "en": "And when kana heard that, she went,"
+    },
+    {
+      "line": 7,
+      "en": "\"Huh? Do we even have anyone with a name that painfully ordinary?\""
+    },
+    {
+      "line": 8,
+      "en": "while staring right at me with a smug grin."
+    },
+    {
+      "line": 9,
+      "en": "The look on that brat's face..."
+    },
+    {
+      "line": 10,
+      "en": "I'm getting furious all over again just thinking about it."
+    },
+    {
+      "line": 11,
+      "en": "Though I'm also furious at online shopping sites that won't let me register as Frantiska."
+    },
+    {
+      "line": 12,
+      "en": "That is all."
+    },
+    {
+      "line": 13,
+      "en": "Goodbye, then."
+    }
+  ]
+}

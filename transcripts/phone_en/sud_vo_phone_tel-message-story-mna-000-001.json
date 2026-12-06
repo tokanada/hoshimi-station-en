@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-message-story-mna-000-001",
+  "character_id": "char-mna",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:22:39+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo. Hey, it just popped into my head, but remember how surprising it was when the rain stopped after I sang at the Hoshimi Festival?"
+    },
+    {
+      "line": 2,
+      "en": "I mean, it was probably just a coincidence, but everyone still talks about that day as the \"Starfall Miracle,\" you know. Nothing makes me happier than that."
+    },
+    {
+      "line": 3,
+      "en": "I don't think I'll ever forget that night."
+    },
+    {
+      "line": 4,
+      "en": "Ah, I wonder if another miracle like that could happen again."
+    },
+    {
+      "line": 5,
+      "en": "Please, god of luck!"
+    },
+    {
+      "line": 6,
+      "en": "Whoops, sorry for making you listen to me reminisce."
+    },
+    {
+      "line": 7,
+      "en": "Anyway, see you at the office!"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-mei-05-fest-02",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:58:03+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager! The new song's MV was a huge hit at school too!"
+    },
+    {
+      "line": 2,
+      "en": "Fans came all the way to my classroom and praised it tons! Someone even told me, \"I've become a fan too!\""
+    },
+    {
+      "line": 3,
+      "en": "But before I knew it, more and more people kept gathering around, and my whole break was over just from listening to everyone talk!"
+    },
+    {
+      "line": 4,
+      "en": "Still though, since they were kids at my school I didn't even know,"
+    },
+    {
+      "line": 5,
+      "en": "getting to learn their names and chat about what clubs they're in and stuff was super fun!"
+    },
+    {
+      "line": 6,
+      "en": "I might've just made a hundred friends!"
+    },
+    {
+      "line": 7,
+      "en": "I heard tons of funny stories too, so I'll tell you all about them next time, Manager!"
+    },
+    {
+      "line": 8,
+      "en": "Anyway, bye-bye!"
+    }
+  ]
+}

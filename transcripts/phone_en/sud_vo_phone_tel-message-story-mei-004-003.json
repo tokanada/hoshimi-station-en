@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-message-story-mei-004-003",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:22:11+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo? It's Mei!"
+    },
+    {
+      "line": 2,
+      "en": "So about my friend who's allergic to cats, I just had a great idea!"
+    },
+    {
+      "line": 3,
+      "en": "I can just put cat ears on my head and play with them!"
+    },
+    {
+      "line": 4,
+      "en": "I play with kitties all the time, so I'm sure they'll warm right up to me, meow~!"
+    },
+    {
+      "line": 5,
+      "en": "Hm? You don't think that'd make them happy, meow~?"
+    },
+    {
+      "line": 6,
+      "en": "Oh, I got it!"
+    },
+    {
+      "line": 7,
+      "en": "How about a full cat costume instead of just cat ears!"
+    },
+    {
+      "line": 8,
+      "en": "That's way more cat-like, right!"
+    },
+    {
+      "line": 9,
+      "en": "If I go \"purr-meow~\", I bet they'll totally love it, meow!"
+    },
+    {
+      "line": 10,
+      "en": "Eeeh?! That doesn't feel right either!"
+    },
+    {
+      "line": 11,
+      "en": "Hmm..."
+    },
+    {
+      "line": 12,
+      "en": "It's tough, but I'll keep thinking real hard about it!"
+    },
+    {
+      "line": 13,
+      "en": "I'll call you again later! Bye-byeee!"
+    }
+  ]
+}

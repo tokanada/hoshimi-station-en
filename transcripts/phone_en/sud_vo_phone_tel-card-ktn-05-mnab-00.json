@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-ktn-05-mnab-00",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:57:36+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Thank you for your hard work today. How was today's show?"
+    },
+    {
+      "line": 2,
+      "en": "Um, I was just wondering what my onee-chan would have said if she'd seen today's show."
+    },
+    {
+      "line": 3,
+      "en": "W-Well, like on that birthday before, I bet she would have hugged me and bawled her eyes out again."
+    },
+    {
+      "line": 4,
+      "en": "I can even picture the warm looks on everyone's faces, which makes it even more embarrassing."
+    },
+    {
+      "line": 5,
+      "en": "I'm glad she'd be so moved by it, though."
+    },
+    {
+      "line": 6,
+      "en": "To be honest, it used to hurt to even think about the amusement park, too, but lately I feel like I've finally made it a good memory."
+    },
+    {
+      "line": 7,
+      "en": "Because that day really was so much fun."
+    },
+    {
+      "line": 8,
+      "en": "Tomorrow we begin preparing for the next show, right? Yes."
+    },
+    {
+      "line": 9,
+      "en": "Not to push myself too hard, right?"
+    },
+    {
+      "line": 10,
+      "en": "I'll be careful. Well then, goodbye."
+    },
+    {
+      "line": 11,
+      "en": "See you tomorrow."
+    }
+  ]
+}

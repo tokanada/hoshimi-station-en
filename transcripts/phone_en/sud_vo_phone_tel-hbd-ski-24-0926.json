@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-hbd-ski-24-0926",
+  "character_id": "char-ski",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:16:06+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, thank you for your hard work."
+    },
+    {
+      "line": 2,
+      "en": "Once again, thank you very much for the birthday present."
+    },
+    {
+      "line": 3,
+      "en": "If I may get right to the point, please let me verify your likes and preferences, Manager."
+    },
+    {
+      "line": 4,
+      "en": "There are always energy drink bottles on your desk, though I take it you don't drink them out of preference..."
+    },
+    {
+      "line": 5,
+      "en": "Ah, you don't."
+    },
+    {
+      "line": 6,
+      "en": "And as for coffee, you don't drink a specific brand either..."
+    },
+    {
+      "line": 7,
+      "en": "Ah, you don't. I see."
+    },
+    {
+      "line": 8,
+      "en": "And as for clothes, I never see you in anything other than a suit, either."
+    },
+    {
+      "line": 9,
+      "en": "Hmm, it seems I'll need to conduct another investigation into your preferences, Manager."
+    },
+    {
+      "line": 10,
+      "en": "I've decided to observe you for a while."
+    },
+    {
+      "line": 11,
+      "en": "Tomorrow happens to be a day off, so I'll be taking my time to observe you thoroughly."
+    },
+    {
+      "line": 12,
+      "en": "Hehe, please be prepared."
+    },
+    {
+      "line": 13,
+      "en": "Goodbye for now."
+    }
+  ]
+}

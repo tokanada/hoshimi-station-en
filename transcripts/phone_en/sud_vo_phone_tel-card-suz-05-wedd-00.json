@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-suz-05-wedd-00",
+  "character_id": "char-suz",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:08:41+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager, do listen to this! When I tried on the wedding dress made for the photo shoot the other day, the waist was so tight it was hard to breathe. Since I am in my growth spurt, my figure must be maturing into an adult's day by day! I could truly feel how much I've grown."
+    },
+    {
+      "line": 2,
+      "en": "Eh? Are you asking if growth is the only reason the waist is tight?"
+    },
+    {
+      "line": 3,
+      "en": "Of course it is! There could be no other reason whatsoever!"
+    },
+    {
+      "line": 4,
+      "en": "Even so, knowing I won't be able to wear it once I grow,"
+    },
+    {
+      "line": 5,
+      "en": "Father truly is remarkable for having a dress custom-made."
+    },
+    {
+      "line": 6,
+      "en": "By the way, when Father saw a photo of me as a bride in the wedding dress,"
+    },
+    {
+      "line": 7,
+      "en": "he wept with joy, saying it was well worth having it made."
+    },
+    {
+      "line": 8,
+      "en": "Honestly, he adores his daughter far too much. It's quite troubling!"
+    },
+    {
+      "line": 9,
+      "en": "Until next time, then."
+    }
+  ]
+}

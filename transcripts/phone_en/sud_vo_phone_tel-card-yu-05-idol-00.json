@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-yu-05-idol-00",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:10:09+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Well, hello there~ Good work today, Manager."
+    },
+    {
+      "line": 2,
+      "en": "Say, I wanted to talk a little about manga."
+    },
+    {
+      "line": 3,
+      "en": "Remember that super entertaining hot-blooded sports idol manga you recommended to me a while back, Manager?"
+    },
+    {
+      "line": 4,
+      "en": "I've trusted your taste ever since."
+    },
+    {
+      "line": 5,
+      "en": "So next time, I'll bring my picks too--want to swap manga recommendations?"
+    },
+    {
+      "line": 6,
+      "en": "My top pick right now is this one! Bam!"
+    },
+    {
+      "line": 7,
+      "en": "But this little swap is a secret just between you and me, Manager."
+    },
+    {
+      "line": 8,
+      "en": "Hm? Why's it a secret?"
+    },
+    {
+      "line": 9,
+      "en": "Whew, how unromantic. I want to share a secret or two with you too, Manager."
+    },
+    {
+      "line": 10,
+      "en": "I'll be counting on you, then. See ya~"
+    }
+  ]
+}

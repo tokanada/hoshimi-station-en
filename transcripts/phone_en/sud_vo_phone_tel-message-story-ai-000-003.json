@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-ai-000-003",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:18:53+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, thank you for your hard work. Sorry for calling out of the blue. I tried asking Rio-san for advice about what we talked about the other day."
+    },
+    {
+      "line": 2,
+      "en": "And just like you said, Manager, she told me that being able to pay attention to that is a sign of growth."
+    },
+    {
+      "line": 3,
+      "en": "And also, she told me not to overthink my expressions either, and that just being my usual self is fine."
+    },
+    {
+      "line": 4,
+      "en": "She said that rather than forcing something unnatural, I should just convey my feelings directly."
+    },
+    {
+      "line": 5,
+      "en": "I'm so relieved."
+    },
+    {
+      "line": 6,
+      "en": "Please look forward to the next live battle."
+    },
+    {
+      "line": 7,
+      "en": "I'll show you!"
+    },
+    {
+      "line": 8,
+      "en": "Well then, goodbye."
+    }
+  ]
+}

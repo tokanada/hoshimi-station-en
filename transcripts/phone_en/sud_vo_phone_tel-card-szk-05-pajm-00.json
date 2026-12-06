@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-card-szk-05-pajm-00",
+  "character_id": "char-szk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:09:38+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Good work today, Manager."
+    },
+    {
+      "line": 2,
+      "en": "I told you I'd let you hear my song about changing into pajamas, right?"
+    },
+    {
+      "line": 3,
+      "en": "I haven't had the chance since then, so could you listen to it now?"
+    },
+    {
+      "line": 4,
+      "en": "Thank you. Okay, I'll sing it."
+    },
+    {
+      "line": 5,
+      "en": "Pajaaa"
+    },
+    {
+      "line": 6,
+      "en": "maaaaa"
+    },
+    {
+      "line": 7,
+      "en": "Huh? Manager, are you listening?"
+    },
+    {
+      "line": 8,
+      "en": "Wait? It really does make you sleepy because it's slow? Even though it's only the beginning."
+    },
+    {
+      "line": 9,
+      "en": "It's a good thing that this song makes you sleepy, though"
+    },
+    {
+      "line": 10,
+      "en": "if everyone falls asleep before changing into their pajamas, that'll be a problem, right?"
+    },
+    {
+      "line": 11,
+      "en": "I'll have to rethink the lyrics and melody."
+    },
+    {
+      "line": 12,
+      "en": "See you later, then."
+    }
+  ]
+}

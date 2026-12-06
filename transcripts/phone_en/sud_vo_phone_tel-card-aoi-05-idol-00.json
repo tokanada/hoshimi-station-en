@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-aoi-05-idol-00",
+  "character_id": "char-aoi",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:50:58+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hey there, it's me, it's me."
+    },
+    {
+      "line": 2,
+      "en": "Big brother, wire ¥10,000 right away to the account I'm about to tell you."
+    },
+    {
+      "line": 3,
+      "en": "Huh? I feel like I've said this before. What was it again?"
+    },
+    {
+      "line": 4,
+      "en": "Oh well. So, what was it?"
+    },
+    {
+      "line": 5,
+      "en": "Ah, right, right, I remember now."
+    },
+    {
+      "line": 6,
+      "en": "I'm going to enter a game tournament soon. Is that okay?"
+    },
+    {
+      "line": 7,
+      "en": "Not for work, it's personal."
+    },
+    {
+      "line": 8,
+      "en": "There's annoying paperwork for that? Why?"
+    },
+    {
+      "line": 9,
+      "en": "You're the one who recommended the game to me in the first place, so"
+    },
+    {
+      "line": 10,
+      "en": "I'd hope you could turn a blind eye to at least this much."
+    },
+    {
+      "line": 11,
+      "en": "Yeah, I'll leave the paperwork to you then. Bye-bye."
+    }
+  ]
+}

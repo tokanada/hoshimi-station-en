@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-ai-05-chna-01",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:49:44+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Manager, thank you for your hard work. Something really happy happened, so I couldn't help giving you a call."
+    },
+    {
+      "line": 2,
+      "en": "I was watching a broadcast of a DD Pro Wrestling match, and Tank Okamoto-san made his entrance holding up a poster of me!"
+    },
+    {
+      "line": 3,
+      "en": "I was really surprised."
+    },
+    {
+      "line": 4,
+      "en": "And what's even more surprising is that after our match, it seems Tank Okamoto-san became a huge fan of LizNoir,"
+    },
+    {
+      "line": 5,
+      "en": "so he's even been quietly coming to our concerts and events to cheer us on."
+    },
+    {
+      "line": 6,
+      "en": "Maybe next time I could hold up a poster of Tank Okamoto-san at a concert to thank him..."
+    },
+    {
+      "line": 7,
+      "en": "I suppose that's probably out of the question, isn't it?"
+    },
+    {
+      "line": 8,
+      "en": "Oh, I know! Since I got tickets to an upcoming DD Pro Wrestling match,"
+    },
+    {
+      "line": 9,
+      "en": "let's go cheer on Tank Okamoto-san together!"
+    },
+    {
+      "line": 10,
+      "en": "It's a promise, okay?"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-card-smr-05-nurs-00",
+  "character_id": "char-smr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:07:29+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "G-Good work today~ Actually, um, *sniffle*, I've had a bit of a cold since yesterday, and I'm feeling a little feverish."
+    },
+    {
+      "line": 2,
+      "en": "So, I'll still do the interview, but I was hoping I could sit out the lesson afterward."
+    },
+    {
+      "line": 3,
+      "en": "Huh? \"I'll postpone the interview too, so go get some sleep.\" Really, is that okay? *sniffle*"
+    },
+    {
+      "line": 4,
+      "en": "Is there anything you think you can eat?"
+    },
+    {
+      "line": 5,
+      "en": "Hmm... I don't really have much of an appetite, but..."
+    },
+    {
+      "line": 6,
+      "en": "..."
+    },
+    {
+      "line": 7,
+      "en": "I think I could manage some rice porridge or smooth jelly."
+    },
+    {
+      "line": 8,
+      "en": "Anything else you want me to do..."
+    },
+    {
+      "line": 9,
+      "en": "I was hoping you could bring some jelly to the dorm."
+    },
+    {
+      "line": 10,
+      "en": "And then, I was hoping you could take care of me this time, Manager..."
+    },
+    {
+      "line": 11,
+      "en": "\"Isn't your fever going up?\" Maybe so."
+    },
+    {
+      "line": 12,
+      "en": "Well then, I'll head back to the dorm now. I'll be waiting~"
+    }
+  ]
+}

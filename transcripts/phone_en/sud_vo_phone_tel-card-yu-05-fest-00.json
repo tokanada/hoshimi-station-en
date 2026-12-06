@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-yu-05-fest-00",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:09:53+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? It's me, it's me."
+    },
+    {
+      "line": 2,
+      "en": "Hey, if you stay quiet, this really is going to sound like a scam call."
+    },
+    {
+      "line": 3,
+      "en": "I'm counting on you to jump in with a proper retort."
+    },
+    {
+      "line": 4,
+      "en": "Geez, thanks to you, Manager, our timing is all off, and I can't even get to the main point."
+    },
+    {
+      "line": 5,
+      "en": "Huh? What am I calling about?"
+    },
+    {
+      "line": 6,
+      "en": "W-Well, uh, the thing is..."
+    },
+    {
+      "line": 7,
+      "en": "When you took care of me the other day, I was really happy, and I'm so grateful."
+    },
+    {
+      "line": 8,
+      "en": "I just felt like no matter how many times I thank you, it still wouldn't be enough."
+    },
+    {
+      "line": 9,
+      "en": "Ah, I was supposed to say that way more smoothly, too, but once I overthink it, my rhythm gets all thrown off."
+    },
+    {
+      "line": 10,
+      "en": "Oh well. Let's both give it our all on set tomorrow, okay? Bye-bye."
+    }
+  ]
+}

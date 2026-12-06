@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-message-story-mhk-000-002",
+  "character_id": "char-mhk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:22:10+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. Normally I'd handle this on my own, but since things look like they might get complicated, I thought I should let you know as well, Manager."
+    },
+    {
+      "line": 2,
+      "en": "The truth is, I get invited out to meals by people in the industry quite often."
+    },
+    {
+      "line": 3,
+      "en": "Ah, yes, men. And always older gentlemen, at that."
+    },
+    {
+      "line": 4,
+      "en": "Of course, I have no intention of leaving myself open to that. I don't have the slightest interest in anything of the sort."
+    },
+    {
+      "line": 5,
+      "en": "Oh, and yesterday at the TV station, a producer invited me out too. I turned him down politely on the spot, but he's been relentless with his messages since then."
+    },
+    {
+      "line": 6,
+      "en": "Um, the contents are a bit much, too."
+    },
+    {
+      "line": 7,
+      "en": "He's a higher-up at the station, so I won't dismiss him outright, but if these messages keep going, could I ask for your help in handling it?"
+    },
+    {
+      "line": 8,
+      "en": "I'll be in touch again. Goodbye."
+    }
+  ]
+}

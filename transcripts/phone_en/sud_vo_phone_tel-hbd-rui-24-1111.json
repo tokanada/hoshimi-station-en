@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-hbd-rui-24-1111",
+  "character_id": "char-rui",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:15:48+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? I'm sorry for calling so suddenly. It's just, there's something I really had to ask about. Um, well..."
+    },
+    {
+      "line": 2,
+      "en": "When it comes to birthday presents, you give them to everyone, of course, right? To all the idols at the agency."
+    },
+    {
+      "line": 3,
+      "en": "That's right. I always put my gratitude into them."
+    },
+    {
+      "line": 4,
+      "en": "R-R-Right, of course."
+    },
+    {
+      "line": 5,
+      "en": "Naturally, that goes without saying."
+    },
+    {
+      "line": 6,
+      "en": "That's just the kind of person you are, Manager."
+    },
+    {
+      "line": 7,
+      "en": "What's this about?"
+    },
+    {
+      "line": 8,
+      "en": "It's nothing."
+    },
+    {
+      "line": 9,
+      "en": "It's just something on my mind, so please don't worry about it."
+    },
+    {
+      "line": 10,
+      "en": "Still, today's present..."
+    },
+    {
+      "line": 11,
+      "en": "I was really happy with it."
+    },
+    {
+      "line": 12,
+      "en": "Well then, see you at the office."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-suz-05-idol-00",
+  "character_id": "char-suz",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:08:06+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. You are free to talk, I trust?"
+    },
+    {
+      "line": 2,
+      "en": "I have a little announcement to make today."
+    },
+    {
+      "line": 3,
+      "en": "In fact, my savings have reached my target amount!"
+    },
+    {
+      "line": 4,
+      "en": "Come now, praise me! Praise me!"
+    },
+    {
+      "line": 5,
+      "en": "Honestly, saving money was a first even for me."
+    },
+    {
+      "line": 6,
+      "en": "Do you remember the chair I graciously bought for you back then?"
+    },
+    {
+      "line": 7,
+      "en": "Compared to back then, I have certainly grown."
+    },
+    {
+      "line": 8,
+      "en": "Well, that is all."
+    },
+    {
+      "line": 9,
+      "en": "Now then, I am off to go splurge all of these savings in one grand spree!"
+    }
+  ]
+}

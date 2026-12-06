@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-suntory-mei-22-1004",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:28:04+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo! It's Mei!"
+    },
+    {
+      "line": 2,
+      "en": "Manager, you're at the office right now, right?"
+    },
+    {
+      "line": 3,
+      "en": "You know, I found a drink that looks suuuper energizing!"
+    },
+    {
+      "line": 4,
+      "en": "Let's see..."
+    },
+    {
+      "line": 5,
+      "en": "Dekavita C!"
+    },
+    {
+      "line": 6,
+      "en": "Apparently it's called that because it's huge and has vitamin C in it!"
+    },
+    {
+      "line": 7,
+      "en": "Sounds like it'll give you a real boost, right?"
+    },
+    {
+      "line": 8,
+      "en": "Since I found it, I thought I'd give you one as a present, Manager!"
+    },
+    {
+      "line": 9,
+      "en": "You're always working so hard, so it's a reward from me!"
+    },
+    {
+      "line": 10,
+      "en": "Huh?! You bought something too, Manager?"
+    },
+    {
+      "line": 11,
+      "en": "I wonder what it is--maybe it's the exact same thing!"
+    },
+    {
+      "line": 12,
+      "en": "I'm heading over right now, so wait for me! See ya!"
+    }
+  ]
+}

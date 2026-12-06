@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-ngs-05-fest-02",
+  "character_id": "char-ngs",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:59:58+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. Thank you for your hard work."
+    },
+    {
+      "line": 2,
+      "en": "Thank you for making time for us to visit Mana-san's grave the other day."
+    },
+    {
+      "line": 3,
+      "en": "Standing in front of Mana-san's grave brought back memories of when we were giving it our all in Hoshimi City, and it made me feel kind of wistful."
+    },
+    {
+      "line": 4,
+      "en": "Each of the five of us has different feelings toward Mana-san, but we all love her just the same,"
+    },
+    {
+      "line": 5,
+      "en": "so I think we kept our hands together in prayer for so long precisely because we had so much to say to her in our hearts."
+    },
+    {
+      "line": 6,
+      "en": "Also, watching Kotono-chan update Mana-san on how things are going, she looked so much more mature than before,"
+    },
+    {
+      "line": 7,
+      "en": "and I felt like she's become even more charming. Let's make time to go talk with Mana-san again, okay?"
+    },
+    {
+      "line": 8,
+      "en": "Well then."
+    }
+  ]
+}

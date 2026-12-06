@@ -1,0 +1,64 @@
+{
+  "telephone_id": "tel-suntory-suz-22-1004",
+  "character_id": "char-suz",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:28:41+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. Where are you right now?"
+    },
+    {
+      "line": 2,
+      "en": "J-Just tell me. I have important business with you."
+    },
+    {
+      "line": 3,
+      "en": "Ahem. I purchased a drink just a moment ago, and while I was at it, I bought one for you as well, Manager."
+    },
+    {
+      "line": 4,
+      "en": "You cannot fool my eyes."
+    },
+    {
+      "line": 5,
+      "en": "You've seemed quite exhausted lately, Manager."
+    },
+    {
+      "line": 6,
+      "en": "Besides, looking out for my manager from time to time is an idol's duty,"
+    },
+    {
+      "line": 7,
+      "en": "so you would do well to accept it with gratitude."
+    },
+    {
+      "line": 8,
+      "en": "Wh-What is it?"
+    },
+    {
+      "line": 9,
+      "en": "This is a treat from none other than Suzu Narumiya, you know!"
+    },
+    {
+      "line": 10,
+      "en": "If you take it now, I'll even include my autograph!"
+    },
+    {
+      "line": 11,
+      "en": "You still don't want it even then?"
+    },
+    {
+      "line": 12,
+      "en": "Oh, enough! Just be quiet and accept it, please!"
+    },
+    {
+      "line": 13,
+      "en": "I am coming over to you right now."
+    },
+    {
+      "line": 14,
+      "en": "Until then."
+    }
+  ]
+}

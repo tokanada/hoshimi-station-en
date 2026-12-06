@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-message-story-skr-004-003",
+  "character_id": "char-skr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:25:26+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello! Thanks for all your hard work today!"
+    },
+    {
+      "line": 2,
+      "en": "Well then, let's jump right in and get started!"
+    },
+    {
+      "line": 3,
+      "en": "Category game: things we love about Kotono-chan!"
+    },
+    {
+      "line": 4,
+      "en": "Ooh, ooh! She's cool!"
+    },
+    {
+      "line": 5,
+      "en": "Yes, yes! Go ahead!"
+    },
+    {
+      "line": 6,
+      "en": "Ooh, ooh! She's cute when she gets shy!"
+    },
+    {
+      "line": 7,
+      "en": "Ooh, ooh! She's cute even when she's not shy!"
+    },
+    {
+      "line": 8,
+      "en": "Ooh, ooh! She's cute all the time!"
+    },
+    {
+      "line": 9,
+      "en": "Huh? Wait?"
+    },
+    {
+      "line": 10,
+      "en": "Whoa! I'm sorry! I got all carried away just like Nagisa-chan~!"
+    },
+    {
+      "line": 11,
+      "en": "But that just proves how charming Kotono-chan is, right?"
+    },
+    {
+      "line": 12,
+      "en": "Let's take our time and play properly next time!"
+    },
+    {
+      "line": 13,
+      "en": "Bye for now!"
+    }
+  ]
+}

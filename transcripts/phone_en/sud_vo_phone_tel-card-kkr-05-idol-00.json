@@ -1,0 +1,36 @@
+{
+  "telephone_id": "tel-card-kkr-05-idol-00",
+  "character_id": "char-kkr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:55:05+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. Good work today."
+    },
+    {
+      "line": 2,
+      "en": "Today's job was really fun, wasn't it?"
+    },
+    {
+      "line": 3,
+      "en": "Somehow, it felt so different from being on a job with Rio-san and Aoi-san."
+    },
+    {
+      "line": 4,
+      "en": "It was refreshing, like breaking free from my senpais' reign of terror,"
+    },
+    {
+      "line": 5,
+      "en": "and personally, I wouldn't mind at all if you got me more solo jobs like this."
+    },
+    {
+      "line": 6,
+      "en": "I'm counting on you."
+    },
+    {
+      "line": 7,
+      "en": "Bye for now."
+    }
+  ]
+}

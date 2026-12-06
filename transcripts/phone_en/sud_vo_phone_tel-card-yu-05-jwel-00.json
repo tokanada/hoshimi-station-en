@@ -1,0 +1,76 @@
+{
+  "telephone_id": "tel-card-yu-05-jwel-00",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:10:40+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Do you have a minute? I'm in a bit of trouble."
+    },
+    {
+      "line": 2,
+      "en": "No, it's not an incident, please calm down."
+    },
+    {
+      "line": 3,
+      "en": "I'm the one who needs to calm down?"
+    },
+    {
+      "line": 4,
+      "en": "You're right, sorry about that."
+    },
+    {
+      "line": 5,
+      "en": "Um, actually, the two from Naniwa Omoshiro Gosokkyu invited me themselves to appear as a guest on their radio show."
+    },
+    {
+      "line": 6,
+      "en": "What should I do?"
+    },
+    {
+      "line": 7,
+      "en": "If I go on a radio show hosted by a comedy duo,"
+    },
+    {
+      "line": 8,
+      "en": "if I go on it..."
+    },
+    {
+      "line": 9,
+      "en": "this time for sure, a scout is going to come for me."
+    },
+    {
+      "line": 10,
+      "en": "Huh? What was that weird Kansai dialect?"
+    },
+    {
+      "line": 11,
+      "en": "A tsukkomi, you say..."
+    },
+    {
+      "line": 12,
+      "en": "It's not like I was waiting for a tsukkomi or anything."
+    },
+    {
+      "line": 13,
+      "en": "You really are a strange one."
+    },
+    {
+      "line": 14,
+      "en": "Anyway, it's okay for me to go on the show, right?"
+    },
+    {
+      "line": 15,
+      "en": "Understood."
+    },
+    {
+      "line": 16,
+      "en": "It makes me happy to be recognized, no matter the field."
+    },
+    {
+      "line": 17,
+      "en": "Bye now."
+    }
+  ]
+}

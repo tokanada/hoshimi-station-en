@@ -1,0 +1,40 @@
+{
+  "telephone_id": "tel-card-mei-05-mizg-01",
+  "character_id": "char-mei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:58:18+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Remember during the summer fest when the two of us went out after the live show?"
+    },
+    {
+      "line": 2,
+      "en": "I wonder if you noticed how I was feeling back then."
+    },
+    {
+      "line": 3,
+      "en": "Yep, that's actually true."
+    },
+    {
+      "line": 4,
+      "en": "You see, I want to eat donuts anytime, no matter what!"
+    },
+    {
+      "line": 5,
+      "en": "I can totally eat donuts with rice, you know!"
+    },
+    {
+      "line": 6,
+      "en": "So please keep bringing them as treats from now on, okay?"
+    },
+    {
+      "line": 7,
+      "en": "It's super important, so I figured I'd at least make sure to tell you that!"
+    },
+    {
+      "line": 8,
+      "en": "See ya~"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "telephone_id": "tel-card-suz-05-fest-02",
+  "character_id": "char-suz",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:07:57+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager? The other day, I asked fran-san for advice on being a center, and"
+    },
+    {
+      "line": 2,
+      "en": "she told me, \"Our heights and figures are far too different for that to be of any use to you, Suzu,\""
+    },
+    {
+      "line": 3,
+      "en": "so, having no other choice, I secretly tailed fran-san to see if I could find any clues."
+    },
+    {
+      "line": 4,
+      "en": "And then, I saw her stocking up on bean sprouts at a discount supermarket."
+    },
+    {
+      "line": 5,
+      "en": "Could some secret to being a center be hidden within those bean sprouts?"
+    },
+    {
+      "line": 6,
+      "en": "Eh? Maybe it's important to eat vegetables without being picky?"
+    },
+    {
+      "line": 7,
+      "en": "I-I do eat them properly myself, you know!"
+    },
+    {
+      "line": 8,
+      "en": "Well, I wasn't able to figure out the answer, though,"
+    },
+    {
+      "line": 9,
+      "en": "I shall continue aiming for the throne of the absolute center!"
+    },
+    {
+      "line": 10,
+      "en": "Now then, I shall take my leave."
+    }
+  ]
+}

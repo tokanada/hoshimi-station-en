@@ -1,0 +1,24 @@
+{
+  "telephone_id": "tel-message-story-szk-001-003",
+  "character_id": "char-szk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:26:44+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Um, the web radio show went live, so I gave it a listen. I was surprised they used my \"Relatable Idol MC Moments\" just as it was."
+    },
+    {
+      "line": 2,
+      "en": "Even number 37, which the host was taken aback by that day--\"fake smiling on variety shows\"--was left in as-is."
+    },
+    {
+      "line": 3,
+      "en": "Still, if you can ask the staff whether it was really okay, let me know. That's all."
+    },
+    {
+      "line": 4,
+      "en": "See you."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-hbd-rei-22-0308",
+  "character_id": "char-rei",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:14:59+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. I'm sorry."
+    },
+    {
+      "line": 2,
+      "en": "It's not that I don't want to wear this training wear."
+    },
+    {
+      "line": 3,
+      "en": "Um..."
+    },
+    {
+      "line": 4,
+      "en": "I just wanted to keep it nice and clean for a while."
+    },
+    {
+      "line": 5,
+      "en": "And then wear it someday when I really want to fire myself up."
+    },
+    {
+      "line": 6,
+      "en": "That defeats the purpose of practice wear?"
+    },
+    {
+      "line": 7,
+      "en": "Jeez, since you went out of your way to buy it for me, Manager, I'm saying it feels too precious to wear. I was actually pretty happy about it."
+    },
+    {
+      "line": 8,
+      "en": "Honestly, please don't make me spell everything out."
+    },
+    {
+      "line": 9,
+      "en": "Keep this a secret from everyone, okay?"
+    },
+    {
+      "line": 10,
+      "en": "I won't forgive you if you tell them."
+    },
+    {
+      "line": 11,
+      "en": "Well then, farewell."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-yu-001-001",
+  "character_id": "char-yu",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:27:05+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hellooo, could you hear me out for a sec? I just did an interview, and the interviewer kept insisting on things like, \"So, Suzumura-san, do you really eat stuff like takoyaki and ikayaki every day?\" and \"Alright then, let's wrap up with a quick joke from you!\""
+    },
+    {
+      "line": 2,
+      "en": "That's Osaka, though."
+    },
+    {
+      "line": 3,
+      "en": "It's a little different from Kyoto, you know."
+    },
+    {
+      "line": 4,
+      "en": "People get them mixed up a lot, so..."
+    },
+    {
+      "line": 5,
+      "en": "I'd like us to have a strategy meeting about it next time."
+    },
+    {
+      "line": 6,
+      "en": "Catch you later."
+    }
+  ]
+}

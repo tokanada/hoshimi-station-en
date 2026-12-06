@@ -1,0 +1,64 @@
+{
+  "telephone_id": "tel-card-ai-05-arab-00",
+  "character_id": "char-ai",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:49:58+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Manager, please listen to me. Kokoro is being awful."
+    },
+    {
+      "line": 2,
+      "en": "It was nice that she watched the broadcast of \"World Festival Blitz\" the other day, but"
+    },
+    {
+      "line": 3,
+      "en": "apparently she was shocked by how the fish I was eating on that show looked, and"
+    },
+    {
+      "line": 4,
+      "en": "ever since then, she sometimes calls me \"Ai-chan the Bizarre-Food Lover.\" Isn't that terrible?"
+    },
+    {
+      "line": 5,
+      "en": "Huh? She's worried about me in her own way?"
+    },
+    {
+      "line": 6,
+      "en": "Hmm, now that I think about it, it's true..."
+    },
+    {
+      "line": 7,
+      "en": "\"You should only eat appetizing-looking fish in Japan,\" or"
+    },
+    {
+      "line": 8,
+      "en": "\"Be careful with expiration dates\"--"
+    },
+    {
+      "line": 9,
+      "en": "I did think she was saying some strange things."
+    },
+    {
+      "line": 10,
+      "en": "I see. So Kokoro was worried about me in her own way."
+    },
+    {
+      "line": 11,
+      "en": "I'm going to go talk to Kokoro."
+    },
+    {
+      "line": 12,
+      "en": "I'll tell her, \"My favorite food isn't fish dishes,"
+    },
+    {
+      "line": 13,
+      "en": "it's ramen!\""
+    },
+    {
+      "line": 14,
+      "en": "Well then, excuse me."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "telephone_id": "tel-card-skr-05-fest-03",
+  "character_id": "char-skr",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:05:48+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello, Manager. Do you have a moment right now?"
+    },
+    {
+      "line": 2,
+      "en": "Actually, Manager, there's something I wanted to tell you."
+    },
+    {
+      "line": 3,
+      "en": "Um..."
+    },
+    {
+      "line": 4,
+      "en": "Thank you so much for always supporting me!"
+    },
+    {
+      "line": 5,
+      "en": "Going through this tour made me want to thank you all over again..."
+    },
+    {
+      "line": 6,
+      "en": "Also, when things get tough, I really want you to tell us!"
+    },
+    {
+      "line": 7,
+      "en": "Watching you handle all the logistics nonstop is pretty funny too, Manager, but"
+    },
+    {
+      "line": 8,
+      "en": "I'd really love for you to rely on us more, you know?"
+    },
+    {
+      "line": 9,
+      "en": "Hehehe."
+    },
+    {
+      "line": 10,
+      "en": "Because everyone loves you so much, Manager."
+    },
+    {
+      "line": 11,
+      "en": "Yes, let's keep doing our best together from here on out, okay?"
+    },
+    {
+      "line": 12,
+      "en": "Bye for now!"
+    }
+  ]
+}

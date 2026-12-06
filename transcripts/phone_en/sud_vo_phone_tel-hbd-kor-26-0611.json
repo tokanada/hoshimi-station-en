@@ -1,0 +1,60 @@
+{
+  "telephone_id": "tel-hbd-kor-26-0611",
+  "character_id": "char-kor",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:13:17+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello? Oh, right, thank you again for the present."
+    },
+    {
+      "line": 2,
+      "en": "Anyway, about my parents... Well, they were contacted once in the past about my debt, and ever since then, they fret over me endlessly whenever we see each other."
+    },
+    {
+      "line": 3,
+      "en": "I'm a full-grown adult and have no intention of troubling them, yet"
+    },
+    {
+      "line": 4,
+      "en": "to my parents, it's like I'll always be a child."
+    },
+    {
+      "line": 5,
+      "en": "Well, I suppose it can't be helped."
+    },
+    {
+      "line": 6,
+      "en": "Still, talking about it like this"
+    },
+    {
+      "line": 7,
+      "en": "makes me feel like seeing them once in a while might not be so bad."
+    },
+    {
+      "line": 8,
+      "en": "At New Year's, if I coax my dad a little,"
+    },
+    {
+      "line": 9,
+      "en": "he'll slip me some New Year's money on the sly,"
+    },
+    {
+      "line": 10,
+      "en": "and he might even give me a present for my birthday, too."
+    },
+    {
+      "line": 11,
+      "en": "Mm, I like that. Perhaps I shall see them on New Year's and my birthday."
+    },
+    {
+      "line": 12,
+      "en": "Huh? Oh, I'll be a dutiful daughter as well, of course. How rude of you."
+    },
+    {
+      "line": 13,
+      "en": "Until next time, then."
+    }
+  ]
+}

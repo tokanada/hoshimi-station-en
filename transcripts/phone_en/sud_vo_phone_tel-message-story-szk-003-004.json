@@ -1,0 +1,32 @@
+{
+  "telephone_id": "tel-message-story-szk-003-004",
+  "character_id": "char-szk",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T08:26:37+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Hello. A few people saw that fishing broadcast the other day and, um, came up to talk to me."
+    },
+    {
+      "line": 2,
+      "en": "They said they liked my handi... my handling, and my attitude toward fishing. I'm really happy, though my fanbase might've gotten older."
+    },
+    {
+      "line": 3,
+      "en": "Still, an idol who appeals to the M3 demographic too... isn't bad, I think."
+    },
+    {
+      "line": 4,
+      "en": "So I'll give my all to both being an idol and fishing."
+    },
+    {
+      "line": 5,
+      "en": "Well then, bye."
+    },
+    {
+      "line": 6,
+      "en": "I'll come back flying a big-catch flag."
+    }
+  ]
+}

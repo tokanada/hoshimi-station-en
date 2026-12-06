@@ -1,0 +1,52 @@
+{
+  "telephone_id": "tel-card-aoi-05-miku-01",
+  "character_id": "char-aoi",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:51:07+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Ah, Manager-kun. Recording finally wrapped up. I'm planning to head back to the office now."
+    },
+    {
+      "line": 2,
+      "en": "I thought it felt cold today, and now it's even snowing. My clothes are going to get wet like this."
+    },
+    {
+      "line": 3,
+      "en": "Times like this make me miss Hokkaido. The snow there is powdery, so it'd just fall right off if you brushed it."
+    },
+    {
+      "line": 4,
+      "en": "Oh, by the way, did I never thank you for that disposable hand warmer in Hokkaido?"
+    },
+    {
+      "line": 5,
+      "en": "You know, when we went for a walk together at dawn and you pushed it onto me. Even though you were way colder than I was, I ended up taking it from you, so I felt bad about that."
+    },
+    {
+      "line": 6,
+      "en": "As a thank-you as well, I'll buy something to eat on my way back. What do you want?"
+    },
+    {
+      "line": 7,
+      "en": "Oh, anything's fine?"
+    },
+    {
+      "line": 8,
+      "en": "Well, then maybe I'll get some convenience store oden,"
+    },
+    {
+      "line": 9,
+      "en": "since I want to warm up too."
+    },
+    {
+      "line": 10,
+      "en": "Anyway, my taxi's here, so I'll hang up for now."
+    },
+    {
+      "line": 11,
+      "en": "See you in a bit."
+    }
+  ]
+}

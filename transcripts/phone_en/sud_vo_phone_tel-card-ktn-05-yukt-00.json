@@ -1,0 +1,44 @@
+{
+  "telephone_id": "tel-card-ktn-05-yukt-00",
+  "character_id": "char-ktn",
+  "model": "gemini-4-hydrogen",
+  "translated_at": "2026-12-06T07:57:52+00:00",
+  "lines": [
+    {
+      "line": 1,
+      "en": "Manager, thank you for your hard work. I'm glad to hear the Hoshimi Festival the other day was so well received."
+    },
+    {
+      "line": 2,
+      "en": "U-Um, it's just that the organizers..."
+    },
+    {
+      "line": 3,
+      "en": "Or rather, it seems Nagisa's father saw me knocking down all the prizes at the shooting gallery..."
+    },
+    {
+      "line": 4,
+      "en": "So they actually suggested, \"Next time, why not do a show themed around the shooting gallery, not just taiko drums?\""
+    },
+    {
+      "line": 5,
+      "en": "And on top of that, they even asked me to talk about \"Cotton Candy Gunman\"..."
+    },
+    {
+      "line": 6,
+      "en": "...At this point, I'm starting to think I might as well just own it and proudly go by \"Cotton Candy Gunman.\""
+    },
+    {
+      "line": 7,
+      "en": "If it's come to this, I'll have to go to the arcade before the next festival and hone both my taiko drumming and shooting skills even further."
+    },
+    {
+      "line": 8,
+      "en": "Manager, if you have the time, I'd be happy if you could join me."
+    },
+    {
+      "line": 9,
+      "en": "Well then, goodbye."
+    }
+  ]
+}
