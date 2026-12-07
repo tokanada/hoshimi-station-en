@@ -282,6 +282,23 @@
 	let recentItems = $state([]);
 	let recentTranslators = $state([]);
 	let recentTranslator = $state("");
+	const botTranslatorNames = new Set([
+		"ai-draft",
+		"name-sync",
+		"manual-fix",
+		"claude-fix",
+		"TestUser",
+		"glm-5.3-flash+qwen3.8-flash",
+		"claude-opus-5-5+sonnet-5-5",
+	]);
+	const isBotTranslator = (name) =>
+		name.startsWith("[") || botTranslatorNames.has(name);
+	let recentHumanTranslators = $derived(
+		recentTranslators.filter((t) => !isBotTranslator(t.translator_name)),
+	);
+	let recentBotTranslators = $derived(
+		recentTranslators.filter((t) => isBotTranslator(t.translator_name)),
+	);
 	let recentError = $state("");
 	let recentLoading = $state(false);
 	let showOnlyUntranslated = $state(false);
@@ -2861,11 +2878,20 @@
 					<span>Worker</span>
 					<select bind:value={recentTranslator} onchange={loadRecent}>
 						<option value="">All</option>
-						{#each recentTranslators as translator}
+						{#each recentHumanTranslators as translator}
 							<option value={translator.translator_name}>
 								{translator.translator_name} · {translator.count}
 							</option>
 						{/each}
+						{#if recentBotTranslators.length}
+							<optgroup label="Bots">
+								{#each recentBotTranslators as translator}
+									<option value={translator.translator_name}>
+										{translator.translator_name} · {translator.count}
+									</option>
+								{/each}
+							</optgroup>
+						{/if}
 					</select>
 				</label>
 				<button

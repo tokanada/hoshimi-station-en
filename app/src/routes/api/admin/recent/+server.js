@@ -12,7 +12,7 @@ export async function POST({ request }) {
 	const body = await request.json();
 	const nickname = String(body.nickname ?? '').trim().slice(0, 24);
 	const pin = String(body.pin ?? '').trim();
-	const filterTranslator = String(body.translator_name ?? '').trim().slice(0, 24);
+	const filterTranslator = String(body.translator_name ?? '').trim().slice(0, 120);
 	const limit = cleanLimit(body.limit);
 
 	const user = verifyUser(nickname, pin);
