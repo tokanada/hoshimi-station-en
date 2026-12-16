@@ -110,6 +110,33 @@ function migrate(database) {
 				 NEW.translator_name, datetime('now'));
 		END
 	`);
+	// Additive tables for agent batch saves: agent_batches is one batch, agent_batch_lines
+	// holds the previous unit values each saved line must be restored from on undo.
+	database.exec(`
+		CREATE TABLE IF NOT EXISTS agent_batches (
+			id INTEGER PRIMARY KEY AUTOINCREMENT,
+			batch_id TEXT NOT NULL UNIQUE,
+			agent TEXT NOT NULL,
+			overwrite_human INTEGER NOT NULL DEFAULT 0,
+			created_at TEXT NOT NULL,
+			undone_at TEXT
+		);
+		CREATE TABLE IF NOT EXISTS agent_batch_lines (
+			batch_id TEXT NOT NULL,
+			unit_id TEXT NOT NULL,
+			original_text TEXT NOT NULL,
+			previous_text TEXT NOT NULL,
+			previous_status TEXT NOT NULL,
+			previous_translator_name TEXT NOT NULL,
+			translation_text TEXT NOT NULL,
+			translator_name TEXT NOT NULL,
+			saved_at TEXT NOT NULL,
+			previous_updated_at TEXT,
+			undone_at TEXT,
+			PRIMARY KEY (batch_id, unit_id)
+		);
+		CREATE INDEX IF NOT EXISTS idx_agent_batch_lines_unit ON agent_batch_lines(unit_id);
+	`);
 }
 
 export function getDb() {
