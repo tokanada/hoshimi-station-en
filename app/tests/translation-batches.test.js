@@ -292,8 +292,11 @@ test('undo of an older batch skips lines owned by a newer batch and works after 
 	undoBatch(second.batch_id);
 	const later = undoBatch(first.batch_id);
 	assert.equal(later.counts.restored, 1);
-	assert.equal(unitRow(db, 'second').translation_text, 'Old words too');
-	assert.equal(unitRow(db, 'second').translator_name, '[agent] atlas');
+	// Batch 1 restores the state it recorded when it saved: the original seed
+	// values, not the intermediate text batch 2 had snapshotted.
+	assert.equal(unitRow(db, 'second').translation_text, '');
+	assert.equal(unitRow(db, 'second').translator_name, '');
+	assert.equal(unitRow(db, 'second').status, 'new');
 });
 
 test('a second undo restores nothing', async () => {
