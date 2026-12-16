@@ -10,7 +10,7 @@
 #        DRAFT_AUTO_ACCEPT=1    accept gate-passing drafts (as DRAFT_ACCEPT_AS) instead of leaving them pending
 #        AUTO_PUBLISH=1         after drafting, export the DB and push a release (scripts/publish_release.py --push);
 #                               PUBLISH_MIRROR = public data checkout. With PUBLISH_REQUIRE_REVIEW=1 it is skipped
-#                               while any draft is unaccepted (rc 3).
+#                               while any ai_suggestions row is unaccepted (drafts or suggestions, including stale ones; rc 3).
 set -uo pipefail
 cd "$(dirname "$0")/.."
 # Optional settings file (gitignored): STOP_CMD, START_CMD, DRAFT_*, AI keys. Plain KEY=value lines.
@@ -41,7 +41,7 @@ if [ "${AUTO_PUBLISH:-0}" = "1" ]; then
 	python3 scripts/publish_release.py --push; prc=$?
 	case "$prc" in
 		0) log "publish ok (or no changes)" ;;
-		3) log "publish skipped: drafts pending review" ;;
+		3) log "publish skipped: unaccepted AI suggestions pending review" ;;
 		*) log "publish failed ($prc)"; exit "$prc" ;;
 	esac
 	log "done"
