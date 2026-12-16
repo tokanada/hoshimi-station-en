@@ -4,8 +4,9 @@ Goal: AI translation pass over the 549 voiced phone-call transcripts → load th
 can review and edit them in the GUI.
 
 ## Done
-1. **Proofreading** (see git history / older notes): 549 calls, 5,629 lines, committed on branch
-   `phone-transcripts` as `transcripts/phone/*.json` with stable per-segment `line` numbers.
+1. **Proofreading** (see git history / older notes): 549 calls, 5,629 lines, in
+   `transcripts/phone/*.json` with stable per-segment `line` numbers. `transcripts/` is not tracked in git:
+   it must exist on the host that runs the DB rebuild or ingest, so back it up separately.
    43 lines are flagged `check_audio` with a `proofread_note`.
 2. **Translation script** `scripts/translate_transcripts.py` (stdlib Python, OpenAI-compatible Gemini
    endpoint, key `GEMINI_API_KEY` from `.env`). One request per call, ~10k tokens each; system prompt =

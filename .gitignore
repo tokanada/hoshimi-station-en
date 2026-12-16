@@ -65,3 +65,6 @@ next-env.d.ts
 
 # opencode worker worktrees
 /.worktrees/
+
+# phone-call transcripts: kept on the host only (full DB rebuilds read them)
+/transcripts/
