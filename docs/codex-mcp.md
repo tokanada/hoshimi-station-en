@@ -1,6 +1,8 @@
 # Codex MCP / token API
 
-A token-authenticated HTTP API plus a local STDIO MCP server (`mcp/server.mjs`) let an AI agent read translation units, submit suggestions, and mark units reviewed. Suggestions appear in the site's "AI suggestions" panel, and a human clicks "Use" to apply them.
+A token-authenticated HTTP API plus a local STDIO MCP server (`mcp/server.mjs`) let an AI agent read translation units, submit suggestions, mark units reviewed, and save batches of translations directly. Suggestions appear in the site's "AI suggestions" panel, and a human clicks "Use" to apply them. Batch saves are written straight to the translation table through the same quality gates as manual edits and can be undone by batch id; see `docs/translation-batches.md`.
+
+**Scope of `CODEX_API_TOKEN`:** the token is not read-only. Before batch tools existed it could already submit suggestions and mark units reviewed; it can now also save translations directly (including replacing a human-edited line when the request explicitly sets `overwrite_human: true` and supplies the line's current text as `base_translation_text`) and undo a saved batch. Treat it as a translation-write credential and keep it out of logs, prompts and git.
 
 ## Connecting
 
@@ -21,8 +23,16 @@ A token-authenticated HTTP API plus a local STDIO MCP server (`mcp/server.mjs`) 
 | `submit_ai_suggestion` | Submit a suggested translation with a reason |
 | `mark_translation_reviewed` | Mark a unit reviewed with notes |
 | `get_review_progress` | total, reviewed, unchanged, suggested, pending, changed, unreviewed, percent |
+| `save_translation_batch` | Save 1–100 translations in one batch; per-line quality-gate results and human-edit protection |
+| `undo_translation_batch` | Restore the previous text of a saved batch's lines that have not changed since |
 
 Write `reason` and `notes` in English.
+
+## Saving translations in batches
+
+`save_translation_batch` takes `{agent, translations: [{unit_id, translation_text, base_revision, base_original_text, base_translation_text?}], overwrite_human?}`. `agent` is a short name (letters, digits, space, `.`, `_`, `-`; stored as `[agent] <name>`). Each line is checked independently: missing unit, stale base, empty text, quality-gate failure and human-edited protection are reported per line without aborting the rest of the batch. A line that fills a blank translation needs no base text. A line that replaces existing non-blank text must pass the same text as `base_translation_text` (compare-and-swap); a human-edited line is additionally refused unless `overwrite_human: true` is set explicitly. Lines identical to the current text are reported unchanged and no batch is recorded. The result carries `batch_id` (keep it to undo), `counts`, `saved`, `unchanged` and `rejected`. Batches never create, accept or reject rows in `ai_suggestions`. Full response shape and undo semantics are in `docs/translation-batches.md`.
+
+Saved lines are ordinary `translation_units` rows, so the next nightly export/publish includes them, with the `PUBLISH_REQUIRE_REVIEW=1` caveat described in `docs/automation.md`.
 
 ## Resuming a review (`review=pending`)
 
@@ -44,15 +54,19 @@ Always re-read the first page of `review=pending`; never reuse an old cursor. Co
 | GET | `/api/codex/progress` |
 | POST | `/api/ai-suggestions` (see `docs/ai-suggestions.md`) |
 | POST | `/api/codex/review` — `{unit_id, base_revision, base_original_text, base_translation_text, notes}` |
+| POST | `/api/translation-batches` — save a batch, body and response in `docs/translation-batches.md` |
+| POST | `/api/translation-batches/undo` — `{batch_id}`; restore a batch's unchanged lines |
+
+All endpoints require `Authorization: Bearer $CODEX_API_TOKEN` (and the Cloudflare Access service-token headers when the site is behind Access). The batch endpoints return `400` for malformed bodies or invalid input, `404` for an unknown `batch_id` on undo, `401` for a bad token and `503` when `CODEX_API_TOKEN` is unset. Behind Cloudflare Access, make sure the Service Auth policy also covers `/api/ai-suggestions` and `/api/translation-batches/*` if it is scoped by path.
 
 Filters: `status` (all|translated|untranslated), `review` (all|pending|reviewed|changed|unreviewed), `suggestion` (all|missing|fresh|stale), `q` with `match` (contains|exact), `source_type`, `category`, `speaker`, `scope_type`, `scope_id`, `source_file`, `limit` 1-200 (default 50), `cursor`.
 
-A `409` means the unit changed since you read it: re-read it and retry. Review records are stored in the `ai_reviews` table.
+A `409` means the unit changed since you read it: re-read it and retry. Review records are stored in the `ai_reviews` table. Batch lines live in `agent_batches` / `agent_batch_lines`.
 
 ## Verification
 
 ```bash
-node --test app/tests/codex-api.test.js app/tests/codex-review-persistence.test.js app/tests/ai-suggestions.test.js app/tests/recent-translations.test.js
+node --test app/tests/codex-api.test.js app/tests/codex-review-persistence.test.js app/tests/ai-suggestions.test.js app/tests/translation-batches.test.js app/tests/translation-batches-api.test.js app/tests/recent-translations.test.js
 npm --prefix mcp test
 npm run build
 ```

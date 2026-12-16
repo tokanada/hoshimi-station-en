@@ -48,15 +48,22 @@ a suggestion.
 
 Mirror defaults to `~/ipr-translation-data-en-public` (`PUBLISH_MIRROR`). Only masterTrans,
 localization.json and resource/adv are replaced; the mirror's own files are the format reference.
-`PUBLISH_REQUIRE_REVIEW=1` refuses to publish while AI suggestions are unaccepted (default off).
+`PUBLISH_REQUIRE_REVIEW=1` refuses to publish while rows in `ai_suggestions` have `accepted_at IS NULL`
+(default off). It counts only that table: translations saved directly by an agent batch are ordinary
+`translation_units` rows, so they publish without an approval step, but any pending suggestion from
+`draft_new.mjs` or `submit_ai_suggestion` (including one for a unit later filled by a batch) still blocks
+the whole release until it is accepted.
 Pushing triggers `release.yml` in the data repo, which builds the GitHub release.
 
 ## Unattended chain — `scripts/auto_sync.sh`
 
 detect -> `ingest --apply` (stops/starts the container around the swap) -> `draft_new.mjs`
-(auto-accept off by default) -> optional `publish_release.py --push` (off by default). Exits quietly when
-upstream is unchanged; a refused ingest leaves the live DB untouched and skips drafting. Uses a lock, so
-overlapping runs are harmless. By default publishing stays manual; see "Fully automatic" below.
+(auto-accept off by default) -> optional `publish_release.py --push` (off by default). When upstream is
+unchanged only the ingest is skipped: drafting still runs (already-drafted units are skipped) and, with
+`AUTO_PUBLISH=1`, publishing still runs. So accepted manual edits and agent-saved batches are exported on
+the next nightly run even with no upstream change. A refused ingest leaves the live DB untouched and
+skips drafting. Uses a lock, so overlapping runs are harmless. By default publishing stays manual; see
+"Fully automatic" below.
 
     # crontab of the data-owning user (uid 1001); container control goes through uid 1000, see below
     30 4 * * * cd /path/to/hoshimi-station-en && scripts/auto_sync.sh >> backups/sync.log 2>&1
