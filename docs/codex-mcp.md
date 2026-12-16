@@ -41,13 +41,17 @@ Saved lines are ordinary `translation_units` rows, so the next nightly export/pu
 `start_gemini_translation` selects untranslated units with no AI suggestion (`unit_ids` or strict `filters`,
 never both), sends them through the station's configured AI provider, and saves the results directly to the
 live station without review as an agent batch under agent `gemini`. The station's own configured key and model
-do the translating. Use `dry_run: true` to preview the selected units without calling the provider, needing a
-key or using allowance; a dry run never returns a `job_id`. A real start returns a `job_id` for polling with
-`get_gemini_translation` (`processing`, `complete` or `failed`). Keep the returned `batch_id` and pass it to
-`undo_translation_batch` to revert the saved lines. The daily cap defaults to 20 jobs; set
-`GEMINI_BATCH_DAILY_LIMIT` to a whole positive number to override. Only one job may run at a time (a second
-start gets `409` with the running `job_id`). Finished jobs expire 24 hours after finishing. A server restart
-loses a running job's status but not lines already saved. Full details are in `docs/translation-batches.md`.
+do the translating. The calling agent never writes translations itself. Up to 200 nearest translated lines are
+sent as references. Rejected lines come back with the reason and the rejected text. A failed job may carry
+warnings and omitted. Rerunning the same `unit_ids` within 24 hours passes each earlier problem to Gemini,
+unless the station restarted. There is no automatic retry. Use `dry_run: true` to preview the selected units
+without calling the provider, needing a key or using allowance; a dry run never returns a `job_id`. A real start
+returns a `job_id` for polling with `get_gemini_translation` (`processing`, `complete` or `failed`). Keep the
+returned `batch_id` and pass it to `undo_translation_batch` to revert the saved lines. The daily cap defaults to
+20 jobs; set `GEMINI_BATCH_DAILY_LIMIT` to a whole positive number to override. Only one job may run at a time
+(a second start gets `409` with the running `job_id`). Finished jobs expire 24 hours after finishing. A server
+restart loses a running job's status but not lines already saved. Full details are in
+`docs/translation-batches.md`.
 
 ## Resuming a review (`review=pending`)
 
