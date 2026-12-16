@@ -74,7 +74,7 @@ export function createServer({ baseUrl, token, cfAccessClientId, cfAccessClientS
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true }
   }, (args) => api('api/codex/review', { body: args }));
   server.registerTool('submit_ai_suggestion', {
-    description: 'Save an AI proposal and mark this version reviewed in one transaction. Replaces the previous proposal, never the actual translation. Provide the English translation, reason, optional reference IDs and the exact reviewed snapshot. A stale snapshot returns 409 without recording completion. Do not compose translations yourself: use start_gemini_translation for background Gemini translation instead.',
+    description: 'Save an AI proposal and mark this version reviewed in one transaction. Replaces the previous proposal, never the actual translation. Provide the English translation, reason, optional reference IDs and the exact reviewed snapshot. A stale snapshot returns 409 without recording completion. Use this only for translation text supplied by the user or another tool: the calling assistant must not compose translations itself unless the user explicitly asks. For normal translation, use start_gemini_translation so the station\'s configured key translates in the background.',
     inputSchema: {
       unit_id: z.string().min(1).max(2000), translation_text: z.string().min(1).max(20000), reason: z.string().min(1).max(20000),
       base_revision: z.number().int().nonnegative(), base_original_text: z.string(), base_translation_text: z.string(),
@@ -82,7 +82,7 @@ export function createServer({ baseUrl, token, cfAccessClientId, cfAccessClientS
     }, annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: false, openWorldHint: true }
   }, (args) => api('api/ai-suggestions', { body: args }));
   server.registerTool('save_translation_batch', {
-    description: 'Save real translation lines through the server quality gates, up to 100 lines per call and at most 400 KiB (409600 bytes) of serialized JSON for the whole call (agent, translations and overwrite_human); this MCP tool rejects oversized calls before sending them, so split into smaller batches, roughly 30-60 lines when each line is long. Quality-gate failures are reported per line in rejected (including code, for example too_long after line-break normalization), not aborted; server 4xx errors such as an oversized request are returned as isError with the server error text. Keep the returned batch_id so undo_translation_batch can restore the batch. Every line must carry the exact snapshot from get_translation_unit or list_translation_units: a line that is not blank must match base_translation_text or it is rejected as stale. Set overwrite_human true only when explicitly replacing a human-edited line, still passing its exact current text as base_translation_text. Do not compose translations yourself: use start_gemini_translation for background Gemini translation instead.',
+    description: 'Save real translation lines through the server quality gates, up to 100 lines per call and at most 400 KiB (409600 bytes) of serialized JSON for the whole call (agent, translations and overwrite_human); this MCP tool rejects oversized calls before sending them, so split into smaller batches, roughly 30-60 lines when each line is long. Quality-gate failures are reported per line in rejected (including code, for example too_long after line-break normalization), not aborted; server 4xx errors such as an oversized request are returned as isError with the server error text. Keep the returned batch_id so undo_translation_batch can restore the batch. Every line must carry the exact snapshot from get_translation_unit or list_translation_units: a line that is not blank must match base_translation_text or it is rejected as stale. Set overwrite_human true only when explicitly replacing a human-edited line, still passing its exact current text as base_translation_text. Use this only for translation text supplied by the user or another tool: the calling assistant must not compose translations itself unless the user explicitly asks. For normal translation, use start_gemini_translation so the station\'s configured key translates in the background.',
     inputSchema: {
       agent: z.string().min(1).max(16),
       translations: z.array(z.object({
@@ -106,16 +106,18 @@ export function createServer({ baseUrl, token, cfAccessClientId, cfAccessClientS
 
   // Gemini batch translation tools
   server.registerTool('start_gemini_translation', {
-    description: 'Start a background Gemini translation batch. Selects untranslated units by explicit unit_ids or corpus filters, sends them to Gemini for translation, and saves the results as an agent batch. Returns a job_id for polling with get_gemini_translation. Use dry_run true to preview which units would be selected without calling Gemini.',
+    description: 'Start a Gemini translation batch. This is the normal way to translate: the station\'s own configured Gemini key does the translating, and results save directly to the live station without review. Use dry_run first to preview the selected units without calling the provider or using allowance. Select units by explicit unit_ids (1-100 unique non-empty strings) or by strict filters (source_type, category, speaker, scope_type, scope_id, source_file; at least one non-empty key), never both; limit 1-100 applies only with filters and defaults to 40. Returns a job_id for polling with get_gemini_translation; undo_translation_batch with the batch_id reverts saved results.',
     inputSchema: {
-      unit_ids: z.array(z.string().min(1).max(2000)).max(100).optional(),
+      unit_ids: z.array(z.string().min(1).max(2000)).min(1).max(100).optional(),
       filters: z.object({
-        source_type: z.string().max(2000).optional(),
-        category: z.string().max(2000).optional(),
-        speaker: z.string().max(2000).optional(),
-        scope_type: z.string().max(2000).optional(),
-        scope_id: z.string().max(2000).optional(),
-        source_file: z.string().max(2000).optional()
+        source_type: z.string().min(1).max(2000).optional(),
+        category: z.string().min(1).max(2000).optional(),
+        speaker: z.string().min(1).max(2000).optional(),
+        scope_type: z.string().min(1).max(2000).optional(),
+        scope_id: z.string().min(1).max(2000).optional(),
+        source_file: z.string().min(1).max(2000).optional()
+      }).strict().refine((value) => Object.keys(value).length > 0, {
+        message: 'filters must contain at least one key'
       }).optional(),
       limit: z.number().int().min(1).max(100).optional(),
       dry_run: z.boolean().optional()
@@ -124,7 +126,7 @@ export function createServer({ baseUrl, token, cfAccessClientId, cfAccessClientS
   }, (args) => api('api/gemini-batches', { body: args }));
 
   server.registerTool('get_gemini_translation', {
-    description: 'Check the status and result of a Gemini translation batch started with start_gemini_translation. Returns status (accepted, running, complete, failed), the batch_id if translations were saved, and any errors.',
+    description: 'Check the status and result of a Gemini translation batch started with start_gemini_translation. Status is processing, complete or failed. A complete job lists the model used from the station configuration, batch_id, counts, saved, unchanged, rejected, omitted unit ids and warnings; a failed job has an error. A server restart loses a running job status but not lines already saved.',
     inputSchema: { job_id: z.string().min(1).max(2000) },
     annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true }
   }, (args) => api('api/gemini-batches', { query: args }));

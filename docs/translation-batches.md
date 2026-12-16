@@ -137,6 +137,55 @@ non-human text with a matching base text and replace human-edited text when they
 credential. Humans editing in the UI are still protected from silent overwrites because the default is to
 reject `human_edited` lines.
 
+## Gemini batch translation
+
+The token-authenticated Gemini batch runner translates untranslated units with the station's own configured
+AI provider (`app/src/lib/server/ai-client.js`; the provider and model come from the station environment, for
+example `GEMINI_API_KEY` for Gemini or `OPENAI_*` / `HYPER_*` for an OpenAI-compatible endpoint). The core logic
+lives in `app/src/lib/server/gemini-batches.js`; it is exposed as two MCP tools and two HTTP endpoints.
+
+- **Selection:** only units whose `translation_text` is blank after trimming and that have no
+  `ai_suggestions` row at all (accepted or not). Provide either `unit_ids` (1–100 unique non-empty strings) or
+  `filters` (an object with at least one key from `source_type`, `category`, `speaker`, `scope_type`, `scope_id`,
+  `source_file`, each value a non-empty string) — never both and never neither. Unknown top-level keys, unknown
+  filter keys, an empty `filters` object, `limit` without `filters`, and invalid `limit`/`dry_run` types are
+  rejected with `400` by the library (not only the route). `limit` is a whole number 1–100 (default `40`) and is
+  only valid with `filters`. For `unit_ids`, requested ids that are not selected are returned in `excluded` as
+  `{unit_id, code}` with code `not_found`, `already_translated` or `has_suggestion`.
+- **Dry run:** `dry_run: true` never needs a provider key, never consumes allowance, works while another job is
+  running, and never returns a `job_id`. It returns `units` as `{unit_id, source_file, speaker, original_text}`
+  plus `excluded`.
+- **Real run order:** validate, select (return `ok: true` with `selected: 0` and no `job_id` when nothing
+  matches), check the configured provider key (`503`), check the one-at-a-time lock (`409`, response includes
+  the running `job_id`), consume one daily allowance slot (`429`), then create the job. A refused start does not
+  consume allowance.
+- **Daily cap:** `GEMINI_BATCH_DAILY_LIMIT` must be a whole positive number; otherwise the default is `20`.
+  Usage is counted in `ai_daily_usage` under nickname `[agent] gemini` using the existing JST day rule.
+- **Prompt payload:** each row uses the same fields as `/api/ai-translate` (`unit_id`, `category`, `field_path`,
+  `speaker`, `original_text`, `translation_text`, `needs_translation`). Reference rows are at most 20 already
+  translated lines in total from the targets' source files.
+- **Saving:** `saveBatch` is called with agent name `gemini` (credit `[agent] gemini`) and never sends
+  `overwrite_human`. Every selected unit's `revision` and `original_text` are read at selection, before the
+  provider call, and passed as `base_revision` / `base_original_text`; a stale snapshot or a human edit made
+  during the provider call is rejected and kept. Saved lines are undoable with `undo_translation_batch`.
+- **Statuses:** `processing`, `complete` or `failed`. Provider failure, unparseable output, zero usable
+  translations and any exception produce `failed`. Polling returns `job_id`, `status`, `created_at`,
+  `finished_at`, `selected` and `excluded`; a `complete` job also returns the configured `model`, `batch_id`,
+  `counts`, `saved`, `unchanged` and `rejected` lists from `saveBatch`, `omitted` (unit ids the model did not
+  return) and `warnings`. A failed job carries a fixed error message.
+- **Errors and secrets:** error text returned to clients is fixed, project-written text (at most an HTTP status
+  number); raw exception messages, provider response bodies, URLs, headers, prompts and API keys are never
+  returned or written to logs.
+- **Expiry and restarts:** finished jobs expire 24 hours after finishing; a `processing` job is never pruned and
+  reading a job never deletes it. The one-at-a-time lock is released on every outcome. A server restart loses
+  the status of a running job but not lines it has already saved. The model is whatever the station
+  configuration selects.
+
+For `POST /api/gemini-batches`: a real start returns `202` with `{status: "processing", job_id, selected, …}`,
+and a dry run or a zero-unit selection returns `200` without a `job_id`. `GET /api/gemini-batches?job_id=…`
+returns the job status above. Unknown jobs return `404`; bad bodies/options return `400`; other status errors
+use `409`/`429`/`503`; unexpected route errors return a generic `500` message. Responses are `no-store`.
+
 ## Publishing and `PUBLISH_REQUIRE_REVIEW=1`
 
 Saved lines are ordinary non-blank `translation_units` rows, so `export_output.py` / `publish_release.py`
@@ -171,8 +220,11 @@ gate warnings and `pending_suggestion`, human/machine/draft protection and expli
 matching base, transaction rollback on failure, save/undo and stale-undo cases (including ingest reset to
 revision 0), batch list ordering and migration. `app/tests/translation-batches-api.test.js` covers HTTP auth,
 status codes, error shapes, no-store headers and the request byte cap; `app/tests/reserved-nicknames.test.js`
-covers reserved agent/system nicknames at `/api/user` and login. The MCP tools are covered in `mcp/tests/`
-(tool forwarding, non-2xx isError results and the local size guard). Run:
+covers reserved agent/system nicknames at `/api/user` and login. `app/tests/gemini-batches.test.js` covers the
+Gemini batch runner and route with an in-memory database (selection, excluded codes, validation, dry run,
+allowance, lock, failure, revision snapshot, human-edit protection, undo, job expiry and error redaction);
+`app/tests/ai-output.test.js` covers the shared AI output parser. The MCP tools are covered in `mcp/tests/`
+(tool forwarding, non-2xx isError results, strict filters and the local size guard). Run:
 
 ```bash
 node --test app/tests/*.test.js

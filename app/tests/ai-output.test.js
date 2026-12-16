@@ -1,24 +1,27 @@
-import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { processAiOutput } from '../src/lib/server/ai-output.js';
+import { test } from 'node:test';
+import { readFileSync } from 'node:fs';
 
-// processAiOutput(aiData, rows) — aiData is a raw OpenAI-style response object,
-// rows is an array of { unit_id, original_text, ... } DB rows.
+// Load the server modules the same way the API tests do: as data URLs, with
+// bare-node module resolution replaced. No real database or network is used.
+const dataUrl = (source) => 'data:text/javascript;base64,' + Buffer.from(source).toString('base64');
+const read = (rel) => readFileSync(new URL(rel, import.meta.url), 'utf8');
+
+const aiClientUrl = dataUrl(read('../src/lib/server/ai-client.js'));
+const aiOutputUrl = dataUrl(read('../src/lib/server/ai-output.js')
+	.replace("'$lib/server/ai-client.js'", JSON.stringify(aiClientUrl)));
+const { processAiOutput } = await import(aiOutputUrl);
 
 function makeRow(unitId, originalText) {
 	return { unit_id: unitId, original_text: originalText };
 }
 
-// Helper: wrap parsed array in the response shape extractOutputText can handle
 function wrapResponse(arr) {
 	return { choices: [{ message: { content: JSON.stringify(arr) } }] };
 }
 
 test('processAiOutput extracts translations from a well-formed response', () => {
-	const rows = [
-		makeRow('u1', 'Hello world'),
-		makeRow('u2', 'Goodbye world')
-	];
+	const rows = [makeRow('u1', 'Hello world'), makeRow('u2', 'Goodbye world')];
 	const aiData = wrapResponse([
 		{ unit_id: 'u1', translation_text: 'こんにちは世界' },
 		{ unit_id: 'u2', translation_text: 'さようなら世界' }
@@ -46,9 +49,7 @@ test('processAiOutput skips unknown unit_ids', () => {
 
 test('processAiOutput warns on empty translation_text', () => {
 	const rows = [makeRow('u1', 'Hello')];
-	const aiData = wrapResponse([
-		{ unit_id: 'u1', translation_text: '   ' }
-	]);
+	const aiData = wrapResponse([{ unit_id: 'u1', translation_text: '   ' }]);
 
 	const { translations, warnings } = processAiOutput(aiData, rows);
 	assert.equal(translations.length, 0);
@@ -58,9 +59,7 @@ test('processAiOutput warns on empty translation_text', () => {
 
 test('processAiOutput warns on missing placeholders', () => {
 	const rows = [makeRow('u1', 'Hello {name}, welcome to {place}')];
-	const aiData = wrapResponse([
-		{ unit_id: 'u1', translation_text: 'こんにちは' }
-	]);
+	const aiData = wrapResponse([{ unit_id: 'u1', translation_text: 'こんにちは' }]);
 
 	const { translations, warnings } = processAiOutput(aiData, rows);
 	assert.equal(translations.length, 0);
@@ -70,62 +69,47 @@ test('processAiOutput warns on missing placeholders', () => {
 
 test('processAiOutput throws on non-array response', () => {
 	const rows = [makeRow('u1', 'Hello')];
-	// wrapResponse wraps in JSON.stringify — send a plain object, not an array
 	const aiData = { choices: [{ message: { content: JSON.stringify({ not: 'an array' }) } }] };
 
-	assert.throws(
-		() => processAiOutput(aiData, rows),
-		(err) => err.message === 'AI response is not a JSON array.'
-	);
+	assert.throws(() => processAiOutput(aiData, rows), (err) => err.message === 'AI response is not a JSON array.');
 });
 
-test('processAiOutput throws on all-source-echo response (>= 50%)', () => {
-	const rows = [
-		makeRow('u1', 'Hello'),
-		makeRow('u2', 'World')
-	];
-	// isSourceEcho checks: 'original_text' in item && no translation_text
+test('processAiOutput throws when at least 3 or half the items are source echoes', () => {
+	const rows = [makeRow('u1', 'Hello'), makeRow('u2', 'World'), makeRow('u3', 'Test')];
 	const aiData = wrapResponse([
 		{ unit_id: 'u1', original_text: 'Hello', translation_text: '' },
-		{ unit_id: 'u2', original_text: 'World', translation_text: '' }
+		{ unit_id: 'u2', original_text: 'World', translation_text: '' },
+		{ unit_id: 'u3', original_text: 'Test', translation_text: '' }
 	]);
-
-	assert.throws(
-		() => processAiOutput(aiData, rows),
-		(err) => err.message.includes('source data instead of a translation')
-	);
+	assert.throws(() => processAiOutput(aiData, rows), (err) => err.message.includes('source data instead of a translation'));
 });
 
-test('processAiOutput tolerates mixed source echoes (below threshold)', () => {
-	const rows = [
-		makeRow('u1', 'Hello'),
-		makeRow('u2', 'World'),
-		makeRow('u3', 'Test')
-	];
-	// 1 of 3 is source echo — below the threshold of max(3, ceil(3*0.5)) = 3
+test('processAiOutput tolerates mixed source echoes below the threshold', () => {
+	const rows = [makeRow('u1', 'Hello'), makeRow('u2', 'World'), makeRow('u3', 'Test')];
 	const aiData = wrapResponse([
 		{ unit_id: 'u1', original_text: 'Hello', translation_text: '' },
 		{ unit_id: 'u2', translation_text: 'World' },
 		{ unit_id: 'u3', translation_text: 'テスト' }
 	]);
 
-	const { translations, sourceEchoCount } = processAiOutput(aiData, rows);
+	const { translations, warnings, sourceEchoCount } = processAiOutput(aiData, rows);
 	assert.equal(sourceEchoCount, 1);
-	// u1 is empty → warning; u2 and u3 are fine
-	assert.equal(translations.length, 1); // only u3 since u2 may be considered echo
+	assert.equal(warnings.length, 1);
+	assert.equal(warnings[0].unit_id, 'u1');
+	assert.equal(translations.length, 2);
 });
 
-test('processAiOutput normalizes line breaks and sanitizes punctuation', () => {
-	const rows = [makeRow('u1', 'Hello world')];
-	// Source has no trailing period, so sanitizeEndingPunctuation should strip one
+test('processAiOutput normalizes line breaks and sanitizes ending punctuation', () => {
+	const rows = [makeRow('u1', 'Hello world'), makeRow('u2', 'Hello\\nWorld')];
 	const aiData = wrapResponse([
-		{ unit_id: 'u1', translation_text: 'こんにちは世界。\n行2' }
+		{ unit_id: 'u1', translation_text: 'こんにちは世界.' },
+		{ unit_id: 'u2', translation_text: 'こんにちは\n世界' }
 	]);
 
 	const { translations } = processAiOutput(aiData, rows);
-	assert.equal(translations.length, 1);
-	// normalizeLineBreaks should have normalized, sanitizeEndingPunctuation should have stripped period
-	assert.ok(!translations[0].translation_text.endsWith('。'));
+	assert.equal(translations.length, 2);
+	assert.equal(translations[0].translation_text, 'こんにちは世界');
+	assert.equal(translations[1].translation_text, 'こんにちは\\n世界');
 });
 
 test('processAiOutput handles output_text response format', () => {
@@ -141,8 +125,5 @@ test('processAiOutput handles empty AI response', () => {
 	const rows = [makeRow('u1', 'Hello')];
 	const aiData = { output_text: '' };
 
-	assert.throws(
-		() => processAiOutput(aiData, rows),
-		(err) => err.message === 'AI response is empty.'
-	);
+	assert.throws(() => processAiOutput(aiData, rows), (err) => err.message === 'AI response is empty.');
 });
