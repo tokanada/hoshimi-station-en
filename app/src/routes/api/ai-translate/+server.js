@@ -8,17 +8,10 @@ import {
 	aiModel,
 	aiReasoningEffort,
 	buildPrompt,
-	extractOutputText,
-	isSourceEcho,
 	loadAiGuidelines,
-	missingPlaceholders,
-	parseJsonText,
-	readTranslationText,
-	requestAi,
-	responseKeys,
-	normalizeLineBreaks,
-	sanitizeEndingPunctuation
+	requestAi
 } from '$lib/server/ai-client.js';
+import { processAiOutput } from '$lib/server/ai-output.js';
 
 const MAX_UNITS = 150;
 const MAX_REFERENCE_UNITS = 200;
@@ -100,33 +93,7 @@ async function completeAiJob(jobId, { model, prompt, reasoningEffort, rows, usag
 		}
 
 		console.info(`[ai-translate] success attempt=${aiResult.attempt}`);
-		const parsed = parseJsonText(extractOutputText(aiResult.data));
-		if (!Array.isArray(parsed)) throw new Error('AI response is not a JSON array.');
-		const sourceEchoes = parsed.filter(isSourceEcho).length;
-		if (sourceEchoes >= Math.max(3, Math.ceil(parsed.length * 0.5))) {
-			throw new Error('The AI returned the source data instead of a translation. Run it again or reduce the number of requested rows.');
-		}
-
-		const byId = new Map(rows.map((row) => [String(row.unit_id), row]));
-		const translations = [];
-		const warnings = [];
-		for (const item of parsed) {
-			const unitId = String(item?.unit_id ?? '').trim();
-			const row = byId.get(unitId);
-			if (!row) continue;
-			let translationText = readTranslationText(item).trim();
-			if (!translationText) {
-				warnings.push({ unit_id: unitId, message: `empty translation_text (keys: ${responseKeys(item)})` });
-				continue;
-			}
-			translationText = sanitizeEndingPunctuation(row.original_text, normalizeLineBreaks(row.original_text, translationText));
-			const missing = missingPlaceholders(row.original_text, translationText);
-			if (missing.length) {
-				warnings.push({ unit_id: unitId, message: `missing placeholder: ${missing.join(', ')}` });
-				continue;
-			}
-			translations.push({ unit_id: unitId, translation_text: translationText });
-		}
+		const { translations, warnings } = processAiOutput(aiResult.data, rows);
 
 		aiJobs.set(jobId, {
 			createdAt: Date.now(),
