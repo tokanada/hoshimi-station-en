@@ -23,6 +23,19 @@ test('real stdio MCP handshake, tools, API forwarding, validation and conflict r
       return;
     }
     if (url.pathname === '/api/translation-batches/undo') { res.end(JSON.stringify({ ok: true, batch_id: 'batch-1', counts: { restored: 1, skipped: 1 }, restored: [{ outcome: 'restored', unit_id: 'unit-1' }], skipped: [{ outcome: 'skipped', unit_id: 'unit-2', reason: 'changed since the batch was saved.' }] })); return; }
+    if (url.pathname === '/api/gemini-batches') {
+      if (req.method === 'POST') {
+        const forwarded = raw ? JSON.parse(raw) : undefined;
+        if (forwarded?.dry_run) {
+          res.end(JSON.stringify({ job_id: 'gemini-dry-1', status: 'complete', dry_run: true, selected: 2, unit_ids: ['u1', 'u2'] }));
+        } else {
+          res.end(JSON.stringify({ job_id: 'gemini-real-1', status: 'accepted', selected: 3 }));
+        }
+      } else {
+        res.end(JSON.stringify({ job_id: 'gemini-real-1', status: 'complete', selected: 3, result: { batch_id: 'batch-gemini-1', saved: 3, rejected: 0, warnings: 0, source_echoes: 0 } }));
+      }
+      return;
+    }
     res.end(JSON.stringify(url.pathname.endsWith('guidelines') ? { markdown: 'guidelines' } : { units: [{ unit_id: '日本語', revision: 7 }], next_cursor: null }));
   });
   await new Promise((resolve) => site.listen(0, '127.0.0.1', resolve));
@@ -36,9 +49,11 @@ test('real stdio MCP handshake, tools, API forwarding, validation and conflict r
   await client.connect(transport);
   t.after(() => client.close());
   const tools = (await client.listTools()).tools;
-  assert.equal(tools.length, 10);
+  assert.equal(tools.length, 12);
   assert.ok(tools.some((tool) => tool.name === 'save_translation_batch'));
   assert.ok(tools.some((tool) => tool.name === 'undo_translation_batch'));
+  assert.ok(tools.some((tool) => tool.name === 'start_gemini_translation'));
+  assert.ok(tools.some((tool) => tool.name === 'get_gemini_translation'));
   assert.ok(!tools.some((tool) => /accept|sql|delete/.test(tool.name)));
   assert.ok(client.getInstructions().includes('Never auto-accept'));
   await client.callTool({ name: 'get_review_progress', arguments: { source_file: 'story.txt' } });
@@ -96,4 +111,25 @@ test('real stdio MCP handshake, tools, API forwarding, validation and conflict r
   assert.match(hugeBatch.content[0].text, /400 KiB/);
   assert.match(hugeBatch.content[0].text, /Split/);
   assert.equal(requests.length, beforeInvalid, 'oversized or invalid calls must not reach the site');
+
+  // Gemini batch translation tools
+  const geminiDryRun = await client.callTool({ name: 'start_gemini_translation', arguments: { unit_ids: ['u1', 'u2'], dry_run: true } });
+  assert.equal(geminiDryRun.isError, undefined);
+  assert.equal(requests.at(-1).path, '/api/gemini-batches');
+  assert.equal(requests.at(-1).body.dry_run, true);
+  assert.equal(geminiDryRun.structuredContent.status, 'complete');
+  assert.equal(geminiDryRun.structuredContent.selected, 2);
+
+  const geminiReal = await client.callTool({ name: 'start_gemini_translation', arguments: { filters: { category: 'dialogue' }, limit: 3 } });
+  assert.equal(geminiReal.isError, undefined);
+  assert.equal(requests.at(-1).path, '/api/gemini-batches');
+  assert.equal(geminiReal.structuredContent.status, 'accepted');
+  assert.equal(geminiReal.structuredContent.job_id, 'gemini-real-1');
+
+  const geminiStatus = await client.callTool({ name: 'get_gemini_translation', arguments: { job_id: 'gemini-real-1' } });
+  assert.equal(geminiStatus.isError, undefined);
+  assert.equal(requests.at(-1).path, '/api/gemini-batches');
+  assert.equal(requests.at(-1).query.job_id, 'gemini-real-1');
+  assert.equal(geminiStatus.structuredContent.status, 'complete');
+  assert.equal(geminiStatus.structuredContent.result.batch_id, 'batch-gemini-1');
 });
