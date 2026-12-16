@@ -175,7 +175,7 @@ lives in `app/src/lib/server/gemini-batches.js`; it is exposed as two MCP tools 
   `finished_at`, `selected` and `excluded`; a `complete` job also returns the configured `model`, `batch_id`,
   `counts`, `saved`, `unchanged` and `rejected` lists from `saveBatch`, `omitted` (unit ids the model did not
   return) and `warnings`. `rejected` entries carry `unit_id`, `code`, `reason` and `rejected_text`. Warnings
-  carry `unit_id`, `message` and `code`. A failed job carries a fixed error message. A failed job may also
+  carry `unit_id`, `message` and `code`; missing-placeholder warnings also carry `rejected_text`. A failed job carries a fixed error message. A failed job may also
   carry `model`, `warnings` and `omitted` when the response parsed but no usable translation remained.
 - **Retries:** no automatic retry happens. Rerunning the same `unit_ids` within 24 hours passes each earlier
   problem to Gemini, unless the station restarted.

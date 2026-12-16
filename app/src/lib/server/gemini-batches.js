@@ -301,13 +301,19 @@ function fetchReferenceRows(units) {
 function findPreviousAttempts(units) {
 	const now = Date.now();
 	const finishedJobs = [...geminiJobs.values()]
-		.filter((job) => job.status !== 'processing' && !isExpired(job, now) && job.failureRecords?.length)
-		.sort((a, b) => (b.finishedAt ?? 0) - (a.finishedAt ?? 0) || (b.createdAt ?? 0) - (a.createdAt ?? 0));
+		.map((job, order) => ({ job, order }))
+		.filter(({ job }) => job.status !== 'processing' && !isExpired(job, now) && job.failureRecords?.length)
+		.sort(
+			(a, b) =>
+				(b.job.finishedAt ?? 0) - (a.job.finishedAt ?? 0) ||
+				(b.job.createdAt ?? 0) - (a.job.createdAt ?? 0) ||
+				b.order - a.order
+		);
 	const attempts = new Map();
 	if (!finishedJobs.length) return attempts;
 	for (const unit of units) {
 		const unitId = String(unit.unit_id);
-		for (const job of finishedJobs) {
+		for (const { job } of finishedJobs) {
 			const record = job.failureRecords.find(
 				(item) => String(item.unit_id) === unitId && item.original_text === unit.original_text
 			);
@@ -320,10 +326,15 @@ function findPreviousAttempts(units) {
 	return attempts;
 }
 
-function buildFailureRecords({ warnings = [], rejected = [], units }) {
+function buildFailureRecords({ warnings = [], rejected = [], units, saved = [], unchanged = [] }) {
 	const unitById = new Map(units.map((u) => [String(u.unit_id), u]));
+	const settled = new Set([
+		...saved.map((item) => String(item.unit_id)),
+		...unchanged.map((item) => String(item.unit_id))
+	]);
 	const records = [];
 	for (const warning of warnings) {
+		if (settled.has(String(warning.unit_id))) continue;
 		const unit = unitById.get(String(warning.unit_id));
 		const record = {
 			unit_id: String(warning.unit_id),
@@ -335,6 +346,7 @@ function buildFailureRecords({ warnings = [], rejected = [], units }) {
 	}
 	for (const item of rejected) {
 		if (item.code !== 'gate_failed' && item.code !== 'too_long') continue;
+		if (settled.has(String(item.unit_id))) continue;
 		const unit = unitById.get(String(item.unit_id));
 		const record = {
 			unit_id: String(item.unit_id),
@@ -556,11 +568,27 @@ async function runGeminiBatch(jobId, units) {
 		});
 
 		const batchResult = saveBatch({ agent: AGENT_NAME, translations: lines });
-		const submittedById = new Map(lines.map((line) => [String(line.unit_id), line.translation_text]));
-		const rejected = batchResult.rejected.map((item) => ({
-			...item,
-			rejected_text: submittedById.get(String(item.unit_id)) ?? ''
-		}));
+		const submittedByUnit = new Map();
+		for (const line of lines) {
+			const id = String(line.unit_id);
+			const texts = submittedByUnit.get(id);
+			if (texts) texts.push(line.translation_text);
+			else submittedByUnit.set(id, [line.translation_text]);
+		}
+		const duplicateCounts = new Map();
+		const rejected = batchResult.rejected.map((item) => {
+			const id = String(item.unit_id);
+			const texts = submittedByUnit.get(id) ?? [];
+			let index = 0;
+			if (item.code === 'duplicate') {
+				index = (duplicateCounts.get(id) ?? 0) + 1;
+				duplicateCounts.set(id, index);
+			}
+			return {
+				...item,
+				rejected_text: texts[index] ?? ''
+			};
+		});
 
 		const returnedIds = new Set();
 		for (const t of translations) returnedIds.add(String(t.unit_id));
@@ -575,7 +603,13 @@ async function runGeminiBatch(jobId, units) {
 		job.rejected = rejected;
 		job.omitted = omitted;
 		job.warnings = warnings;
-		job.failureRecords = buildFailureRecords({ warnings, rejected, units });
+		job.failureRecords = buildFailureRecords({
+			warnings,
+			rejected,
+			units,
+			saved: batchResult.saved,
+			unchanged: batchResult.unchanged
+		});
 		job.status = 'complete';
 		job.finishedAt = Date.now();
 		console.info(`[gemini-batches] job=${jobId} complete saved=${batchResult.counts.saved}`);

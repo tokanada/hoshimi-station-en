@@ -1136,6 +1136,109 @@ test('newest of two failed jobs supplies previous_attempt', async () => {
 	assert.equal(payload[0].previous_attempt.translation_text, 'だめ二');
 });
 
+test('duplicate unit copies map rejected_text to the exact copy and rerun uses the first text', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'dup-unit', { original_text: 'こんにちは', source_file: 'dup.txt' });
+
+	installImmediateProvider([
+		{ unit_id: 'dup-unit', translation_text: 'まだ日本語' },
+		{ unit_id: 'dup-unit', translation_text: 'Hello there' }
+	]);
+	const first = await startGeminiBatch({ unit_ids: ['dup-unit'] });
+	const firstJob = await waitForJob(getGeminiBatch, first.job_id);
+	assert.equal(firstJob.status, 'complete');
+	const gateRejected = firstJob.rejected.find((item) => item.code === 'gate_failed');
+	const duplicateRejected = firstJob.rejected.find((item) => item.code === 'duplicate');
+	assert.equal(gateRejected.rejected_text, 'まだ日本語');
+	assert.equal(duplicateRejected.rejected_text, 'Hello there');
+
+	const secondCalls = installImmediateProvider([
+		{ unit_id: 'dup-unit', translation_text: 'Hello there' }
+	]);
+	const second = await startGeminiBatch({ unit_ids: ['dup-unit'] });
+	const secondJob = await waitForJob(getGeminiBatch, second.job_id);
+	assert.equal(secondJob.status, 'complete');
+	const prompt = JSON.parse(secondCalls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.equal(payload[0].previous_attempt.translation_text, 'まだ日本語');
+});
+
+test('saved unit with a duplicate warning copy gets no failure record on rerun', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'warn-saved', { original_text: 'Hello {name}', source_file: 'warn-saved.txt' });
+
+	installImmediateProvider([
+		{ unit_id: 'warn-saved', translation_text: 'こんにちは' },
+		{ unit_id: 'warn-saved', translation_text: 'Hello {name}' }
+	]);
+	const first = await startGeminiBatch({ unit_ids: ['warn-saved'] });
+	const firstJob = await waitForJob(getGeminiBatch, first.job_id);
+	assert.equal(firstJob.status, 'complete');
+	assert.equal(firstJob.warnings.length, 1);
+	assert.equal(firstJob.warnings[0].code, 'missing_placeholder');
+	assert.equal(firstJob.warnings[0].rejected_text, 'こんにちは');
+
+	db.prepare(
+		`UPDATE translation_units
+		 SET translation_text = '', status = 'new', translator_name = ''
+		 WHERE unit_id = 'warn-saved'`
+	).run();
+
+	const secondCalls = installImmediateProvider([
+		{ unit_id: 'warn-saved', translation_text: 'Hello {name}' }
+	]);
+	const second = await startGeminiBatch({ unit_ids: ['warn-saved'] });
+	const secondJob = await waitForJob(getGeminiBatch, second.job_id);
+	assert.equal(secondJob.status, 'complete');
+	const prompt = JSON.parse(secondCalls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.equal('previous_attempt' in payload[0], false);
+	assert.equal(prompt.includes('Previous attempt instructions'), false);
+});
+
+test('equal finished and created times prefer the later-started job for previous_attempt', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'tie-unit', { original_text: 'こんにちは', source_file: 'tie.txt' });
+
+	const realDateNow = Date.now;
+	const fixedNow = realDateNow();
+	let thirdCalls;
+	try {
+		Date.now = () => fixedNow;
+		installImmediateProvider([{ unit_id: 'tie-unit', translation_text: 'だめ一' }]);
+		const first = await startGeminiBatch({ unit_ids: ['tie-unit'] });
+		const firstJob = await waitForJob(getGeminiBatch, first.job_id);
+		assert.equal(firstJob.rejected[0].code, 'gate_failed');
+
+		installImmediateProvider([{ unit_id: 'tie-unit', translation_text: 'だめ二' }]);
+		const second = await startGeminiBatch({ unit_ids: ['tie-unit'] });
+		const secondJob = await waitForJob(getGeminiBatch, second.job_id);
+		assert.equal(secondJob.rejected[0].code, 'gate_failed');
+
+		Date.now = () => fixedNow + 1000;
+		thirdCalls = installImmediateProvider([
+			{ unit_id: 'tie-unit', translation_text: 'Hello there' }
+		]);
+		const third = await startGeminiBatch({ unit_ids: ['tie-unit'] });
+		const thirdJob = await waitForJob(getGeminiBatch, third.job_id);
+		assert.equal(thirdJob.status, 'complete');
+	} finally {
+		Date.now = realDateNow;
+	}
+	const prompt = JSON.parse(thirdCalls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.equal(payload[0].previous_attempt.translation_text, 'だめ二');
+});
+
 test('references pick the 200 nearest translated lines deep in a file and keep file order', async () => {
 	configureEnv({ key: 'fake-key' });
 	const { geminiMod, dbMod } = await loadServer();
