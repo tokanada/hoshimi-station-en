@@ -30,9 +30,10 @@ cp env.example .env
 |---|---|
 | `HOSHIMI_SITE_URL` | Exact URL browsers will use, e.g. `http://hoshimi.lan:3042` or `http://192.168.1.20:3042`. Becomes `ORIGIN`; if it does not match, SvelteKit rejects POSTs with 403. |
 | `ADMIN_NICKNAMES` | Comma-separated admin nicknames, e.g. `tokanada`. |
-| `CODEX_API_TOKEN` | Long random string (`openssl rand -hex 32`). Required for the MCP / Codex API. Since the translation-batch feature it is a write credential: besides reading, suggestions and review marks it also authorizes saving translations directly and undoing batches (`POST /api/translation-batches`, `POST /api/translation-batches/undo`). |
+| `CODEX_API_TOKEN` | Long random string (`openssl rand -hex 32`). Required for the MCP / Codex API. Since the translation-batch feature it is a write credential: besides reading, suggestions and review marks it also authorizes saving translations directly, undoing batches (`POST /api/translation-batches`, `POST /api/translation-batches/undo`), and starting Gemini translation batches (`POST /api/gemini-batches`, `GET /api/gemini-batches`). |
 | `RECENT_WORK_API_TOKEN` | Optional token for the recent-work API. |
-| `GEMINI_API_KEY` | Optional. Gemini free tier (model `gemini-2.5-flash`, limited to 10 requests/min via `AI_RPM`). |
+| `GEMINI_API_KEY` | Optional. Gemini free tier (model `gemini-2.5-flash`, limited to 10 requests/min via `AI_RPM`). Required for `POST /api/gemini-batches`. |
+| `GEMINI_BATCH_DAILY_LIMIT` | Optional. Max Gemini batch jobs per day (default 5). Each non-dry-run job consumes one slot. |
 | `OPENAI_BASE_URL` / `OPENAI_API_KEY` / `OPENAI_MODEL` | Optional. LiteLLM or any OpenAI-compatible proxy; set `AI_RPM=0` (the proxy rate-limits). |
 | `HYPER_API_KEY` | Leave empty. The old hardcoded key was leaked upstream and must not be used. |
 | `HOSHIMI_UID` / `HOSHIMI_GID` | Output of `id -u` / `id -g` on the server (owner of `./data`). |
