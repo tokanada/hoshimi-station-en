@@ -1,0 +1,32 @@
+{
+  "adv:adv_bond_ski_01_05.txt:30:text": [
+    [
+      "I see… Then… Big sis Sumire~",
+      "I see… Then… onee-chan Sumire~"
+    ]
+  ],
+  "masterdb:HomeTalk:home-talk-card-aoi-05-circ-00-talk-01:characterTalks[sud_vo_home_aoi-05-circ-00_talk-01-04;voiceAssetId].text": [
+    [
+      "The other day, a younger kid called out to me, \"Big Sis Aoi.\"",
+      "The other day, a younger kid called out to me, \"Onee-chan Aoi.\""
+    ]
+  ],
+  "masterdb:Message:message-card-aoi-05-yukt-00:details[24;messageDetailId].text": [
+    [
+      "On the day, I'll call you big brother too",
+      "On the day, I'll call you onii-chan too"
+    ]
+  ],
+  "masterdb:Message:message-card-aoi-05-yukt-00:details[26;messageDetailId].text": [
+    [
+      "Come on, big brother",
+      "Come on, onii-chan"
+    ]
+  ],
+  "masterdb:Message:message-event-ladder-22-0513-02:details[3;messageDetailId].text": [
+    [
+      "Hey, big sister~",
+      "Hey, onee-chan~"
+    ]
+  ]
+}

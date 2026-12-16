@@ -36,6 +36,7 @@ const sectionMeta = {
 	linked_messages: ['💬', 'Linked Messages'],
 	linked_telephones: ['☏', 'Linked Phone Calls'],
 	conditions: ['?', 'Condition Descriptions'],
+	transcript: ['🎙', 'Call Transcript'],
 	category: ['#', 'Category']
 };
 
@@ -81,6 +82,7 @@ const sectionOverrides = {
 	linked_messages: ['💬', 'Linked Messages'],
 	linked_telephones: ['☏', 'Linked Phone Calls'],
 	conditions: ['?', 'Condition Descriptions'],
+	transcript: ['🎙', 'Call Transcript'],
 	search: ['🔍', 'Search Results'],
 	category: ['#', 'Category']
 };
@@ -967,6 +969,7 @@ export function GET({ url }) {
 	}
 
 	if (type === 'telephone') {
+		sections.push(section('transcript', "source_type = 'transcript' AND scope_type = 'telephone' AND scope_id = $id", { $id: id }));
 		sections.push(linkedUnitSection('linked_messages', type, id, ['message']));
 		sections.push(linkedUnitSection('conditions', type, id, ['condition_description']));
 	}

@@ -26,7 +26,7 @@ export function GET({ request, url }) {
 	}
 	try {
 		const cursor = readCursor(url.searchParams.get('cursor'));
-		const translator = (url.searchParams.get('translator') ?? '').trim().slice(0, 24);
+		const translator = (url.searchParams.get('translator') ?? '').trim().slice(0, 120);
 		const { items, nextCursor } = listRecentWork({ limit, translator, cursor, view });
 		return json({ items, next_cursor: nextCursor }, { headers: { 'cache-control': 'no-store' } });
 	} catch (error) {

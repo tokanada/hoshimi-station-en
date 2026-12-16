@@ -282,6 +282,23 @@
 	let recentItems = $state([]);
 	let recentTranslators = $state([]);
 	let recentTranslator = $state("");
+	const botTranslatorNames = new Set([
+		"ai-draft",
+		"name-sync",
+		"manual-fix",
+		"claude-fix",
+		"TestUser",
+		"glm-5.3-flash+qwen3.8-flash",
+		"claude-opus-5-5+sonnet-5-5",
+	]);
+	const isBotTranslator = (name) =>
+		name.startsWith("[") || botTranslatorNames.has(name);
+	let recentHumanTranslators = $derived(
+		recentTranslators.filter((t) => !isBotTranslator(t.translator_name)),
+	);
+	let recentBotTranslators = $derived(
+		recentTranslators.filter((t) => isBotTranslator(t.translator_name)),
+	);
 	let recentError = $state("");
 	let recentLoading = $state(false);
 	let showOnlyUntranslated = $state(false);
@@ -1549,6 +1566,7 @@
 			.replace(/\[[^\]]+\]/g, "")
 			.split(".")
 			.pop();
+		if (/^line:\d+$/.test(clean)) return "Line";
 		return fieldNames[clean] ?? clean ?? path;
 	}
 
@@ -1602,12 +1620,63 @@
 
 	function unitTitle(unit) {
 		const speaker = displaySpeaker(unit);
+		if (unit.source_type === "transcript") {
+			const context = transcriptContext(unit);
+			const start = formatClock(context.start);
+			const end = formatClock(context.end);
+			const time = start && end ? ` · ${start}–${end}` : "";
+			const prefix = speaker ? `${speaker} · ` : "";
+			return `${prefix}Line ${unit.line_no ?? unit.field_path}${time}`;
+		}
 		if (unit.source_type === "adv") {
 			const prefix = speaker ? `${speaker} · ` : "";
 			return `${prefix}${unit.field_path}${unit.line_no ? ` · line ${unit.line_no}` : ""}`;
 		}
 		if (speaker) return `${speaker} · ${fieldLabel(unit.field_path)}`;
 		return fieldLabel(unit.field_path);
+	}
+
+	function transcriptContext(unit) {
+		try {
+			return JSON.parse(unit.context_json ?? "{}") ?? {};
+		} catch {
+			return {};
+		}
+	}
+
+	function formatClock(value) {
+		const seconds = Number(value);
+		if (!Number.isFinite(seconds) || seconds < 0) return "";
+		const whole = Math.floor(seconds);
+		return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, "0")}`;
+	}
+
+	function transcriptFlags(unit) {
+		const context = transcriptContext(unit);
+		const flags = Array.isArray(context.flags) ? context.flags : [];
+		return flags.map((flag) => {
+			if (flag === "check_audio")
+				return {
+					kind: flag,
+					label: "check audio",
+					title:
+						context.proofread_note ||
+						"Check the audio against this line",
+				};
+			if (flag === "low_confidence")
+				return {
+					kind: flag,
+					label: "low confidence",
+					title: `Whisper confidence · avg logprob ${context.avg_logprob ?? "?"} · no-speech ${context.no_speech_prob ?? "?"}`,
+				};
+			return { kind: flag, label: flag, title: "" };
+		});
+	}
+
+	function transcriptTextRaw(unit) {
+		return unit.source_type === "transcript"
+			? transcriptContext(unit).text_raw
+			: "";
 	}
 
 	function unitCode(unit) {
@@ -2492,6 +2561,15 @@
 													>
 												{/if}
 												{unitTitle(unit)}
+												{#if unit.source_type === "transcript"}
+													{#each transcriptFlags(unit) as flag}
+														<span
+															class="type-badge flag-chip"
+															class:low-confidence={flag.kind === "low_confidence"}
+															title={flag.title}>{flag.label}</span
+														>
+													{/each}
+												{/if}
 											</strong>
 											<code>{unitCode(unit)}</code>
 										</header>
@@ -2501,6 +2579,12 @@
 												<SearchText text={displayText(unit.original_text)} query={bodyFindOpen ? bodyFindTerm : ""} />
 											</p>
 										</div>
+										{#if transcriptTextRaw(unit)}
+											<details class="whisper-original">
+												<summary>Whisper original</summary>
+												<p class="escaped">{displayText(transcriptTextRaw(unit))}</p>
+											</details>
+										{/if}
 										<div class="row current">
 											<div class="row-label">Current</div>
 											<p class="escaped">
@@ -2794,11 +2878,20 @@
 					<span>Worker</span>
 					<select bind:value={recentTranslator} onchange={loadRecent}>
 						<option value="">All</option>
-						{#each recentTranslators as translator}
+						{#each recentHumanTranslators as translator}
 							<option value={translator.translator_name}>
 								{translator.translator_name} · {translator.count}
 							</option>
 						{/each}
+						{#if recentBotTranslators.length}
+							<optgroup label="Bots">
+								{#each recentBotTranslators as translator}
+									<option value={translator.translator_name}>
+										{translator.translator_name} · {translator.count}
+									</option>
+								{/each}
+							</optgroup>
+						{/if}
 					</select>
 				</label>
 				<button

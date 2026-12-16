@@ -68,6 +68,39 @@ Kansai teasing; Suzu = theatrical ojou-sama `desu wa`; Mei = breezy run-on cat-l
 Kotono = disciplined polite, stammers when praised; Chisa = shy timid with quiet courage.
 Address style: first names between close peers; `Lastname-san` where JP uses family name
 + さん; honorifics stay romanized (-san, -chan, -senpai, -sensei).
+Sibling terms are source-gated: `お兄ちゃん`=Onii-chan · `お姉ちゃん`=Onee-chan ·
+`お兄さん`=Onii-san · `お姉さん`=Onee-san · `お兄様`=Onii-sama · `お姉様`=Onee-sama ·
+`妹`=Imouto · `弟`=Otouto. Use them only when the JP original contains that form.
+Prolonged/dialect spellings of the gated forms (`お姉ちゃ～ん`, `おねえちゃーん`,
+`おにいちゃん`) follow the same -chan mapping; never switch them to -san.
+Plurals follow English rules: `お兄ちゃん達`=Onii-chans · `お姉ちゃん達`=Onee-chans ·
+`お兄さん達`=Onii-sans · `お姉さん達`=Onee-sans · `妹達`=Imoutos · `弟達`=Otoutos.
+Never use Onee-chan for 妹 or Onii-chan for 弟.
+`兄` stays older brother / big brother; `姉` stays older sister / big sister.
+Compounds stay natural English: `姉妹`=sisters · `兄妹`=siblings ·
+`兄弟`=brothers/siblings · `弟子`=disciple · `姉妹ユニット`=sister unit; the
+`SISTERS` brand also stays English. Role/metaphor uses take the romaji:
+`妹キャラ`=Imouto character · `妹系`=Imouto type · `お姉ちゃん力`=Onee-chan power ·
+`お姉さん力`=Onee-san power · `お姉さん枠`=Onee-san slot/role.
+Third-person/narration is included: “Mei has an imouto.” Mixed sibling lists map
+each form in the list: `兄貴も、僕も、弟も`=“My onii-chan, me, and my otouto.”
+Capitalization: capitalize these only at sentence starts, in titles/names/UI labels,
+after a leading dialogue dash, at a parenthetical sentence start, or at the start of
+a complete quoted sentence; lowercase them mid-sentence (“my onee-chan”, “your imouto”,
+“Chisa-onee-chan”). After an ellipsis, lowercase by default. Capitalized forms in
+mapping tables and backticked labels are canonical.
+Cousin references that use `お姉ちゃん` / `お姉さん` use Onee-chan / Onee-san; keep
+explicit `従姉妹` as “cousin” (e.g. “my cousin onee-san”). Saki calls Chisa imouto;
+Chisa calls Saki onee-chan; Rei calls her brother onii-chan; Sumire uses onii-chan /
+onee-chan for older brother/sister figures when the source uses those forms.
+Chisa: every `お姉ちゃん` or `お姉さん` in her lines -> Onee-chan / Onee-san, even if
+current EN uses Saki-chan, a pronoun, you/your, or omits it. Someone else's sister ->
+`your onee-chan` / `your onee-san`; story character -> `her onee-chan` / `her onee-san`.
+Apply the same source-gated mapping to every
+speaker: e.g. Kotono -> Mana = Onee-chan; Mana -> Kotono = Imouto; Saki -> Chisa =
+Imouto. Elongated: `お兄ちゃーん`=Onii-chaaan · `お兄ちゃーーーん`=Onii-chaaaaan ·
+`お姉ちゃーん`=Onee-chaaan. Never use English stretched spellings like
+Big Brotheeeer / Big brooo.
 
 ## SUMIRE RULE 
 
@@ -99,6 +132,10 @@ Speaker names are applied automatically to `name=` fields. Never write a speaker
 | miho | miho |
 | {user} | {user} |
 | {user}？ | {user}? |
+| {user}さん | {user}-san |
+| {user}くん / {user}君 | {user}-kun |
+| {user}ちゃん | {user}-chan |
+| {user}様 | {user}-sama |
 | お客さん | Customer |
 | ごま鯖ンナちゃん | Gomasabunna-chan |
 | もう一人の僕 | Another Me |

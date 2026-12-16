@@ -489,6 +489,12 @@ function whereFor(type, id, key, category) {
 	}
 
 	if (type === 'telephone') {
+		if (key === 'transcript') {
+			return [
+				`source_type = 'transcript' AND scope_type = 'telephone' AND scope_id = $id`,
+				{ $id: id }
+			];
+		}
 		if (key === 'linked_messages') {
 			return [
 				`(translation_units.scope_type, translation_units.scope_id) IN (

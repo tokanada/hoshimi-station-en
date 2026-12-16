@@ -1835,6 +1835,239 @@ def prefill_import_translations(
     return stats
 
 
+def import_transcripts(
+    conn: sqlite3.Connection,
+    root: Path,
+    *,
+    only_missing: bool = False,
+    in_dir: Path | None = None,
+    en_dir: Path | None = None,
+) -> dict[str, Any]:
+    """Import phone-call transcript segments as translation units.
+
+    One unit per segment, keyed by telephone id and the segment's stable line
+    number. Existing rows are refreshed for speaker/original_text/context_json
+    when those changed; translations from ``phone_en`` are only written when the
+    row is empty (or, outside ``only_missing`` mode, when the row still holds an
+    AI prefill). The caller owns the transaction.
+    """
+    root = Path(root)
+    in_dir = Path(in_dir) if in_dir is not None else root / "transcripts" / "phone"
+    en_dir = Path(en_dir) if en_dir is not None else root / "transcripts" / "phone_en"
+
+    stats: dict[str, Any] = {
+        "inserted": 0,
+        "updated": 0,
+        "translations_filled": 0,
+        "skipped": 0,
+        "warnings": [],
+    }
+    warnings: list[str] = stats["warnings"]
+
+    telephone_ids = (
+        {row[0] for row in conn.execute("SELECT entity_id FROM entities WHERE entity_type = 'telephone'")}
+        if table_exists(conn, "entities")
+        else set()
+    )
+    speaker_cache: dict[str, str] = {}
+
+    def speaker_for(character_id: str) -> str:
+        if character_id not in speaker_cache:
+            label = character_id
+            row = conn.execute(
+                "SELECT label FROM entities WHERE entity_type = 'character' AND entity_id = ? LIMIT 1",
+                (character_id,),
+            ).fetchone()
+            if row and str(row[0] or "").strip():
+                label = str(row[0])
+            speaker_cache[character_id] = label
+        return speaker_cache[character_id]
+
+    seen_unit_ids: set[str] = set()
+    for path in sorted(in_dir.glob("*.json")):
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            warnings.append(f"{path.name}: cannot read transcript ({exc}); skipped")
+            stats["skipped"] += 1
+            continue
+        if not isinstance(doc, dict):
+            warnings.append(f"{path.name}: transcript is not a JSON object; skipped")
+            stats["skipped"] += 1
+            continue
+
+        telephone_id = str(doc.get("telephone_id") or "").strip()
+        if not telephone_id or telephone_id not in telephone_ids:
+            warnings.append(
+                f"{path.name}: no telephone entity for {telephone_id or '<missing telephone_id>'}; skipped"
+            )
+            stats["skipped"] += 1
+            continue
+        character_id = str(doc.get("character_id") or "").strip()
+        speaker = speaker_for(character_id) if character_id else ""
+        duration = doc.get("duration")
+        audio_clip = str(doc.get("audio_clip_name") or path.stem)
+
+        en_by_line: dict[int, str] = {}
+        en_model = ""
+        en_path = en_dir / path.name
+        if en_path.is_file():
+            try:
+                en_doc = json.loads(en_path.read_text(encoding="utf-8"))
+            except (OSError, ValueError) as exc:
+                warnings.append(f"{en_path.name}: cannot read translations ({exc}); ignored")
+                en_doc = None
+            if isinstance(en_doc, dict):
+                en_model = str(en_doc.get("model") or "").strip()
+                for entry in en_doc.get("lines") or []:
+                    if not isinstance(entry, dict):
+                        continue
+                    en_line = entry.get("line")
+                    en_text = entry.get("en")
+                    if (
+                        isinstance(en_line, int)
+                        and not isinstance(en_line, bool)
+                        and isinstance(en_text, str)
+                        and en_text.strip()
+                    ):
+                        en_by_line[en_line] = en_text.strip()
+            elif en_doc is not None:
+                warnings.append(f"{en_path.name}: translations are not a JSON object; ignored")
+        translator_name = f"[ai] {en_model}".strip()
+
+        try:
+            source_file = path.resolve().relative_to(root.resolve()).as_posix()
+        except ValueError:
+            source_file = path.as_posix()
+
+        for segment in doc.get("segments") or []:
+            if not isinstance(segment, dict):
+                warnings.append(f"{path.name}: malformed segment skipped")
+                continue
+            line = segment.get("line")
+            text = segment.get("text")
+            if not isinstance(line, int) or isinstance(line, bool) or not isinstance(text, str):
+                warnings.append(f"{path.name}: malformed segment skipped")
+                continue
+            unit_id = f"transcript:Telephone:{telephone_id}:line:{line:03d}"
+            if unit_id in seen_unit_ids:
+                warnings.append(f"{path.name}: duplicate line {line} for {telephone_id}; skipped")
+                continue
+            seen_unit_ids.add(unit_id)
+            field_path = f"line:{line:03d}"
+
+            context: dict[str, Any] = {
+                "start": segment.get("start"),
+                "end": segment.get("end"),
+                "duration_of_call": duration,
+                "audio_clip": audio_clip,
+                "avg_logprob": segment.get("avg_logprob"),
+                "no_speech_prob": segment.get("no_speech_prob"),
+                "flags": segment.get("flags") or [],
+            }
+            proofread_note = segment.get("proofread_note")
+            if proofread_note:
+                context["proofread_note"] = proofread_note
+            if "text_raw" in segment and segment["text_raw"] != text:
+                context["text_raw"] = segment["text_raw"]
+            context_json = json.dumps(context, ensure_ascii=False)
+
+            en_text = en_by_line.get(line)
+            existing = conn.execute(
+                """
+                SELECT speaker, original_text, context_json, translation_text, status, translator_name
+                FROM translation_units
+                WHERE unit_id = ?
+                """,
+                (unit_id,),
+            ).fetchone()
+            if existing is None:
+                unit_upsert(
+                    conn,
+                    unit_id,
+                    "transcript",
+                    "Telephone",
+                    source_file,
+                    telephone_id,
+                    field_path,
+                    text,
+                    line_no=line,
+                    speaker=speaker,
+                    scope_type="telephone",
+                    scope_id=telephone_id,
+                )
+                conn.execute(
+                    """
+                    UPDATE translation_units
+                    SET context_json = ?, translation_text = ?, status = ?,
+                        translator_name = ?, updated_at = ?
+                    WHERE unit_id = ?
+                    """,
+                    (
+                        context_json,
+                        en_text or "",
+                        "prefilled" if en_text else "new",
+                        translator_name if en_text else "",
+                        now(),
+                        unit_id,
+                    ),
+                )
+                stats["inserted"] += 1
+                continue
+
+            old_speaker, old_text, old_context, old_translation, old_status, old_translator = existing
+            assignments: list[str] = []
+            params: list[Any] = []
+            if old_speaker != speaker:
+                assignments.append("speaker = ?")
+                params.append(speaker)
+            if old_text != text:
+                assignments.append("original_text = ?")
+                params.append(text)
+            if old_context != context_json:
+                assignments.append("context_json = ?")
+                params.append(context_json)
+            if assignments:
+                assignments.append("updated_at = ?")
+                params.append(now())
+                params.append(unit_id)
+                conn.execute(
+                    f"UPDATE translation_units SET {', '.join(assignments)} WHERE unit_id = ?",
+                    params,
+                )
+                stats["updated"] += 1
+
+            if en_text:
+                if old_translation == "":
+                    cursor = conn.execute(
+                        """
+                        UPDATE translation_units
+                        SET translation_text = ?, status = 'prefilled', translator_name = ?, updated_at = ?
+                        WHERE unit_id = ? AND translation_text = ''
+                        """,
+                        (en_text, translator_name, now(), unit_id),
+                    )
+                    if cursor.rowcount:
+                        stats["translations_filled"] += 1
+                elif (
+                    not only_missing
+                    and old_status == "prefilled"
+                    and str(old_translator).startswith("[ai]")
+                    and old_translation != en_text
+                ):
+                    conn.execute(
+                        """
+                        UPDATE translation_units
+                        SET translation_text = ?, status = 'prefilled', translator_name = ?, updated_at = ?
+                        WHERE unit_id = ?
+                        """,
+                        (en_text, translator_name, now(), unit_id),
+                    )
+                    stats["updated"] += 1
+
+    return stats
+
+
 def rebuild(
     db_path: Path,
     *,
@@ -1863,6 +2096,7 @@ def rebuild(
         import_masterdb(conn, story_duplicates)
         import_adv(conn, set(shelf_adv_duplicates))
         localization_imported = import_localization(conn)
+        transcript_stats = import_transcripts(conn, ROOT)
         restore_existing_translations(conn, story_duplicates)
         localization_seeded = 0 if had_localization_units else seed_localization_translations(conn)
         prefill_stats = prefill_import_translations(
@@ -1874,6 +2108,7 @@ def rebuild(
         prefill_stats["new_untranslated"] = track_new_untranslated_units(conn, had_existing_units)
         prefill_stats["localization_imported"] = localization_imported
         prefill_stats["localization_seeded"] = localization_seeded
+        prefill_stats["transcripts"] = transcript_stats
         install_change_tracking(conn)
         conn.commit()
         return prefill_stats
@@ -1928,6 +2163,14 @@ def main() -> None:
             f"localization_units={prefill_stats['localization_imported']} "
             f"seeded={prefill_stats['localization_seeded']}"
         )
+        transcripts = prefill_stats["transcripts"]
+        print(
+            "transcript_units "
+            f"inserted={transcripts['inserted']} updated={transcripts['updated']} "
+            f"translations_filled={transcripts['translations_filled']} skipped={transcripts['skipped']}"
+        )
+        for warning in transcripts["warnings"]:
+            print(f"transcript_warning {warning}")
         auto_skill = prefill_stats["auto_skill"]
         print(
             "auto_skill_translations="

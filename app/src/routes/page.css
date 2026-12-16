@@ -653,6 +653,28 @@
 		background: var(--surface-2);
 		color: var(--accent-text);
 	}
+	.flag-chip {
+		margin-left: 8px;
+		background: #4a2a2a;
+		color: #f2b8b8;
+	}
+	.flag-chip.low-confidence {
+		background: #4a3a1f;
+		color: #f0d090;
+	}
+	.whisper-original {
+		padding: 10px 14px;
+		border-bottom: 1px solid var(--border-soft);
+		color: var(--muted);
+		font-size: 12px;
+	}
+	.whisper-original summary {
+		cursor: pointer;
+	}
+	.whisper-original p {
+		margin: 8px 0 0;
+		color: var(--text);
+	}
 	.unit-card header code {
 		color: var(--muted);
 		font-size: 11px;

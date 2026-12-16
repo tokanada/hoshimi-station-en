@@ -28,7 +28,9 @@ Breaking these corrupts the game or fails the save.
 
 ## `{user}` handling
 
-- `{user}くん`, `{user}君`, `{user}さん` -> `{user}`.
+- Keep the honorific the source uses, romanized as a hyphenated suffix: `{user}さん` -> `{user}-san`, `{user}くん` / `{user}君` -> `{user}-kun`, `{user}ちゃん` -> `{user}-chan`, `{user}様` -> `{user}-sama`.
+- Drop the suffix only when the source has no honorific: `{user}` alone stays `{user}`.
+- Write it with a hyphen and no space (`{user}-san`, never `{user} san` or `{user}san`).
 - The player is the Manager / Producer. `マネージャーさん` -> `Manager`.
 
 ## Punctuation map
@@ -58,6 +60,38 @@ Breaking these corrupts the game or fails the save.
 - Honorifics are romanized and kept (-san, -chan, -kun, -sama). Do not convert them to Mr./Ms. or older-sister terms.
 - First names between close peers; `Lastname-san` where the Japanese uses family name + さん.
 - Check linked stories/messages when the form of address is ambiguous.
+
+### Sibling terms
+
+Sibling romaji is **source-gated**. Use it only when the Japanese original actually contains that form:
+
+| Japanese | English |
+| --- | --- |
+| `お兄ちゃん` | `Onii-chan` |
+| `お姉ちゃん` | `Onee-chan` |
+| `お兄さん` | `Onii-san` |
+| `お姉さん` | `Onee-san` |
+| `お兄様` | `Onii-sama` |
+| `お姉様` | `Onee-sama` |
+| `妹` | `Imouto` |
+| `弟` | `Otouto` |
+
+- Prolonged or dialect spellings of the gated forms (`お姉ちゃ～ん`, `おねえちゃーん`, `おにいちゃん`) use the same `-chan` mapping; do not switch them to `-san`.
+- Do not infer these from the English or from the relationship alone.
+- `兄` stays "older brother" / "big brother"; `姉` stays "older sister" / "big sister". Do not convert `兄` / `姉` to romaji.
+- Never use `Onee-chan` for `妹` or `Onii-chan` for `弟`.
+- `姉妹` -> "sisters"; `兄妹` -> "siblings"; `兄弟` -> "brothers/siblings"; `弟子` -> "disciple". Keep these compounds and the `SISTERS` brand in natural English; `姉妹ユニット` stays "sister unit".
+- Role and metaphor uses still take the romaji: `妹キャラ` -> "Imouto character", `妹系` -> "Imouto type", `お姉ちゃん力` -> "Onee-chan power", `お姉さん力` -> "Onee-san power", `お姉さん枠` -> "Onee-san slot/role".
+- Use English plurals for plural sibling terms: `お兄ちゃん達` -> "Onii-chans", `お姉ちゃん達` -> "Onee-chans", `お兄さん達` -> "Onii-sans", `お姉さん達` -> "Onee-sans", `妹達` -> "Imoutos", `弟達` -> "Otoutos".
+- Third-person and narration references use the same mapping: "Mei has an imouto."
+- In mixed sibling lists, map each sibling form: `兄貴も、僕も、弟も` -> "My onii-chan, me, and my otouto."
+- If `お姉ちゃん` / `お姉さん` refers to a cousin, use `Onee-chan` / `Onee-san` respectively; keep the cousin relation when the source states `従姉妹` (e.g. "my cousin onee-san").
+- Capitalize sibling terms only at sentence starts, in title/name/UI fields, after a leading dialogue dash, at a parenthetical sentence start (`（Onee-chan...`), or at the start of a complete quoted sentence.
+- Lowercase them mid-sentence: "my onee-chan", "your imouto", "my onii-chan's advice". Hyphenated address forms lowercase the term ("Chisa-onee-chan"). After an ellipsis, lowercase by default: "Ah… onee-chan". Capitalized forms in mapping tables and backticked term labels are canonical.
+- Saki calls Chisa her `Imouto` when the source uses `妹`; Chisa calls Saki `Onee-chan` / `Onee-san` when the source uses `お姉ちゃん` / `お姉さん`. Rei calls her brother `Onii-chan` / `Onii-san` when the source uses `お兄ちゃん` / `お兄さん`. Sumire uses `Onii-chan` / `Onii-san` and `Onee-chan` / `Onee-san` for older brother/sister figures when the source uses the corresponding form.
+- Chisa (`白石千紗`) must render every `お姉ちゃん` or `お姉さん` in her lines as `Onee-chan` or `Onee-san`, even when the current English uses `Saki-chan`, a pronoun, `you`/`your`, or omits the word. If the sister belongs to someone else, use `your onee-chan` / `your onee-san`; for a story character's sister, use `her onee-chan` / `her onee-san` or the appropriate wording.
+- Apply the source-gated mapping to every speaker, not only Chisa. For example: Kotono uses `Onee-chan` for Mana; Mana uses `Onee-chan` when referring to herself to Kotono and `Imouto` when referring to Kotono; Saki uses `Imouto` for Chisa and `Onee-chan` when referring to herself to Chisa. If the English currently uses a name, pronoun, or omission, rewrite it to the romaji term rather than leaving the sibling reference out.
+- Preserve elongated source forms: `お兄ちゃーん` -> `Onii-chaaan`; `お兄ちゃーーーん` -> `Onii-chaaaaan`; `お姉ちゃーん` -> `Onee-chaaan`. Do not use English stretched spellings like `Big Brotheeeer` or `Big brooo`.
 
 ## Story titles, places and choices
 

@@ -4,7 +4,12 @@
 // writes ai_suggestions rows; nothing touches translation_text unless DRAFT_AUTO_ACCEPT=1.
 //
 //   node scripts/draft_new.mjs [--limit N] [--batch N] [--refs N] [--dry-run] [--db PATH]
+//                                [--glob '<source_file GLOB>']
 //   env: DRAFT_AUTO_ACCEPT=1 (accept gate-passing drafts), DRAFT_ACCEPT_AS=<translator name>
+//
+// Without --glob only newly imported units are drafted. With --glob, any unit whose
+// source_file matches the GLOB (and whose translation is still empty) is drafted, e.g.
+//   node scripts/draft_new.mjs --glob 'adv_*_2505*'
 import { readFileSync } from 'node:fs';
 import { randomUUID } from 'node:crypto';
 import path from 'node:path';
@@ -31,6 +36,7 @@ const dryRun = args.includes('--dry-run');
 const limit = Number(opt('limit', 0)) || Infinity;
 const batchSize = Math.min(Number(opt('batch', 40)) || 40, 150);
 const refLimit = Number(opt('refs', 20));
+const glob = String(opt('glob', '')).trim();
 const autoAccept = process.env.DRAFT_AUTO_ACCEPT === '1';
 const acceptAs = process.env.DRAFT_ACCEPT_AS || 'ai-draft';
 process.env.DB_PATH = path.resolve(opt('db', process.env.DB_PATH || path.join(root, 'data/hoshimi.sqlite3')));
@@ -54,13 +60,20 @@ const { recordReview } = await import(load('codex-reviews.js'));
 const { acceptSuggestion } = await import(load('ai-suggestions.js'));
 
 const db = getDb();
-const targets = all(`SELECT u.unit_id, u.source_file, u.scope_id, u.category, u.field_path, u.speaker, u.original_text
-	FROM new_import_units n JOIN translation_units u ON u.unit_id = n.unit_id AND u.original_text = n.original_text
-	LEFT JOIN ai_suggestions s ON s.unit_id = u.unit_id
-	WHERE TRIM(u.translation_text) = '' AND s.unit_id IS NULL
-	ORDER BY u.source_file, u.unit_id`).slice(0, Number.isFinite(limit) ? limit : undefined);
+const targetSql = glob
+	? `SELECT u.unit_id, u.source_file, u.scope_id, u.category, u.field_path, u.speaker, u.original_text
+		FROM translation_units u
+		LEFT JOIN ai_suggestions s ON s.unit_id = u.unit_id
+		WHERE TRIM(u.translation_text) = '' AND s.unit_id IS NULL AND u.source_file GLOB $glob
+		ORDER BY u.source_file, u.unit_id`
+	: `SELECT u.unit_id, u.source_file, u.scope_id, u.category, u.field_path, u.speaker, u.original_text
+		FROM new_import_units n JOIN translation_units u ON u.unit_id = n.unit_id AND u.original_text = n.original_text
+		LEFT JOIN ai_suggestions s ON s.unit_id = u.unit_id
+		WHERE TRIM(u.translation_text) = '' AND s.unit_id IS NULL
+		ORDER BY u.source_file, u.unit_id`;
+const targets = all(targetSql, glob ? { $glob: glob } : {}).slice(0, Number.isFinite(limit) ? limit : undefined);
 
-console.log(`${targets.length} untranslated new units without a suggestion` + (dryRun ? ' (dry run)' : ''));
+console.log(`${targets.length} untranslated ${glob ? `units matching ${glob}` : 'new units'} without a suggestion` + (dryRun ? ' (dry run)' : ''));
 if (!targets.length) process.exit(0);
 if (!dryRun && !client.aiApiKey()) {
 	console.error('No AI key: set GEMINI_API_KEY, HYPER_API_KEY or OPENAI_API_KEY.');
