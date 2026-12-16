@@ -17,8 +17,7 @@ Source of truth: this guideline, docs/GLOSSARY.md (names, groups, places, fixed 
 
 [2. Placeholders and the player]
 
-- `{user}` is the Manager / Producer. English has no particles: leave `{user}` as is where it stands.
-- `{user}くん`, `{user}君`, `{user}さん` -> `{user}` (honorific dropped unless the voice clearly needs it).
+- `{user}` is the Manager / Producer. Keep the `{user}` token intact and keep the honorific the source uses, romanized as a hyphenated suffix: `{user}さん` -> `{user}-san`, `{user}くん` / `{user}君` -> `{user}-kun`, `{user}ちゃん` -> `{user}-chan`, `{user}様` -> `{user}-sama`. No space before the suffix.
 - Mei may address `{user}` in her own breezy way; follow the source's tone.
 - `マネージャーさん` -> `Manager`.
 

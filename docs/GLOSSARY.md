@@ -132,6 +132,10 @@ Speaker names are applied automatically to `name=` fields. Never write a speaker
 | miho | miho |
 | {user} | {user} |
 | {user}？ | {user}? |
+| {user}さん | {user}-san |
+| {user}くん / {user}君 | {user}-kun |
+| {user}ちゃん | {user}-chan |
+| {user}様 | {user}-sama |
 | お客さん | Customer |
 | ごま鯖ンナちゃん | Gomasabunna-chan |
 | もう一人の僕 | Another Me |

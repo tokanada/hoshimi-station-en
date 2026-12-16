@@ -28,7 +28,9 @@ Breaking these corrupts the game or fails the save.
 
 ## `{user}` handling
 
-- `{user}くん`, `{user}君`, `{user}さん` -> `{user}`.
+- Keep the honorific the source uses, romanized as a hyphenated suffix: `{user}さん` -> `{user}-san`, `{user}くん` / `{user}君` -> `{user}-kun`, `{user}ちゃん` -> `{user}-chan`, `{user}様` -> `{user}-sama`.
+- Drop the suffix only when the source has no honorific: `{user}` alone stays `{user}`.
+- Write it with a hyphen and no space (`{user}-san`, never `{user} san` or `{user}san`).
 - The player is the Manager / Producer. `マネージャーさん` -> `Manager`.
 
 ## Punctuation map
