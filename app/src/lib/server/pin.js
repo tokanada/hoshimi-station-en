@@ -1,5 +1,6 @@
 import { randomBytes, scryptSync, timingSafeEqual } from 'node:crypto';
 import { get, run } from '$lib/server/db.js';
+import { isReservedNickname } from '$lib/server/agent-names.js';
 
 const PREFIX = 'scrypt$';
 
@@ -29,6 +30,9 @@ export function verifyUser(nickname, pin) {
 	const cleanNickname = String(nickname ?? '').trim().slice(0, 24);
 	const cleanPin = String(pin ?? '').trim();
 	if (!cleanNickname || !/^\d{6}$/.test(cleanPin)) return null;
+	// Reserved nicknames (agent/bot prefixes, ai-draft) never authenticate, even when a
+	// legacy users row with a matching PIN exists.
+	if (isReservedNickname(cleanNickname)) return null;
 	const row = get('SELECT nickname, pin FROM users WHERE nickname = $nickname', { $nickname: cleanNickname });
 	if (!row || !matches(row.pin, cleanPin)) return null;
 	if (!String(row.pin).startsWith(PREFIX)) {

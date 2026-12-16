@@ -1,6 +1,7 @@
 import { get, json, run } from '$lib/server/db.js';
 import { isAdminNickname } from '$lib/server/admin.js';
 import { hashPin, verifyUser } from '$lib/server/pin.js';
+import { isReservedNickname } from '$lib/server/agent-names.js';
 
 function cleanNickname(value) {
 	return String(value ?? '').trim().slice(0, 24);
@@ -16,6 +17,11 @@ export async function POST({ request }) {
 	const pin = cleanPin(body.pin);
 
 	if (!nickname) return json({ error: 'Enter a nickname.' }, { status: 400 });
+	// Reserved nicknames impersonate AI agent batches and the system prefixes; reject them
+	// before any user lookup or insert.
+	if (isReservedNickname(nickname)) {
+		return json({ error: 'This nickname is reserved for AI agent batches; choose another.' }, { status: 400 });
+	}
 	if (!/^\d{6}$/.test(pin)) return json({ error: 'The PIN must be 6 digits.' }, { status: 400 });
 
 	const existing = get('SELECT nickname, pin FROM users WHERE nickname = $nickname', { $nickname: nickname });

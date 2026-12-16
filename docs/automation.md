@@ -105,11 +105,11 @@ Set in `sync.env`:
     DRAFT_ACCEPT_AS=ai-draft
     AUTO_PUBLISH=1             # run publish_release.py --push after drafting
     PUBLISH_MIRROR=/path/to/ipr-translation-data-en-public   # clean git checkout with push access
-    PUBLISH_REQUIRE_REVIEW=1   # optional: skip publishing while any draft is unaccepted
+    PUBLISH_REQUIRE_REVIEW=1   # optional: skip publishing while any ai_suggestions row is unaccepted (drafts or suggestions, including stale ones)
     PUBLISH_INCLUDE_NEW=1      # also ship masterTrans keys not yet in the shipped files (default drops them)
 
-Publish exit codes: 0 ok (or nothing changed); 3 skipped because drafts are pending review (logged, not an
-error); anything else (2 dirty/missing mirror, 4 missing export part) fails the run. Drafts rejected by the
+Publish exit codes: 0 ok (or nothing changed); 3 skipped because unaccepted AI suggestions are pending
+review (logged, not an error); anything else (2 dirty/missing mirror, 4 missing export part) fails the run. Drafts rejected by the
 gate never reach the DB, so with auto-accept on only gate-passing text is published. The mirror's git
 credentials must work non-interactively (deploy key or token).
 

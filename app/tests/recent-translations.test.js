@@ -36,8 +36,10 @@ const recentWorkUrl = dataUrl(readFileSync(new URL('../src/lib/server/recent-wor
  .replace("'$lib/server/db.js'", JSON.stringify(dbUrl)));
 const gateUrl = dataUrl(readFileSync(new URL('../src/lib/server/gate.js', import.meta.url), 'utf8')
  .replace("'$lib/server/db.js'", JSON.stringify(dbUrl)));
+const agentNamesUrl = dataUrl(readFileSync(new URL('../src/lib/server/agent-names.js', import.meta.url), 'utf8'));
 const pinUrl = dataUrl(readFileSync(new URL('../src/lib/server/pin.js', import.meta.url), 'utf8')
- .replace("'$lib/server/db.js'", JSON.stringify(dbUrl)));
+ .replace("'$lib/server/db.js'", JSON.stringify(dbUrl))
+ .replace("'$lib/server/agent-names.js'", JSON.stringify(agentNamesUrl)));
 for (const nickname of ['alice', 'bob']) {
  db.prepare("INSERT INTO users VALUES (?, '123456', '', '')").run(nickname);
 }

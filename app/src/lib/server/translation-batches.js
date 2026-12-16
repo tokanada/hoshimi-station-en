@@ -8,6 +8,11 @@ export const MAX_BATCH_LINES = 100;
 
 const MAX_TRANSLATION_LENGTH = 20000;
 
+// adapter-node rejects request bodies over its BODY_SIZE_LIMIT (default 512 KiB) with a bare
+// 413 before the handler runs. Cap the total serialized request well under that so oversized
+// batches fail with a clear JSON error instead.
+export const MAX_REQUEST_BYTES = 400 * 1024;
+
 function bad(message) {
 	throw Object.assign(new Error(message), { status: 400 });
 }
@@ -30,6 +35,10 @@ function validateRequest({ agent, translations, overwrite_human }) {
 	}
 	if (overwrite_human !== undefined && typeof overwrite_human !== 'boolean') {
 		bad('overwrite_human must be a boolean when it is given.');
+	}
+	const requestBytes = Buffer.byteLength(JSON.stringify({ agent, translations, overwrite_human }), 'utf8');
+	if (requestBytes > MAX_REQUEST_BYTES) {
+		bad(`the request is too large: ${requestBytes} bytes serialized; the limit is ${MAX_REQUEST_BYTES} bytes. Split the batch into smaller calls.`);
 	}
 	translations.forEach((line, index) => {
 		const fail = (detail) => bad(`Line ${index}: ${detail}`);
@@ -55,8 +64,17 @@ function applyLine(line, credit, overwriteHuman, batchId) {
 	if (unit.original_text !== line.base_original_text) {
 		return { outcome: 'rejected', code: 'stale', reason: 'the source text changed since the snapshot was taken; reload the latest content.' };
 	}
-	if (!line.translation_text.trim()) return { outcome: 'rejected', code: 'empty', reason: 'translation_text must not be blank.' };
+	// Line breaks are normalized first, against the source's line-break layout, so the
+	// blank check and the length limit both judge the text that would actually be saved.
 	const text = normalizeLineBreaks(unit.original_text ?? '', line.translation_text);
+	if (!text.trim()) return { outcome: 'rejected', code: 'empty', reason: 'translation_text must not be blank.' };
+	if (text.length > MAX_TRANSLATION_LENGTH) {
+		return {
+			outcome: 'rejected',
+			code: 'too_long',
+			reason: `the translated text is ${text.length} characters after line-break normalization; at most ${MAX_TRANSLATION_LENGTH} characters are allowed.`
+		};
+	}
 	// The stored text already equals what the line would save: treat as unchanged,
 	// so a retry after a timeout is harmless. Nothing is written, not even the credit.
 	if (unit.translation_text.trim() && unit.translation_text === text) return { outcome: 'unchanged' };

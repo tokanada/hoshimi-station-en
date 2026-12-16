@@ -139,6 +139,20 @@ test('mixed batch saves, keeps unchanged and rejects with one code per case', as
 	assert.equal(saved.status, 'translated');
 });
 
+test('a duplicate unit_id in one batch saves once and rejects the later line', async () => {
+	const { getDb, saveBatch } = await loadInMemory();
+	const db = getDb();
+	seedUnit(db, 'twice');
+	const result = saveBatch({ agent: 'atlas', translations: [
+		{ unit_id: 'twice', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'First words' },
+		{ unit_id: 'twice', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Second words' }
+	] });
+	assert.equal(result.counts.saved, 1);
+	assert.equal(result.counts.rejected, 1);
+	assert.equal(result.rejected[0].code, 'duplicate');
+	assert.equal(unitRow(db, 'twice').translation_text, 'First words');
+});
+
 test('retry of an identical batch returns unchanged and no batch id', async () => {
 	const { getDb, saveBatch } = await loadInMemory();
 	const db = getDb();
@@ -150,6 +164,117 @@ test('retry of an identical batch returns unchanged and no batch id', async () =
 	assert.deepEqual(retry.counts, { saved: 0, unchanged: 1, rejected: 0 });
 	const batchRows = db.prepare('SELECT COUNT(*) AS count FROM agent_batches').get();
 	assert.equal(batchRows.count, 1);
+});
+
+test('empty, gate_failed, stale base_original_text, stale revision and machine-line stale cases', async () => {
+	const { getDb, saveBatch } = await loadInMemory();
+	const db = getDb();
+	seedUnit(db, 'blank');
+	seedUnit(db, 'gated', { translation_text: 'Hello there', translator_name: '[agent] atlas' });
+	seedUnit(db, 'changed-source');
+	seedUnit(db, 'bumped');
+	db.prepare("UPDATE translation_units SET revision = 5 WHERE unit_id = 'bumped'").run();
+	seedUnit(db, 'machine', { translation_text: 'Draft line', translator_name: '[agent] atlas' });
+	const result = saveBatch({
+		agent: 'atlas',
+		translations: [
+			{ unit_id: 'blank', base_revision: 0, base_original_text: 'こんにちは', translation_text: '   \n  ' },
+			{ unit_id: 'gated', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'やあ！', base_translation_text: 'Hello there' },
+			{ unit_id: 'changed-source', base_revision: 0, base_original_text: 'older source', translation_text: 'Hello there' },
+			{ unit_id: 'bumped', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Hello there' },
+			{ unit_id: 'machine', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Replaced draft' }
+		]
+	});
+	assert.equal(result.saved.length, 0);
+	assert.deepEqual(result.rejected.map((entry) => entry.code), ['empty', 'gate_failed', 'stale', 'stale', 'stale']);
+	// The machine-line stale case names its missing base_translation_text.
+	assert.match(result.rejected[4].reason, /base_translation_text/);
+	// Each rejection message is descriptive.
+	assert.match(result.rejected[0].reason, /blank/);
+	assert.match(result.rejected[4].reason, /base_translation_text/);
+	// Nothing was written.
+	assert.equal(db.prepare("SELECT translation_text FROM translation_units WHERE unit_id = 'machine'").get().translation_text, 'Draft line');
+});
+
+test('a saved line carries gate warnings and a pending_suggestion flag', async () => {
+	const { getDb, saveBatch } = await loadInMemory();
+	const db = getDb();
+	// No human translation, so the machine-line rule allows the save; the source is
+	// very short while the translation is long enough to trip the gate's length warning.
+	seedUnit(db, 'yes');
+	db.prepare("INSERT INTO ai_suggestions (unit_id, translation_text, base_revision, base_original_text, base_translation_text, reason, created_at) VALUES ('yes', 'Draft suggestion', 0, 'こんにちは', '', 'machine draft', '2026-01-01 00:00:00')").run();
+	const long = 'Yes. ' + 'It really is a rather long line of English that stretches on for a good while, far longer than the source. ';
+	const result = saveBatch({ agent: 'atlas', translations: [
+		{ unit_id: 'yes', base_revision: 0, base_original_text: 'こんにちは', translation_text: long }
+	] });
+	assert.equal(result.saved.length, 1);
+	assert.equal(Array.isArray(result.saved[0].warnings), true);
+	assert.ok(result.saved[0].warnings.length > 0, JSON.stringify(result.saved[0].warnings));
+	// The unit's own unaccepted ai_suggestions row marks the saved line as pending.
+	assert.equal(result.saved[0].pending_suggestion, true);
+	assert.equal(db.prepare('SELECT COUNT(*) AS n FROM ai_suggestions WHERE unit_id = ? AND accepted_at IS NULL').get('yes').n, 1);
+});
+
+test('line breaks are normalized to the source layout when saving', async () => {
+	const { getDb, saveBatch } = await loadInMemory();
+	const db = getDb();
+	// Source with a literal backslash-n: real newlines in the translation become \n.
+	seedUnit(db, 'literal', { original_text: 'first\\nsecond' });
+	const literal = saveBatch({ agent: 'atlas', translations: [
+		{ unit_id: 'literal', base_revision: 0, base_original_text: 'first\\nsecond', translation_text: 'First\nSecond' }
+	] });
+	assert.equal(literal.saved.length, 1);
+	assert.equal(literal.saved[0].translation_text, 'First\\nSecond');
+	// Source with a real newline: a literal \n in the translation becomes a real newline.
+	seedUnit(db, 'real', { original_text: 'first\nsecond' });
+	const real = saveBatch({ agent: 'atlas', translations: [
+		{ unit_id: 'real', base_revision: 0, base_original_text: 'first\nsecond', translation_text: 'First\\nSecond' }
+	] });
+	assert.equal(real.saved.length, 1);
+	assert.equal(real.saved[0].translation_text, 'First\nSecond');
+	assert.equal(db.prepare('SELECT translation_text FROM translation_units WHERE unit_id = ?').get('real').translation_text, 'First\nSecond');
+});
+
+test('a request serialized over the byte cap is refused whole', async () => {
+	const { getDb, saveBatch } = await loadInMemory();
+	const db = getDb();
+	seedUnit(db, 'big-0');
+	// 21 lines × 20,000 ASCII characters: each line is within the per-line limit and the
+	// batch is within the 100-line limit, but the canonical request serializes past 400 KiB.
+	const bigText = 'a'.repeat(20000);
+	const translations = Array.from({ length: 21 }, (_, i) => ({
+		unit_id: `big-${i}`, base_revision: 0, base_original_text: 'こんにちは', translation_text: bigText
+	}));
+	const canonical = Buffer.byteLength(JSON.stringify({ agent: 'atlas', translations, overwrite_human: false }), 'utf8');
+	assert.ok(canonical > 400 * 1024, `fixture must exceed the cap: ${canonical}`);
+	assert.throws(() => saveBatch({ agent: 'atlas', translations, overwrite_human: false }), (error) => {
+		assert.equal(error.status, 400);
+		assert.match(error.message, /too large/);
+		assert.match(error.message, /limit/);
+		return true;
+	});
+	// Nothing was written: the cap rejects the whole request before any line is processed.
+	assert.equal(db.prepare('SELECT COUNT(*) AS n FROM translation_units').get().n, 1);
+	assert.equal(db.prepare('SELECT COUNT(*) AS n FROM agent_batches').get().n, 0);
+	assert.equal(db.prepare('SELECT COUNT(*) AS n FROM agent_batch_lines').get().n, 0);
+});
+
+test('normalized text over the length limit is rejected too_long before saving', async () => {
+	const { getDb, saveBatch } = await loadInMemory();
+	const db = getDb();
+	// Source has a literal \n, so each real newline normalizes to two characters:
+	// 7,500 × "a\n" is 15,000 raw characters but 22,500 after normalization.
+	seedUnit(db, 'too-long', { original_text: 'first\\nsecond' });
+	const result = saveBatch({ agent: 'atlas', translations: [
+		{ unit_id: 'too-long', base_revision: 0, base_original_text: 'first\\nsecond', translation_text: 'a\n'.repeat(7500) }
+	] });
+	assert.equal(result.saved.length, 0);
+	assert.equal(result.unchanged.length, 0);
+	assert.equal(result.rejected.length, 1);
+	assert.equal(result.rejected[0].code, 'too_long');
+	assert.match(result.rejected[0].reason, /22500 characters/);
+	// The unit is untouched.
+	assert.equal(db.prepare('SELECT translation_text FROM translation_units WHERE unit_id = ?').get('too-long').translation_text, '');
 });
 
 test('human, imported and uncredited lines are protected without the flag', async () => {

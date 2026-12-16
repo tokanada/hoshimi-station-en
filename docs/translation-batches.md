@@ -9,20 +9,22 @@ HTTP endpoints. The core logic lives in `app/src/lib/server/translation-batches.
 `saveBatch(...)` validates the whole request first, then checks each line independently against the current
 database row, inside one SQLite transaction. A rejected line does not abort the rest of the batch.
 
-- **Limit:** 1–100 lines per batch. `agent` is 1–16 characters from letters, digits, space, `.`, `_`, `-`
+- **Limit:** 1–100 lines per batch and at most 400 KiB (409,600 bytes) for the whole serialized request
+  (`{agent, translations, overwrite_human}`). `agent` is 1–16 characters from letters, digits, space, `.`, `_`, `-`
   (no leading/trailing space). The stored translator name is `[agent] <name>` in `translation_units` and
   `agent_batch_lines`.
 - **Per-line checks, in order:**
   1. unit does not exist → `not_found`
   2. `base_original_text` does not match the unit's current `original_text` → `stale`
-  3. `translation_text` is blank (after normalising line breaks using the source's line-break layout) → `empty`
-  4. identical to the current `translation_text` → `unchanged` (not counted as saved)
-  5. the current text is non-blank and was written by a human (not `[agent] …` / `[BOT] …` / `ai-draft`) and
+  3. line breaks are normalised to the source's layout; if the text is blank → `empty`
+  4. if the normalised text is longer than 20,000 characters → `too_long`
+  5. identical to the current `translation_text` → `unchanged` (not counted as saved)
+  6. the current text is non-blank and was written by a human (not `[agent] …` / `[BOT] …` / `ai-draft`) and
      `overwrite_human` is not `true` → `human_edited`
-  6. `base_revision` does not match the unit's current revision → `stale`
-  7. the unit already has non-blank text and `base_translation_text` is missing or does not equal that text →
+  7. `base_revision` does not match the unit's current revision → `stale`
+  8. the unit already has non-blank text and `base_translation_text` is missing or does not equal that text →
      `stale` (compare-and-swap, so you cannot overwrite text you have not read)
-  8. the server quality gate rejects the line (same `gate.js` checks as manual edits) → `gate_failed` with
+  9. the server quality gate rejects the line (same `gate.js` checks as manual edits) → `gate_failed` with
      `gateMessage`
 - **Filling a blank line** needs no `base_translation_text`; **replacing existing non-blank text** always
   requires it matching the current text, including when `overwrite_human: true` is used to replace a
@@ -73,10 +75,12 @@ database row, inside one SQLite transaction. A rejected line does not abort the 
 }
 ```
 
-Malformed requests (non-object body, bad `agent`, missing/empty/too-many `translations`, bad field types)
-fail the whole call with HTTP `400` before any write. A per-line rejection carries `unit_id`, `code` from the
-list above, and `reason`; a repeated `unit_id` within the same batch rejects that later line with code
-`duplicate` without aborting the rest.
+Malformed requests (non-object body, bad `agent`, missing/empty/too-many `translations`, bad field types,
+a raw `translation_text` field longer than 20,000 characters, or a serialized request over 400 KiB) fail the
+whole call with HTTP `400` before any write. An oversized request gets a clear JSON error telling the caller
+to split the batch into smaller calls (rather than the adapter's bare `413`). A per-line rejection carries
+`unit_id`, `code` from the list above, and `reason`; a repeated `unit_id` within the same batch rejects that
+later line with code `duplicate` without aborting the rest.
 
 ## Undo
 
@@ -107,20 +111,24 @@ Both endpoints use the existing bearer token authentication (`Authorization: Bea
 | POST | `/api/translation-batches` | save request above | `200` with the save result |
 | POST | `/api/translation-batches/undo` | `{ "batch_id": "…" }` | `200` with the undo result |
 
-Errors are JSON `{error: "…"}`: `400` malformed JSON/body/invalid input, `404` unknown batch on undo,
-`401` bad/missing bearer token, `503` `CODEX_API_TOKEN` not configured on the server. Responses are marked
+Errors are JSON `{error: "…"}`: `400` malformed JSON/body/invalid input (including a request over the
+400 KiB cap and a raw `translation_text` field over 20,000 characters), `404` unknown batch on undo, `401`
+bad/missing bearer token, `503` `CODEX_API_TOKEN` not configured on the server. Responses are marked
 `Cache-Control: no-store`.
 
 ## MCP tools
 
 | Tool | Input | Annotations |
 | --- | --- | --- |
-| `save_translation_batch` | `{agent, translations, overwrite_human?}` (same shapes; 1–100 lines) | write, destructive |
+| `save_translation_batch` | `{agent, translations, overwrite_human?}` (same shapes; 1–100 lines, ≤400 KiB serialized) | write, destructive |
 | `undo_translation_batch` | `{batch_id}` | write, destructive, idempotent |
 
 The MCP server forwards the arguments to the HTTP endpoints and returns the JSON result as text and
-`structuredContent`; non-2xx responses become `isError: true` tool results with `{error, status}`. Zod
-schemas on the MCP side validate the basic shape; per-line validation and quality gates stay on the server.
+`structuredContent`; non-2xx responses become `isError: true` tool results with `{error, status}`. Before
+sending, the MCP server checks the serialized argument size and rejects anything over 400 KiB locally with
+an `isError` result telling the agent to split the call (nothing is sent); the server keeps the same 400 KiB
+cap for direct HTTP callers. Zod schemas on the MCP side validate the basic shape; per-line validation and
+quality gates stay on the server.
 
 The existing `CODEX_API_TOKEN` gains direct translation-write and batch-undo power with this feature (it
 could previously read, submit suggestions and mark reviews). Anyone holding the token can replace
@@ -147,18 +155,24 @@ tables, rows, triggers or env vars change. Take a database backup before deployi
 `docs/deployment.md` §7); the migration runs automatically on the first database open.
 
 Rollback: undo batches you want reversed first, then deploy the previous commit; the older app ignores the
-new tables and keeps working with all translation rows (including batch-saved ones). If you also need those
-translations reverted, restore the pre-deploy backup. Dropping `agent_batch_lines` / `agent_batches` is
-optional cleanup and loses the undo history. Rolling back only the client `mcp/` directory hides the tools
-from the agent while the server endpoints stay available to token holders. Full steps are in
-`docs/deployment.md` §7.
+new tables and keeps working with all translation rows (including batch-saved ones), and the
+`translation_changes` table retains the normal edit history for every batch save. A restored pre-deploy
+backup is a full database snapshot: it reverts all changes made after that backup, including batch saves,
+UI edits and suggestions, not just the migration. Dropping `agent_batch_lines` / `agent_batches` is optional
+cleanup and loses the undo history. Rolling back only the client `mcp/` directory hides the tools from the
+agent while the server endpoints stay available to token holders. Full steps are in `docs/deployment.md` §7.
 
 ## Tests
 
-`app/tests/translation-batches.test.js` covers the library (all rejection codes, gates, protection,
-transaction rollback on failure, undo and stale-undo cases, ingest reset interaction) and
-`app/tests/translation-batches-api.test.js` covers HTTP auth, status codes and responses. The MCP tools are
-covered in `mcp/tests/`. Run:
+`app/tests/translation-batches.test.js` (25 tests) covers the library: every rejection code
+(`not_found`, `stale` for source/revision/base text, `empty`, `too_long`, `unchanged`, `human_edited`,
+`gate_failed`, `duplicate`), line-break normalisation, the 400 KiB request cap, 1–100 line bounds, quality
+gate warnings and `pending_suggestion`, human/machine/draft protection and explicit overwrite with a
+matching base, transaction rollback on failure, save/undo and stale-undo cases (including ingest reset to
+revision 0), batch list ordering and migration. `app/tests/translation-batches-api.test.js` covers HTTP auth,
+status codes, error shapes, no-store headers and the request byte cap; `app/tests/reserved-nicknames.test.js`
+covers reserved agent/system nicknames at `/api/user` and login. The MCP tools are covered in `mcp/tests/`
+(tool forwarding, non-2xx isError results and the local size guard). Run:
 
 ```bash
 node --test app/tests/*.test.js

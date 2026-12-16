@@ -14,8 +14,15 @@ test('real stdio MCP handshake, tools, API forwarding, validation and conflict r
     res.setHeader('content-type', 'application/json');
     if (req.headers.authorization !== 'Bearer test-secret') { res.statusCode = 401; res.end(JSON.stringify({ error: 'unauthorized' })); return; }
     if (url.pathname === '/api/ai-suggestions') { res.statusCode = 409; res.end(JSON.stringify({ error: 'The item has changed.' })); return; }
-    if (url.pathname === '/api/translation-batches') { res.end(JSON.stringify({ ok: true, batch_id: 'batch-1', agent: 'agent-1', counts: { saved: 1, unchanged: 0, rejected: 1 }, saved: 1, unchanged: 0, rejected: [{ unit_id: 'unit-2', reason: 'empty' }] })); return; }
-    if (url.pathname === '/api/translation-batches/undo') { res.end(JSON.stringify({ ok: true, batch_id: 'batch-1', counts: { restored: 1, skipped: 1 }, restored: 1, skipped: 1 })); return; }
+    if (url.pathname === '/api/translation-batches') {
+      const forwarded = raw ? JSON.parse(raw) : undefined;
+      if (forwarded?.translations?.[0]?.unit_id === 'unit-too-big') { res.statusCode = 400; res.end(JSON.stringify({ error: 'the request is too large: the server limit is 409600 bytes. Split the batch into smaller calls.' })); return; }
+      res.end(JSON.stringify({ ok: true, batch_id: 'batch-1', agent: 'agent-1', counts: { saved: 1, unchanged: 0, rejected: 1 },
+        saved: [{ outcome: 'saved', unit_id: 'unit-1', translation_text: 'English', revision: 8, warnings: [], pending_suggestion: false }],
+        unchanged: [], rejected: [{ outcome: 'rejected', unit_id: 'unit-2', code: 'empty', reason: 'translation_text must not be blank.' }] }));
+      return;
+    }
+    if (url.pathname === '/api/translation-batches/undo') { res.end(JSON.stringify({ ok: true, batch_id: 'batch-1', counts: { restored: 1, skipped: 1 }, restored: [{ outcome: 'restored', unit_id: 'unit-1' }], skipped: [{ outcome: 'skipped', unit_id: 'unit-2', reason: 'changed since the batch was saved.' }] })); return; }
     res.end(JSON.stringify(url.pathname.endsWith('guidelines') ? { markdown: 'guidelines' } : { units: [{ unit_id: '日本語', revision: 7 }], next_cursor: null }));
   });
   await new Promise((resolve) => site.listen(0, '127.0.0.1', resolve));
@@ -66,15 +73,27 @@ test('real stdio MCP handshake, tools, API forwarding, validation and conflict r
   assert.deepEqual(requests.at(-1).body, batchBody);
   assert.deepEqual([requests.at(-1).cfId, requests.at(-1).cfSecret], ['cf-id.access', 'cf-secret']);
   assert.equal(batchResult.structuredContent.batch_id, 'batch-1');
-  assert.deepEqual(batchResult.structuredContent.rejected, [{ unit_id: 'unit-2', reason: 'empty' }]);
+  assert.equal(batchResult.structuredContent.counts.saved, 1);
+  assert.equal(batchResult.structuredContent.saved[0].outcome, 'saved');
+  assert.equal(batchResult.structuredContent.rejected[0].code, 'empty');
   const undoResult = await client.callTool({ name: 'undo_translation_batch', arguments: { batch_id: 'batch-1' } });
   assert.equal(requests.at(-1).path, '/api/translation-batches/undo');
   assert.deepEqual(requests.at(-1).body, { batch_id: 'batch-1' });
-  assert.equal(undoResult.structuredContent.restored, 1);
+  assert.equal(undoResult.structuredContent.counts.restored, 1);
+  assert.equal(undoResult.structuredContent.restored[0].outcome, 'restored');
+  const serverError = await client.callTool({ name: 'save_translation_batch', arguments: { agent: 'agent-1', translations: [{ unit_id: 'unit-too-big', translation_text: 'x', base_revision: 1, base_original_text: '原文' }] } });
+  assert.equal(serverError.isError, true);
+  assert.equal(serverError.structuredContent.status, 400);
+  assert.match(serverError.structuredContent.error, /too large/);
+  assert.match(serverError.structuredContent.error, /Split the batch/);
   const beforeInvalid = requests.length;
   const emptyBatch = await client.callTool({ name: 'save_translation_batch', arguments: { agent: 'agent-1', translations: [] } });
   assert.equal(emptyBatch.isError, true);
   const oversizedBatch = await client.callTool({ name: 'save_translation_batch', arguments: { agent: 'agent-1', translations: Array.from({ length: 101 }, (_, i) => ({ unit_id: `u${i}`, translation_text: 'x', base_revision: 1, base_original_text: '原文' })) } });
   assert.equal(oversizedBatch.isError, true);
-  assert.equal(requests.length, beforeInvalid);
+  const hugeBatch = await client.callTool({ name: 'save_translation_batch', arguments: { agent: 'agent-1', translations: Array.from({ length: 30 }, (_, i) => ({ unit_id: `huge-${i}`, translation_text: 'x'.repeat(20000), base_revision: 1, base_original_text: '原文' })) } });
+  assert.equal(hugeBatch.isError, true);
+  assert.match(hugeBatch.content[0].text, /400 KiB/);
+  assert.match(hugeBatch.content[0].text, /Split/);
+  assert.equal(requests.length, beforeInvalid, 'oversized or invalid calls must not reach the site');
 });

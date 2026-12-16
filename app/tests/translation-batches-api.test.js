@@ -16,6 +16,10 @@ const replaceDb = (source) => source.replace("'$lib/server/db.js'", JSON.stringi
 const agentNamesUrl = dataUrl(read('../src/lib/server/agent-names.js'));
 const aiClientUrl = dataUrl(read('../src/lib/server/ai-client.js'));
 const gateUrl = dataUrl(replaceDb(read('../src/lib/server/gate.js')));
+const pinUrl = dataUrl(replaceDb(read('../src/lib/server/pin.js'))
+	.replace("'$lib/server/agent-names.js'", JSON.stringify(agentNamesUrl)));
+const adminUrl = dataUrl(replaceDb(read('../src/lib/server/admin.js'))
+	.replace("'$lib/server/pin.js'", JSON.stringify(pinUrl)));
 const batchesUrl = dataUrl(replaceDb(read('../src/lib/server/translation-batches.js'))
 	.replace("'$lib/server/gate.js'", JSON.stringify(gateUrl))
 	.replace("'$lib/server/ai-client.js'", JSON.stringify(aiClientUrl))
@@ -25,10 +29,14 @@ const authUrl = dataUrl(replaceDb(read('../src/lib/server/codex-auth.js')));
 async function endpoint(rel) {
 	return (await import(dataUrl(replaceDb(read(rel))
 		.replace("'$lib/server/codex-auth.js'", JSON.stringify(authUrl))
-		.replace("'$lib/server/translation-batches.js'", JSON.stringify(batchesUrl))))).POST;
+		.replace("'$lib/server/translation-batches.js'", JSON.stringify(batchesUrl))
+		.replace("'$lib/server/admin.js'", JSON.stringify(adminUrl))
+		.replace("'$lib/server/pin.js'", JSON.stringify(pinUrl))
+		.replace("'$lib/server/agent-names.js'", JSON.stringify(agentNamesUrl))))).POST;
 }
 const save = await endpoint('../src/routes/api/translation-batches/+server.js');
 const undo = await endpoint('../src/routes/api/translation-batches/undo/+server.js');
+const user = await endpoint('../src/routes/api/user/+server.js');
 
 const priorToken = process.env.CODEX_API_TOKEN;
 process.env.CODEX_API_TOKEN = 'api-test-secret';
@@ -117,4 +125,34 @@ test('undo validates its body, batch id and batch existence', async () => {
 	const missing = await post(undo, rawJson({ batch_id: 'no-such-batch' }));
 	assert.equal(missing.status, 404);
 	assert.ok((await missing.json()).error);
+});
+
+test('save rejects requests whose serialized size exceeds the byte cap', async () => {
+	db.prepare('INSERT INTO translation_units (unit_id, original_text) VALUES (?, ?)').run('api-big-0', 'こんにちは');
+	// 100 lines each over 22 KB serialized: well past the 400 KiB cap, still under
+	// 100 lines and within the 20,000-character per-line limit, so only the byte cap fires.
+	const bigText = 'a\n'.repeat(7500); // 15,000 characters, no normalization (source has no line breaks)
+	assert.ok(Buffer.byteLength(JSON.stringify(bigText), 'utf8') > 20000);
+	const oversized = { agent: 'tester', translations: Array.from({ length: 100 }, (_, i) => ({
+		unit_id: `api-big-${i}`, translation_text: bigText, base_revision: 0, base_original_text: 'こんにちは'
+	})) };
+	assert.ok(Buffer.byteLength(JSON.stringify(oversized)) > 400 * 1024, 'fixture must serialize over the cap');
+	const batchesBefore = db.prepare('SELECT COUNT(*) AS n FROM agent_batches').get().n;
+	const response = await post(save, rawJson(oversized));
+	assert.equal(response.status, 400);
+	const body = await response.json();
+	assert.match(body.error, /too large/i);
+	assert.match(body.error, new RegExp(`${400 * 1024}`));
+	// Nothing was written: the cap rejects the whole request before any line is touched.
+	assert.equal(db.prepare('SELECT COUNT(*) AS n FROM agent_batches').get().n, batchesBefore);
+	assert.equal(unitRow('api-big-0').translation_text, '');
+
+	// A request under the cap is accepted (regression guard for the cap itself).
+	const small = await post(save, rawJson({ agent: 'tester', translations: [
+		{ unit_id: 'api-big-0', translation_text: 'Under the cap.', base_revision: 0, base_original_text: 'こんにちは' }
+	] }));
+	assert.equal(small.status, 200);
+	const saved = await small.json();
+	await post(undo, rawJson({ batch_id: saved.batch_id }));
+	assert.equal(unitRow('api-big-0').translation_text, '');
 });
