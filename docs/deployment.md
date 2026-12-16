@@ -30,9 +30,10 @@ cp env.example .env
 |---|---|
 | `HOSHIMI_SITE_URL` | Exact URL browsers will use, e.g. `http://hoshimi.lan:3042` or `http://192.168.1.20:3042`. Becomes `ORIGIN`; if it does not match, SvelteKit rejects POSTs with 403. |
 | `ADMIN_NICKNAMES` | Comma-separated admin nicknames, e.g. `tokanada`. |
-| `CODEX_API_TOKEN` | Long random string (`openssl rand -hex 32`). Required for the MCP / Codex API. Since the translation-batch feature it is a write credential: besides reading, suggestions and review marks it also authorizes saving translations directly and undoing batches (`POST /api/translation-batches`, `POST /api/translation-batches/undo`). |
+| `CODEX_API_TOKEN` | Long random string (`openssl rand -hex 32`). Required for the MCP / Codex API. Since the translation-batch feature it is a write credential: besides reading, suggestions and review marks it also authorizes saving translations directly, undoing batches (`POST /api/translation-batches`, `POST /api/translation-batches/undo`), and starting Gemini translation batches (`POST /api/gemini-batches`, `GET /api/gemini-batches`). |
 | `RECENT_WORK_API_TOKEN` | Optional token for the recent-work API. |
-| `GEMINI_API_KEY` | Optional. Gemini free tier (model `gemini-2.5-flash`, limited to 10 requests/min via `AI_RPM`). |
+| `GEMINI_API_KEY` | Optional. Gemini free tier (model `gemini-2.5-flash`, limited to 10 requests/min via `AI_RPM`). The Gemini batch runner uses the station's configured AI provider and model (set `GEMINI_API_KEY`, or `OPENAI_*` / `HYPER_*` for another OpenAI-compatible endpoint). |
+| `GEMINI_BATCH_DAILY_LIMIT` | Optional. Max Gemini batch jobs per day (default 20; must be a whole positive number). Each non-dry-run job consumes one slot. |
 | `OPENAI_BASE_URL` / `OPENAI_API_KEY` / `OPENAI_MODEL` | Optional. LiteLLM or any OpenAI-compatible proxy; set `AI_RPM=0` (the proxy rate-limits). |
 | `HYPER_API_KEY` | Leave empty. The old hardcoded key was leaked upstream and must not be used. |
 | `HOSHIMI_UID` / `HOSHIMI_GID` | Output of `id -u` / `id -g` on the server (owner of `./data`). |
@@ -62,7 +63,7 @@ docker compose logs -f
 3. Configure the MCP client with `CODEX_API_TOKEN` (URL and env: see `docs/codex-mcp.md` in the repo).
 4. If the site is behind Cloudflare Access (optional):
    - In Zero Trust, go to Access → Service Auth → Service Tokens and create a token. Copy the Client ID and Client Secret immediately; the secret is shown only once.
-   - Add a policy with action **Service Auth** that includes the token to the Access application protecting the site. A normal Allow policy does not accept service tokens. If you scope it by path, include everything the MCP server calls: `/api/codex/*`, `/api/ai-suggestions` and `/api/translation-batches/*`.
+   - Add a policy with action **Service Auth** that includes the token to the Access application protecting the site. A normal Allow policy does not accept service tokens. If you scope it by path, include everything the MCP server calls: `/api/codex/*`, `/api/ai-suggestions`, `/api/translation-batches/*` and `/api/gemini-batches`.
    - In `mcp/.env` on the client machine, set both `CF_ACCESS_CLIENT_ID` and `CF_ACCESS_CLIENT_SECRET` (both or neither; the client refuses to start with only one). The MCP client sends them as `CF-Access-Client-Id` / `CF-Access-Client-Secret` headers alongside the bearer token.
    - Use an `https://` URL for `HOSHIMI_SITE_URL` in both the server `.env` and `mcp/.env`, because the MCP client does not follow redirects.
 

@@ -23,6 +23,20 @@ test('real stdio MCP handshake, tools, API forwarding, validation and conflict r
       return;
     }
     if (url.pathname === '/api/translation-batches/undo') { res.end(JSON.stringify({ ok: true, batch_id: 'batch-1', counts: { restored: 1, skipped: 1 }, restored: [{ outcome: 'restored', unit_id: 'unit-1' }], skipped: [{ outcome: 'skipped', unit_id: 'unit-2', reason: 'changed since the batch was saved.' }] })); return; }
+    if (url.pathname === '/api/gemini-batches') {
+      if (req.method === 'POST') {
+        const forwarded = raw ? JSON.parse(raw) : undefined;
+        if (forwarded?.dry_run) {
+          res.end(JSON.stringify({ ok: true, status: 'complete', dry_run: true, selected: 2, units: [{ unit_id: 'u1', source_file: 'story.txt', speaker: 'speaker', original_text: '原文' }, { unit_id: 'u2', source_file: 'story.txt', speaker: 'speaker', original_text: '原文' }], excluded: [] }));
+        } else {
+          res.statusCode = 202;
+          res.end(JSON.stringify({ ok: true, status: 'processing', job_id: 'gemini-real-1', selected: 3, excluded: [] }));
+        }
+      } else {
+        res.end(JSON.stringify({ job_id: 'gemini-real-1', status: 'complete', created_at: '2026-01-01T00:00:00.000Z', finished_at: '2026-01-01T00:01:00.000Z', selected: 3, excluded: [], model: 'gemini-2.5-flash', batch_id: 'batch-gemini-1', counts: { saved: 3, unchanged: 0, rejected: 0 }, saved: [], unchanged: [], rejected: [], omitted: [], warnings: [] }));
+      }
+      return;
+    }
     res.end(JSON.stringify(url.pathname.endsWith('guidelines') ? { markdown: 'guidelines' } : { units: [{ unit_id: '日本語', revision: 7 }], next_cursor: null }));
   });
   await new Promise((resolve) => site.listen(0, '127.0.0.1', resolve));
@@ -36,11 +50,34 @@ test('real stdio MCP handshake, tools, API forwarding, validation and conflict r
   await client.connect(transport);
   t.after(() => client.close());
   const tools = (await client.listTools()).tools;
-  assert.equal(tools.length, 10);
+  assert.equal(tools.length, 12);
   assert.ok(tools.some((tool) => tool.name === 'save_translation_batch'));
   assert.ok(tools.some((tool) => tool.name === 'undo_translation_batch'));
+  assert.ok(tools.some((tool) => tool.name === 'start_gemini_translation'));
+  assert.ok(tools.some((tool) => tool.name === 'get_gemini_translation'));
+  const startTool = tools.find((tool) => tool.name === 'start_gemini_translation');
+  const getTool = tools.find((tool) => tool.name === 'get_gemini_translation');
+  const saveTool = tools.find((tool) => tool.name === 'save_translation_batch');
+  const suggestTool = tools.find((tool) => tool.name === 'submit_ai_suggestion');
+  assert.match(startTool.description, /normal way to translate/i);
+  assert.match(startTool.description, /configured Gemini key/i);
+  assert.match(startTool.description, /without review/i);
+  assert.match(startTool.description, /dry_run/i);
+  assert.match(startTool.description, /undo_translation_batch/i);
+  assert.match(startTool.description, /batch_id/i);
+  assert.match(getTool.description, /processing/);
+  assert.match(getTool.description, /complete/);
+  assert.match(getTool.description, /failed/);
+  for (const tool of [saveTool, suggestTool]) {
+    assert.match(tool.description, /supplied by the user or another tool/i);
+    assert.match(tool.description, /must not compose translations itself unless the user explicitly asks/i);
+  }
   assert.ok(!tools.some((tool) => /accept|sql|delete/.test(tool.name)));
   assert.ok(client.getInstructions().includes('Never auto-accept'));
+  assert.ok(client.getInstructions().includes('start_gemini_translation'));
+  assert.match(client.getInstructions(), /dry_run/);
+  assert.match(client.getInstructions(), /configured Gemini key/);
+  assert.match(client.getInstructions(), /must not compose translations itself unless the user explicitly asks/i);
   await client.callTool({ name: 'get_review_progress', arguments: { source_file: 'story.txt' } });
   assert.equal(requests.at(-1).path, '/api/codex/progress');
   await client.callTool({ name: 'mark_translation_reviewed', arguments: { unit_id: 'reviewed', base_revision: 3, base_original_text: '原文', base_translation_text: 'translation', notes: 'no edit needed' } });
@@ -96,4 +133,33 @@ test('real stdio MCP handshake, tools, API forwarding, validation and conflict r
   assert.match(hugeBatch.content[0].text, /400 KiB/);
   assert.match(hugeBatch.content[0].text, /Split/);
   assert.equal(requests.length, beforeInvalid, 'oversized or invalid calls must not reach the site');
+
+  // Gemini batch translation tools
+  const geminiDryRun = await client.callTool({ name: 'start_gemini_translation', arguments: { unit_ids: ['u1', 'u2'], dry_run: true } });
+  assert.equal(geminiDryRun.isError, undefined);
+  assert.equal(requests.at(-1).path, '/api/gemini-batches');
+  assert.equal(requests.at(-1).body.dry_run, true);
+  assert.equal(geminiDryRun.structuredContent.status, 'complete');
+  assert.equal(geminiDryRun.structuredContent.selected, 2);
+  assert.equal(geminiDryRun.structuredContent.units[0].unit_id, 'u1');
+
+  const beforeStrict = requests.length;
+  const badFilter = await client.callTool({ name: 'start_gemini_translation', arguments: { filters: { nonsense: 'x' } } });
+  assert.equal(badFilter.isError, true);
+  const emptyFilter = await client.callTool({ name: 'start_gemini_translation', arguments: { filters: {} } });
+  assert.equal(emptyFilter.isError, true);
+  assert.equal(requests.length, beforeStrict, 'strict filter validation must reject before calling the site');
+
+  const geminiReal = await client.callTool({ name: 'start_gemini_translation', arguments: { filters: { category: 'dialogue' }, limit: 3 } });
+  assert.equal(geminiReal.isError, undefined);
+  assert.equal(requests.at(-1).path, '/api/gemini-batches');
+  assert.equal(geminiReal.structuredContent.status, 'processing');
+  assert.equal(geminiReal.structuredContent.job_id, 'gemini-real-1');
+
+  const geminiStatus = await client.callTool({ name: 'get_gemini_translation', arguments: { job_id: 'gemini-real-1' } });
+  assert.equal(geminiStatus.isError, undefined);
+  assert.equal(requests.at(-1).path, '/api/gemini-batches');
+  assert.equal(requests.at(-1).query.job_id, 'gemini-real-1');
+  assert.equal(geminiStatus.structuredContent.status, 'complete');
+  assert.equal(geminiStatus.structuredContent.batch_id, 'batch-gemini-1');
 });
