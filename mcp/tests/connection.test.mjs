@@ -74,6 +74,10 @@ test('real stdio MCP handshake, tools, API forwarding, validation and conflict r
   }
   assert.ok(!tools.some((tool) => /accept|sql|delete/.test(tool.name)));
   assert.ok(client.getInstructions().includes('Never auto-accept'));
+  assert.ok(client.getInstructions().includes('start_gemini_translation'));
+  assert.match(client.getInstructions(), /dry_run/);
+  assert.match(client.getInstructions(), /configured Gemini key/);
+  assert.match(client.getInstructions(), /must not compose translations itself unless the user explicitly asks/i);
   await client.callTool({ name: 'get_review_progress', arguments: { source_file: 'story.txt' } });
   assert.equal(requests.at(-1).path, '/api/codex/progress');
   await client.callTool({ name: 'mark_translation_reviewed', arguments: { unit_id: 'reviewed', base_revision: 3, base_original_text: '原文', base_translation_text: 'translation', notes: 'no edit needed' } });

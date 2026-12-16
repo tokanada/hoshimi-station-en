@@ -24,6 +24,8 @@ const DEFAULT_LIMIT = 40;
 const MAX_BATCH_LINES = 100;
 const MAX_REFERENCE_UNITS = 20;
 const JOB_TTL_MS = 24 * 60 * 60 * 1000; // 24 hours
+const PROVIDER_DEADLINE_MS = 30 * 60 * 1000; // 30 minutes
+const PROVIDER_DEADLINE_MESSAGE = 'The AI provider did not answer within 30 minutes.';
 
 const AGENT_NAME = 'gemini';
 const AGENT_NICKNAME = '[agent] gemini';
@@ -381,7 +383,24 @@ async function runGeminiBatch(jobId, units) {
 		const prompt = buildPrompt(guidelines, buildPromptPayload(units));
 
 		console.info(`[gemini-batches] job=${jobId} starting targets=${units.length}`);
-		const aiResult = await requestAi(model, prompt, reasoningEffort);
+		const aiCall = requestAi(model, prompt, reasoningEffort);
+		// A late rejection from a discarded provider call must not become unhandled.
+		aiCall.catch(() => {});
+		let providerTimer;
+		const deadline = new Promise((resolve) => {
+			providerTimer = setTimeout(() => resolve({ timedOut: true }), PROVIDER_DEADLINE_MS);
+			if (typeof providerTimer?.unref === 'function') providerTimer.unref();
+		});
+		let aiResult;
+		try {
+			aiResult = await Promise.race([aiCall, deadline]);
+		} finally {
+			clearTimeout(providerTimer);
+		}
+		if (aiResult.timedOut) {
+			if (job.status === 'processing') failJob(job, PROVIDER_DEADLINE_MESSAGE);
+			return;
+		}
 
 		if (aiResult.failures) {
 			const status = aiResult.failures.at(-1)?.status;

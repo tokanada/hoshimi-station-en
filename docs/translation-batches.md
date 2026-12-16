@@ -176,6 +176,11 @@ lives in `app/src/lib/server/gemini-batches.js`; it is exposed as two MCP tools 
 - **Errors and secrets:** error text returned to clients is fixed, project-written text (at most an HTTP status
   number); raw exception messages, provider response bodies, URLs, headers, prompts and API keys are never
   returned or written to logs.
+- **Provider deadline:** waiting for the provider call has a fixed 30-minute overall deadline. If it passes, the
+  job becomes `failed` with the fixed error `The AI provider did not answer within 30 minutes.` and the
+  one-at-a-time lock is released, so a later start is accepted. A response or rejection that arrives after the
+  deadline is discarded: it never saves lines or changes the failed job, and a late rejection is not an unhandled
+  rejection. The deadline timer is cleared when the call settles in time and does not keep the process alive.
 - **Expiry and restarts:** finished jobs expire 24 hours after finishing; a `processing` job is never pruned and
   reading a job never deletes it. The one-at-a-time lock is released on every outcome. A server restart loses
   the status of a running job but not lines it has already saved. The model is whatever the station
@@ -222,7 +227,8 @@ revision 0), batch list ordering and migration. `app/tests/translation-batches-a
 status codes, error shapes, no-store headers and the request byte cap; `app/tests/reserved-nicknames.test.js`
 covers reserved agent/system nicknames at `/api/user` and login. `app/tests/gemini-batches.test.js` covers the
 Gemini batch runner and route with an in-memory database (selection, excluded codes, validation, dry run,
-allowance, lock, failure, revision snapshot, human-edit protection, undo, job expiry and error redaction);
+allowance, lock, failure, the 30-minute provider deadline with late responses and rejections, revision snapshot,
+human-edit protection, undo, job expiry and error redaction);
 `app/tests/ai-output.test.js` covers the shared AI output parser. The MCP tools are covered in `mcp/tests/`
 (tool forwarding, non-2xx isError results, strict filters and the local size guard). Run:
 

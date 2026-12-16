@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { test, afterEach } from 'node:test';
+import { test, afterEach, mock } from 'node:test';
 import { readFileSync } from 'node:fs';
 
 // Load the server modules the same way translation-batches-api.test.js does:
@@ -594,6 +594,73 @@ test('provider failures, unparseable output and zero usable translations fail an
 	const thirdJob = await waitForJob(getGeminiBatch, third.job_id);
 	assert.equal(thirdJob.status, 'failed');
 	assert.equal(thirdJob.error, 'The AI response contained no usable translations.');
+});
+
+test('provider deadline fails the job after 30 minutes, releases the lock and discards a late response', async () => {
+	configureEnv({ key: 'fake-key', dailyLimit: 10 });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'late-1', { source_file: 'late.txt' });
+	seedUnit(db, 'late-2', { source_file: 'late.txt' });
+	seedUnit(db, 'late-3', { source_file: 'late.txt' });
+
+	const flushAsync = async () => {
+		for (let i = 0; i < 5; i += 1) await new Promise((resolve) => setImmediate(resolve));
+	};
+
+	mock.timers.enable({ apis: ['setTimeout'] });
+	try {
+		const provider = installDeferredProvider();
+		const started = await startGeminiBatch({ unit_ids: ['late-1'] });
+		assert.equal(started.status, 'processing');
+		await provider.started;
+
+		mock.timers.tick(30 * 60 * 1000 - 1);
+		await flushAsync();
+		assert.equal(getGeminiBatch(started.job_id).status, 'processing');
+
+		mock.timers.tick(1);
+		await flushAsync();
+		const failed = getGeminiBatch(started.job_id);
+		assert.equal(failed.status, 'failed');
+		assert.equal(failed.error, 'The AI provider did not answer within 30 minutes.');
+		assert.ok(failed.finished_at);
+		const failedSnapshot = JSON.stringify(failed);
+
+		// The lock is released: a new real start is accepted while the old provider call is still pending.
+		installImmediateProvider([{ unit_id: 'late-2', translation_text: 'Hello there' }]);
+		const next = await startGeminiBatch({ unit_ids: ['late-2'] });
+		assert.equal(next.status, 'processing');
+		await flushAsync();
+		assert.equal(getGeminiBatch(next.job_id).status, 'complete');
+
+		// A response arriving after the deadline is discarded.
+		provider.release([{ unit_id: 'late-1', translation_text: 'Late translation' }]);
+		await flushAsync();
+		assert.equal(JSON.stringify(getGeminiBatch(started.job_id)), failedSnapshot);
+		const lateRow = getRow(db, 'SELECT translation_text FROM translation_units WHERE unit_id = $id', {
+			$id: 'late-1'
+		});
+		assert.equal(lateRow.translation_text, '');
+
+		// A late rejection must not become an unhandled rejection or change the failed job.
+		const rejectProvider = installDeferredProvider();
+		const rejecting = await startGeminiBatch({ unit_ids: ['late-3'] });
+		assert.equal(rejecting.status, 'processing');
+		await rejectProvider.started;
+		mock.timers.tick(30 * 60 * 1000);
+		await flushAsync();
+		const rejectedJob = getGeminiBatch(rejecting.job_id);
+		assert.equal(rejectedJob.status, 'failed');
+		assert.equal(rejectedJob.error, 'The AI provider did not answer within 30 minutes.');
+		const rejectedSnapshot = JSON.stringify(rejectedJob);
+		rejectProvider.releaseThrow(new Error('late provider error'));
+		await flushAsync();
+		assert.equal(JSON.stringify(getGeminiBatch(rejecting.job_id)), rejectedSnapshot);
+	} finally {
+		mock.timers.reset();
+	}
 });
 
 test('provider exception containing the configured fake key is not exposed or logged', async () => {
