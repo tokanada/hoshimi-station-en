@@ -59,7 +59,7 @@ function applyLine(line, credit, overwriteHuman, batchId) {
 	const text = normalizeLineBreaks(unit.original_text ?? '', line.translation_text);
 	// The stored text already equals what the line would save: treat as unchanged,
 	// so a retry after a timeout is harmless. Nothing is written, not even the credit.
-	if (unit.translation_text && unit.translation_text === text) return { outcome: 'unchanged' };
+	if (unit.translation_text.trim() && unit.translation_text === text) return { outcome: 'unchanged' };
 	// Everything unknown is human work: an empty or '[import] ...' translator name is
 	// protected. Only names the system itself wrote (agent batches, bots, drafts)
 	// may be replaced without the overwrite flag.
@@ -70,22 +70,34 @@ function applyLine(line, credit, overwriteHuman, batchId) {
 			reason: 'this line was edited by a person; pass overwrite_human with a matching base_translation_text to replace it.'
 		};
 	}
-	if (overwriteHuman === true && line.base_translation_text !== unit.translation_text) {
-		return {
-			outcome: 'rejected',
-			code: 'stale',
-			reason: 'overwrite_human was given but base_translation_text does not match the current translation; reload the latest content.'
-		};
-	}
 	if (unit.revision !== line.base_revision) {
 		return { outcome: 'rejected', code: 'stale', reason: 'the line was changed since the snapshot was taken; reload the latest content.' };
+	}
+	// Replacing an existing translation always requires the snapshot to match it,
+	// whether or not overwrite_human was given. Filling a blank line needs no
+	// base_translation_text.
+	if (unit.translation_text.trim()) {
+		if (line.base_translation_text === undefined) {
+			return {
+				outcome: 'rejected',
+				code: 'stale',
+				reason: 'base_translation_text must be supplied to replace a line; reload the latest content.'
+			};
+		}
+		if (line.base_translation_text !== unit.translation_text) {
+			return {
+				outcome: 'rejected',
+				code: 'stale',
+				reason: 'base_translation_text does not match the current translation; reload the latest content.'
+			};
+		}
 	}
 	const gate = validateForUnitId(line.unit_id, text);
 	if (gate && !gate.ok) return { outcome: 'rejected', code: 'gate_failed', reason: gateMessage(gate) };
 
 	run(`UPDATE translation_units
-		SET translation_text = ?, status = 'translated', translator_name = ?, updated_at = datetime('now')
-		WHERE unit_id = $id`, text, credit, line.unit_id);
+		SET translation_text = $translation_text, status = 'translated', translator_name = $translator_name, updated_at = datetime('now')
+		WHERE unit_id = $id`, { $id: line.unit_id, $translation_text: text, $translator_name: credit });
 	const stored = get('SELECT updated_at, revision FROM translation_units WHERE unit_id = $id', { $id: line.unit_id });
 	run(`INSERT INTO agent_batch_lines
 		(batch_id, unit_id, original_text, previous_text, previous_status, previous_translator_name, translation_text, translator_name, saved_at, previous_updated_at)
@@ -119,7 +131,10 @@ export function saveBatch({ agent, translations, overwrite_human } = {}) {
 	const db = getDb();
 	const results = { saved: [], unchanged: [], rejected: [] };
 	const seen = new Set();
-	db.exec('BEGIN IMMEDIATE');
+	// Save inside the caller's transaction when there is one, so the whole save
+	// rolls back together with it.
+	const ownTransaction = !db.isTransaction;
+	if (ownTransaction) db.exec('BEGIN IMMEDIATE');
 	try {
 		for (const line of translations) {
 			if (seen.has(line.unit_id)) {
@@ -148,9 +163,9 @@ export function saveBatch({ agent, translations, overwrite_human } = {}) {
 				VALUES ($batch_id, $agent, $overwrite_human, datetime('now'))`,
 				{ $batch_id: batchId, $agent: credit, $overwrite_human: overwriteHuman ? 1 : 0 });
 		}
-		db.exec('COMMIT');
+		if (ownTransaction) db.exec('COMMIT');
 	} catch (error) {
-		db.exec('ROLLBACK');
+		if (ownTransaction) db.exec('ROLLBACK');
 		throw error;
 	}
 	return {
@@ -172,7 +187,8 @@ export function undoBatch(batchId) {
 	const db = getDb();
 	const restored = [];
 	const skipped = [];
-	db.exec('BEGIN IMMEDIATE');
+	const ownTransaction = !db.isTransaction;
+	if (ownTransaction) db.exec('BEGIN IMMEDIATE');
 	try {
 		const lines = all('SELECT * FROM agent_batch_lines WHERE batch_id = $id ORDER BY rowid', { $id: batchId });
 		for (const line of lines) {
@@ -202,9 +218,15 @@ export function undoBatch(batchId) {
 				continue;
 			}
 			run(`UPDATE translation_units
-				SET translation_text = ?, status = ?, translator_name = ?, updated_at = ?
+				SET translation_text = $previous_text, status = $previous_status, translator_name = $previous_translator_name, updated_at = $previous_updated_at
 				WHERE unit_id = $id`,
-				line.previous_text, line.previous_status, line.previous_translator_name, line.previous_updated_at, line.unit_id);
+				{
+					$id: line.unit_id,
+					$previous_text: line.previous_text,
+					$previous_status: line.previous_status,
+					$previous_translator_name: line.previous_translator_name,
+					$previous_updated_at: line.previous_updated_at
+				});
 			run(`UPDATE agent_batch_lines SET undone_at = datetime('now') WHERE batch_id = $batch_id AND unit_id = $unit_id`,
 				{ $batch_id: batchId, $unit_id: line.unit_id });
 			restored.push({ unit_id: line.unit_id, translation_text: line.previous_text });
@@ -213,9 +235,9 @@ export function undoBatch(batchId) {
 		if (restored.length) {
 			run(`UPDATE agent_batches SET undone_at = datetime('now') WHERE batch_id = $id AND undone_at IS NULL`, { $id: batchId });
 		}
-		db.exec('COMMIT');
+		if (ownTransaction) db.exec('COMMIT');
 	} catch (error) {
-		db.exec('ROLLBACK');
+		if (ownTransaction) db.exec('ROLLBACK');
 		throw error;
 	}
 	return {

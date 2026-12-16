@@ -28,21 +28,26 @@ const UNIT_SCHEMA = `CREATE TABLE translation_units (
 )`;
 
 /** In-memory database plus the library modules bound to it. */
-function loadInMemory() {
+let inMemoryLoad = 0;
+async function loadInMemory() {
+	// Each load needs its own module instance: identical data URLs are cached,
+	// which would share one in-memory database between tests.
+	const cacheBust = `#${++inMemoryLoad}`;
 	const dbUrl = dataUrl(read('../src/lib/server/db.js')
 		.replace('migrate(db);', `db.exec(${JSON.stringify(UNIT_SCHEMA)}); migrate(db);`)
-		.replace('new DatabaseSync(dbPath)', "new DatabaseSync(':memory:')"));
-	const agentNamesUrl = dataUrl(read('../src/lib/server/agent-names.js'));
-	const aiClientUrl = dataUrl(read('../src/lib/server/ai-client.js'));
+		.replace('new DatabaseSync(dbPath)', "new DatabaseSync(':memory:')")) + cacheBust;
+	const agentNamesUrl = dataUrl(read('../src/lib/server/agent-names.js')) + cacheBust;
+	const aiClientUrl = dataUrl(read('../src/lib/server/ai-client.js')) + cacheBust;
 	const gateUrl = dataUrl(read('../src/lib/server/gate.js')
-		.replace("'$lib/server/db.js'", JSON.stringify(dbUrl)));
+		.replace("'$lib/server/db.js'", JSON.stringify(dbUrl))) + cacheBust;
 	const batchesUrl = dataUrl(read('../src/lib/server/translation-batches.js')
 		.replace("'$lib/server/db.js'", JSON.stringify(dbUrl))
 		.replace("'$lib/server/gate.js'", JSON.stringify(gateUrl))
 		.replace("'$lib/server/ai-client.js'", JSON.stringify(aiClientUrl))
-		.replace("'$lib/server/agent-names.js'", JSON.stringify(agentNamesUrl)));
+		.replace("'$lib/server/agent-names.js'", JSON.stringify(agentNamesUrl))) + cacheBust;
+	const dbMod = await import(dbUrl);
 	const mod = await import(batchesUrl);
-	return { dbUrl, batchesUrl, agentNamesUrl, ...mod };
+	return { dbUrl, batchesUrl, agentNamesUrl, ...dbMod, ...mod };
 }
 
 /** Minimal unit seed: passes the quality gate when needed. */
@@ -106,7 +111,7 @@ test('isReservedNickname matches machine prefixes case-insensitively', async () 
 });
 
 test('mixed batch saves, keeps unchanged and rejects with one code per case', async () => {
-	const { getDb, saveBatch, listBatches } = loadInMemory();
+	const { getDb, saveBatch, listBatches } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'fresh');
 	seedUnit(db, 'already', { translation_text: 'Hello there', translator_name: 'human', status: 'translated', updated_at: '2026-01-02 00:00:00' });
@@ -135,7 +140,7 @@ test('mixed batch saves, keeps unchanged and rejects with one code per case', as
 });
 
 test('retry of an identical batch returns unchanged and no batch id', async () => {
-	const { getDb, saveBatch } = loadInMemory();
+	const { getDb, saveBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'fresh');
 	const first = saveBatch({ agent: 'atlas', translations: [{ unit_id: 'fresh', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Hello there' }] });
@@ -148,7 +153,7 @@ test('retry of an identical batch returns unchanged and no batch id', async () =
 });
 
 test('human, imported and uncredited lines are protected without the flag', async () => {
-	const { getDb, saveBatch } = loadInMemory();
+	const { getDb, saveBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'person', { translation_text: 'Person work', translator_name: 'yuki', status: 'translated', updated_at: '2026-01-01 00:00:00' });
 	seedUnit(db, 'import', { translation_text: 'Imported work', translator_name: '[import] v1.2', status: 'translated', updated_at: '2026-01-01 00:00:00' });
@@ -169,7 +174,7 @@ test('human, imported and uncredited lines are protected without the flag', asyn
 });
 
 test('overwrite_human replaces a human line only with a matching base translation', async () => {
-	const { getDb, saveBatch } = loadInMemory();
+	const { getDb, saveBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'person', { translation_text: 'Person work', translator_name: 'yuki', status: 'translated', updated_at: '2026-01-01 00:00:00' });
 	const wrongBase = saveBatch({
@@ -190,15 +195,15 @@ test('overwrite_human replaces a human line only with a matching base translatio
 });
 
 test('machine lines are replaceable without the flag', async () => {
-	const { getDb, saveBatch } = loadInMemory();
+	const { getDb, saveBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'draft', { translation_text: 'Draft words', translator_name: 'ai-draft', status: 'translated', updated_at: '2026-01-01 00:00:00' });
 	seedUnit(db, 'other-agent', { translation_text: 'Other agent words', translator_name: '[agent] zeus', status: 'translated', updated_at: '2026-01-01 00:00:00' });
 	const result = saveBatch({
 		agent: 'atlas',
 		translations: [
-			{ unit_id: 'draft', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Fresh draft' },
-			{ unit_id: 'other-agent', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Fresh words' }
+			{ unit_id: 'draft', base_revision: 0, base_original_text: 'こんにちは', base_translation_text: 'Draft words', translation_text: 'Fresh draft' },
+			{ unit_id: 'other-agent', base_revision: 0, base_original_text: 'こんにちは', base_translation_text: 'Other agent words', translation_text: 'Fresh words' }
 		]
 	});
 	assert.equal(result.counts.saved, 2);
@@ -207,7 +212,7 @@ test('machine lines are replaceable without the flag', async () => {
 });
 
 test('100 lines are accepted and 101 lines are refused', async () => {
-	const { getDb, saveBatch, MAX_BATCH_LINES } = loadInMemory();
+	const { getDb, saveBatch, MAX_BATCH_LINES } = await loadInMemory();
 	assert.equal(MAX_BATCH_LINES, 100);
 	const db = getDb();
 	const lines = [];
@@ -223,7 +228,7 @@ test('100 lines are accepted and 101 lines are refused', async () => {
 });
 
 test('a malformed line refuses the call and saves nothing', async () => {
-	const { getDb, saveBatch } = loadInMemory();
+	const { getDb, saveBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'good');
 	assert.throws(() => saveBatch({ agent: 'atlas', translations: [
@@ -236,7 +241,7 @@ test('a malformed line refuses the call and saves nothing', async () => {
 });
 
 test('undo restores text, status, translator name and updated_at exactly', async () => {
-	const { getDb, saveBatch, undoBatch } = loadInMemory();
+	const { getDb, saveBatch, undoBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'fresh', { status: 'review', translator_name: '', updated_at: '2025-12-31 12:00:00' });
 	const saved = saveBatch({ agent: 'atlas', translations: [{ unit_id: 'fresh', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Hello there' }] });
@@ -252,7 +257,7 @@ test('undo restores text, status, translator name and updated_at exactly', async
 });
 
 test('undo skips a line a person changed, even with identical text', async () => {
-	const { getDb, saveBatch, undoBatch } = loadInMemory();
+	const { getDb, saveBatch, undoBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'fresh');
 	const saved = saveBatch({ agent: 'atlas', translations: [{ unit_id: 'fresh', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Hello there' }] });
@@ -266,7 +271,7 @@ test('undo skips a line a person changed, even with identical text', async () =>
 });
 
 test('undo of an older batch skips lines owned by a newer batch and works after its undo', async () => {
-	const { getDb, saveBatch, undoBatch } = loadInMemory();
+	const { getDb, saveBatch, undoBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'fresh');
 	seedUnit(db, 'second');
@@ -275,7 +280,7 @@ test('undo of an older batch skips lines owned by a newer batch and works after 
 		{ unit_id: 'second', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Old words too' }
 	] });
 	const second = saveBatch({ agent: 'atlas', translations: [
-		{ unit_id: 'second', base_revision: 1, base_original_text: 'こんにちは', translation_text: 'New words too' }
+		{ unit_id: 'second', base_revision: 1, base_original_text: 'こんにちは', base_translation_text: 'Old words too', translation_text: 'New words too' }
 	] });
 	const blocked = undoBatch(first.batch_id);
 	assert.equal(blocked.counts.restored, 1);
@@ -292,7 +297,7 @@ test('undo of an older batch skips lines owned by a newer batch and works after 
 });
 
 test('a second undo restores nothing', async () => {
-	const { getDb, saveBatch, undoBatch } = loadInMemory();
+	const { getDb, saveBatch, undoBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'fresh');
 	const saved = saveBatch({ agent: 'atlas', translations: [{ unit_id: 'fresh', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Hello there' }] });
@@ -305,7 +310,7 @@ test('a second undo restores nothing', async () => {
 });
 
 test('undo still works when the nightly import reset revision to 0', async () => {
-	const { getDb, saveBatch, undoBatch } = loadInMemory();
+	const { getDb, saveBatch, undoBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'fresh');
 	const saved = saveBatch({ agent: 'atlas', translations: [{ unit_id: 'fresh', base_revision: 0, base_original_text: 'こんにちは', translation_text: 'Hello there' }] });
@@ -317,7 +322,7 @@ test('undo still works when the nightly import reset revision to 0', async () =>
 });
 
 test('a real failure inside the transaction rolls everything back', async () => {
-	const { getDb, saveBatch } = loadInMemory();
+	const { getDb, saveBatch } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'good');
 	db.exec(`CREATE TRIGGER fail_saves BEFORE INSERT ON agent_batch_lines
@@ -332,7 +337,7 @@ test('a real failure inside the transaction rolls everything back', async () => 
 });
 
 test('listBatches returns newest first with line counts and a boolean flag', async () => {
-	const { getDb, saveBatch, undoBatch, listBatches } = loadInMemory();
+	const { getDb, saveBatch, undoBatch, listBatches } = await loadInMemory();
 	const db = getDb();
 	seedUnit(db, 'fresh');
 	seedUnit(db, 'second');
@@ -357,7 +362,7 @@ test('listBatches returns newest first with line counts and a boolean flag', asy
 });
 
 test('undoBatch rejects bad input and unknown batches', async () => {
-	const { undoBatch } = loadInMemory();
+	const { undoBatch } = await loadInMemory();
 	assert.throws(() => undoBatch(''), { status: 400 });
 	assert.throws(() => undoBatch(null), { status: 400 });
 	assert.throws(() => undoBatch('no-such-batch'), { status: 404 });
