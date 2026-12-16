@@ -22,7 +22,8 @@ import { saveBatch } from '$lib/server/translation-batches.js';
 const DEFAULT_DAILY_LIMIT = 20;
 const DEFAULT_LIMIT = 40;
 const MAX_BATCH_LINES = 100;
-const MAX_REFERENCE_UNITS = 20;
+const MAX_REFERENCE_UNITS = 200;
+const UNIT_ORDER = 'u.source_type, u.category, u.source_file, u.record_id, u.line_no, u.field_path';
 const JOB_TTL_MS = 24 * 60 * 60 * 1000; // 24 hours
 const PROVIDER_DEADLINE_MS = 30 * 60 * 1000; // 30 minutes
 const PROVIDER_DEADLINE_MESSAGE = 'The AI provider did not answer within 30 minutes.';
@@ -224,51 +225,153 @@ function selectUnits({ unitIds, filters, limit }) {
 }
 
 /**
- * Reference rows: at most 20 already translated lines in total from the
- * targets' source files.
+ * Reference rows: at most 200 already translated lines nearest to the targets,
+ * chosen from the targets' source files.
  */
 function fetchReferenceRows(units) {
 	if (!units.length) return [];
 	const sourceFiles = [...new Set(units.map((u) => u.source_file).filter((file) => typeof file === 'string' && file))];
 	if (!sourceFiles.length) return [];
+	const targetIds = new Set(units.map((u) => String(u.unit_id)));
 	const params = {};
 	const fileKeys = sourceFiles.map((file, i) => {
 		const key = `$sf${i}`;
 		params[key] = file;
 		return key;
 	});
-	const targetKeys = units.map((unit, i) => {
-		const key = `$tid${i}`;
-		params[key] = String(unit.unit_id);
+	// Position pass: only the columns needed to count positions and tell
+	// translated rows from blank ones; SQLite does the file ordering.
+	const positionRows = all(
+		`SELECT u.unit_id, u.source_file,
+		   CASE WHEN trim(coalesce(u.translation_text, '')) != '' THEN 1 ELSE 0 END AS is_translated
+		 FROM translation_units u
+		 WHERE u.source_file IN (${fileKeys.join(', ')})
+		 ORDER BY ${UNIT_ORDER}`,
+		params
+	);
+	positionRows.forEach((row, index) => {
+		row.order = index;
+	});
+	const rowsByFile = new Map();
+	for (const row of positionRows) {
+		let list = rowsByFile.get(row.source_file);
+		if (!list) {
+			list = [];
+			rowsByFile.set(row.source_file, list);
+		}
+		list.push(row);
+	}
+	const candidates = [];
+	for (const rows of rowsByFile.values()) {
+		const targetPositions = [];
+		for (let i = 0; i < rows.length; i += 1) {
+			if (targetIds.has(String(rows[i].unit_id))) targetPositions.push(i);
+		}
+		if (!targetPositions.length) continue;
+		let t = 0;
+		for (let i = 0; i < rows.length; i += 1) {
+			while (t < targetPositions.length && targetPositions[t] < i) t += 1;
+			const prev = t > 0 ? targetPositions[t - 1] : null;
+			const next = t < targetPositions.length ? targetPositions[t] : null;
+			const distance = Math.min(prev === null ? Infinity : i - prev, next === null ? Infinity : next - i);
+			const row = rows[i];
+			if (!targetIds.has(String(row.unit_id)) && Number(row.is_translated)) {
+				candidates.push({ unit_id: row.unit_id, distance, order: row.order });
+			}
+		}
+	}
+	candidates.sort((a, b) => a.distance - b.distance || a.order - b.order);
+	const picked = candidates.slice(0, MAX_REFERENCE_UNITS).sort((a, b) => a.order - b.order);
+	if (!picked.length) return [];
+	const fetchParams = {};
+	const idKeys = picked.map((candidate, i) => {
+		const key = `$rid${i}`;
+		fetchParams[key] = String(candidate.unit_id);
 		return key;
 	});
 	return all(
 		`SELECT u.unit_id, u.category, u.field_path, u.speaker, u.original_text, u.translation_text
 		 FROM translation_units u
-		 WHERE trim(coalesce(u.translation_text, '')) != ''
-		   AND u.source_file IN (${fileKeys.join(', ')})
-		   AND u.unit_id NOT IN (${targetKeys.join(', ')})
-		 ORDER BY u.source_type, u.category, u.source_file, u.record_id, u.line_no, u.field_path
-		 LIMIT ${MAX_REFERENCE_UNITS}`,
-		params
+		 WHERE u.unit_id IN (${idKeys.join(', ')})
+		 ORDER BY ${UNIT_ORDER}`,
+		fetchParams
 	);
+}
+
+function findPreviousAttempts(units) {
+	const now = Date.now();
+	const finishedJobs = [...geminiJobs.values()]
+		.filter((job) => job.status !== 'processing' && !isExpired(job, now) && job.failureRecords?.length)
+		.sort((a, b) => (b.finishedAt ?? 0) - (a.finishedAt ?? 0) || (b.createdAt ?? 0) - (a.createdAt ?? 0));
+	const attempts = new Map();
+	if (!finishedJobs.length) return attempts;
+	for (const unit of units) {
+		const unitId = String(unit.unit_id);
+		for (const job of finishedJobs) {
+			const record = job.failureRecords.find(
+				(item) => String(item.unit_id) === unitId && item.original_text === unit.original_text
+			);
+			if (record) {
+				attempts.set(unitId, record);
+				break;
+			}
+		}
+	}
+	return attempts;
+}
+
+function buildFailureRecords({ warnings = [], rejected = [], units }) {
+	const unitById = new Map(units.map((u) => [String(u.unit_id), u]));
+	const records = [];
+	for (const warning of warnings) {
+		const unit = unitById.get(String(warning.unit_id));
+		const record = {
+			unit_id: String(warning.unit_id),
+			problem: warning.message,
+			original_text: unit?.original_text
+		};
+		if (warning.rejected_text !== undefined) record.rejected_text = warning.rejected_text;
+		records.push(record);
+	}
+	for (const item of rejected) {
+		if (item.code !== 'gate_failed' && item.code !== 'too_long') continue;
+		const unit = unitById.get(String(item.unit_id));
+		const record = {
+			unit_id: String(item.unit_id),
+			problem: item.reason,
+			original_text: unit?.original_text
+		};
+		if (item.rejected_text !== undefined) record.rejected_text = item.rejected_text;
+		records.push(record);
+	}
+	return records;
 }
 
 /**
  * Build the prompt payload with the same per-unit fields as the ai-translate route.
  */
-function buildPromptPayload(units) {
+function buildPromptPayload(units, previousAttempts = new Map()) {
 	const referenceRows = fetchReferenceRows(units);
 	return [
-		...units.map((u) => ({
-			unit_id: u.unit_id,
-			category: u.category,
-			field_path: u.field_path,
-			speaker: u.speaker || '',
-			original_text: u.original_text,
-			translation_text: '',
-			needs_translation: true
-		})),
+		...units.map((u) => {
+			const row = {
+				unit_id: u.unit_id,
+				category: u.category,
+				field_path: u.field_path,
+				speaker: u.speaker || '',
+				original_text: u.original_text,
+				translation_text: '',
+				needs_translation: true
+			};
+			const previous = previousAttempts.get(String(u.unit_id));
+			if (previous) {
+				row.previous_attempt = { problem: previous.problem };
+				if (previous.rejected_text !== undefined) {
+					row.previous_attempt.translation_text = previous.rejected_text;
+				}
+			}
+			return row;
+		}),
 		...referenceRows.map((r) => ({
 			unit_id: r.unit_id,
 			category: r.category,
@@ -380,7 +483,16 @@ async function runGeminiBatch(jobId, units) {
 		const model = aiModel();
 		const reasoningEffort = aiReasoningEffort();
 		const guidelines = loadAiGuidelines();
-		const prompt = buildPrompt(guidelines, buildPromptPayload(units));
+		const previousAttempts = findPreviousAttempts(units);
+		const payload = buildPromptPayload(units, previousAttempts);
+		let prompt = buildPrompt(guidelines, payload);
+		if (previousAttempts.size) {
+			prompt +=
+				'\n\nPrevious attempt instructions:\n' +
+				'- Rows with previous_attempt were rejected earlier for the stated problem; write a corrected translation that fixes it.\n' +
+				'- Do not return the rejected text unchanged.\n' +
+				'- Never include previous_attempt in the output.';
+		}
 
 		console.info(`[gemini-batches] job=${jobId} starting targets=${units.length}`);
 		const aiCall = requestAi(model, prompt, reasoningEffort);
@@ -421,6 +533,13 @@ async function runGeminiBatch(jobId, units) {
 
 		const { translations, warnings } = processed;
 		if (!translations.length) {
+			const warnedIds = new Set(warnings.map((w) => String(w.unit_id)));
+			const omitted = units.map((u) => u.unit_id).filter((id) => !warnedIds.has(String(id)));
+			job.model = model;
+			job.warnings = warnings;
+			job.omitted = omitted;
+			job.failureRecords = buildFailureRecords({ warnings, units });
+			job.failedDetails = true;
 			failJob(job, 'The AI response contained no usable translations.');
 			return;
 		}
@@ -437,6 +556,11 @@ async function runGeminiBatch(jobId, units) {
 		});
 
 		const batchResult = saveBatch({ agent: AGENT_NAME, translations: lines });
+		const submittedById = new Map(lines.map((line) => [String(line.unit_id), line.translation_text]));
+		const rejected = batchResult.rejected.map((item) => ({
+			...item,
+			rejected_text: submittedById.get(String(item.unit_id)) ?? ''
+		}));
 
 		const returnedIds = new Set();
 		for (const t of translations) returnedIds.add(String(t.unit_id));
@@ -448,9 +572,10 @@ async function runGeminiBatch(jobId, units) {
 		job.counts = batchResult.counts;
 		job.saved = batchResult.saved;
 		job.unchanged = batchResult.unchanged;
-		job.rejected = batchResult.rejected;
+		job.rejected = rejected;
 		job.omitted = omitted;
 		job.warnings = warnings;
+		job.failureRecords = buildFailureRecords({ warnings, rejected, units });
 		job.status = 'complete';
 		job.finishedAt = Date.now();
 		console.info(`[gemini-batches] job=${jobId} complete saved=${batchResult.counts.saved}`);
@@ -492,6 +617,15 @@ export function getGeminiBatch(jobId) {
 		};
 	}
 	if (job.status === 'failed') {
+		if (job.failedDetails) {
+			return {
+				...base,
+				error: job.error,
+				model: job.model,
+				warnings: job.warnings,
+				omitted: job.omitted
+			};
+		}
 		return { ...base, error: job.error };
 	}
 	return base;

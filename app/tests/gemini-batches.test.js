@@ -282,6 +282,16 @@ function apiRequest(url, { method = 'POST', body, token = 'api-test-token' } = {
 	return new Request(`http://localhost${url}`, init);
 }
 
+function parsePromptPayload(prompt) {
+	const marker = 'Translation units JSON:\n';
+	const start = prompt.indexOf(marker);
+	assert.ok(start >= 0);
+	const rest = prompt.slice(start + marker.length);
+	const end = rest.indexOf('\n\nOutput contract:');
+	assert.ok(end >= 0);
+	return JSON.parse(rest.slice(0, end));
+}
+
 async function pollRoute(GET, jobId, token = 'api-test-token') {
 	const deadline = Date.now() + 3000;
 	for (;;) {
@@ -577,6 +587,15 @@ test('provider failures, unparseable output and zero usable translations fail an
 	assert.equal(firstJob.error, 'The AI provider request failed (HTTP 500).');
 	assert.ok(firstJob.finished_at);
 	assert.equal(JSON.stringify(firstJob).includes('SECRET'), false);
+	assert.deepEqual(Object.keys(firstJob).sort(), [
+		'created_at',
+		'error',
+		'excluded',
+		'finished_at',
+		'job_id',
+		'selected',
+		'status'
+	]);
 
 	// Lock was released: next run is allowed.
 	// 2. Unparseable output.
@@ -796,7 +815,7 @@ test('finished jobs expire 24 hours after finishing, reading does not delete, pr
 	assert.equal(done.status, 'complete');
 });
 
-test('prompt payload uses ai-translate per-unit fields and at most 20 reference rows from targets source files', async () => {
+test('prompt payload uses ai-translate per-unit fields and up to 200 reference rows from targets source files', async () => {
 	configureEnv({ key: 'fake-key' });
 	const { geminiMod, dbMod } = await loadServer();
 	const { startGeminiBatch, getGeminiBatch } = geminiMod;
@@ -843,15 +862,11 @@ test('prompt payload uses ai-translate per-unit fields and at most 20 reference 
 
 	const requestBody = JSON.parse(calls[0].init.body);
 	const prompt = requestBody.messages[0].content;
-	const marker = 'Translation units JSON:\n';
-	const start = prompt.indexOf(marker);
-	assert.ok(start >= 0);
-	const rest = prompt.slice(start + marker.length);
-	const end = rest.indexOf('\n\nOutput contract:');
-	assert.ok(end >= 0);
-	const payload = JSON.parse(rest.slice(0, end));
+	const payload = parsePromptPayload(prompt);
+	assert.equal(prompt.includes('previous_attempt'), false);
+	assert.equal(prompt.includes('Previous attempt instructions'), false);
 
-	assert.equal(payload.length, 21);
+	assert.equal(payload.length, 26);
 	const expectedKeys = [
 		'category',
 		'field_path',
@@ -874,13 +889,304 @@ test('prompt payload uses ai-translate per-unit fields and at most 20 reference 
 		needs_translation: true
 	});
 	const refs = payload.slice(1);
-	assert.equal(refs.length, 20);
+	assert.equal(refs.length, 25);
 	for (const ref of refs) {
 		assert.equal(ref.needs_translation, false);
 		assert.ok(ref.unit_id.startsWith('ref-'));
 		assert.equal(ref.unit_id.startsWith('other-ref-'), false);
 		assert.ok(ref.translation_text.startsWith('Translated '));
 	}
+});
+
+test('completed job rejected lines include the submitted rejected_text', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'gate-1', { original_text: 'こんにちは', source_file: 'gate.txt' });
+
+	installImmediateProvider([{ unit_id: 'gate-1', translation_text: 'まだ日本語' }]);
+	const started = await startGeminiBatch({ unit_ids: ['gate-1'] });
+	const job = await waitForJob(getGeminiBatch, started.job_id);
+	assert.equal(job.status, 'complete');
+	assert.equal(job.rejected.length, 1);
+	assert.equal(job.rejected[0].unit_id, 'gate-1');
+	assert.equal(job.rejected[0].code, 'gate_failed');
+	assert.equal(typeof job.rejected[0].reason, 'string');
+	assert.equal(job.rejected[0].rejected_text, 'まだ日本語');
+	assert.equal('failureRecords' in job, false);
+});
+
+test('failed all-dropped job returns model, coded warnings and omitted', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'drop-empty', { original_text: 'こんにちは', source_file: 'drop.txt' });
+	seedUnit(db, 'drop-placeholder', { original_text: 'Hello {name}', source_file: 'drop.txt' });
+	seedUnit(db, 'drop-omitted', { original_text: 'ありがとう', source_file: 'drop.txt' });
+
+	installImmediateProvider([
+		{ unit_id: 'drop-empty', translation_text: '   ' },
+		{ unit_id: 'drop-placeholder', translation_text: 'こんにちは' }
+	]);
+	const started = await startGeminiBatch({
+		unit_ids: ['drop-empty', 'drop-placeholder', 'drop-omitted']
+	});
+	const job = await waitForJob(getGeminiBatch, started.job_id);
+	assert.equal(job.status, 'failed');
+	assert.equal(job.error, 'The AI response contained no usable translations.');
+	assert.equal(job.model, 'gemini-2.5-flash');
+	assert.deepEqual(job.omitted, ['drop-omitted']);
+	assert.equal(job.warnings.length, 2);
+	const emptyWarning = job.warnings.find((w) => w.unit_id === 'drop-empty');
+	assert.equal(emptyWarning.code, 'empty');
+	assert.equal(typeof emptyWarning.message, 'string');
+	assert.equal('rejected_text' in emptyWarning, false);
+	const placeholderWarning = job.warnings.find((w) => w.unit_id === 'drop-placeholder');
+	assert.equal(placeholderWarning.code, 'missing_placeholder');
+	assert.equal(placeholderWarning.rejected_text, 'こんにちは');
+	assert.match(placeholderWarning.message, /missing placeholder/);
+	assert.equal('failureRecords' in job, false);
+});
+
+test('rerun of a gate-rejected line sends previous_attempt and correction instructions', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'retry-gate', { original_text: 'こんにちは', source_file: 'retry-gate.txt' });
+
+	installImmediateProvider([{ unit_id: 'retry-gate', translation_text: 'まだ日本語' }]);
+	const first = await startGeminiBatch({ unit_ids: ['retry-gate'] });
+	const firstJob = await waitForJob(getGeminiBatch, first.job_id);
+	assert.equal(firstJob.rejected[0].code, 'gate_failed');
+	const reason = firstJob.rejected[0].reason;
+
+	const secondCalls = installImmediateProvider([
+		{ unit_id: 'retry-gate', translation_text: 'Hello there' }
+	]);
+	const second = await startGeminiBatch({ unit_ids: ['retry-gate'] });
+	const secondJob = await waitForJob(getGeminiBatch, second.job_id);
+	assert.equal(secondJob.status, 'complete');
+	assert.equal(secondCalls.length, 1);
+	const prompt = JSON.parse(secondCalls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.deepEqual(payload[0].previous_attempt, {
+		problem: reason,
+		translation_text: 'まだ日本語'
+	});
+	const instructionIndex = prompt.indexOf('Previous attempt instructions:');
+	assert.ok(instructionIndex > prompt.indexOf('Output contract:'));
+	const instructions = prompt.slice(instructionIndex);
+	assert.match(instructions, /previous_attempt/);
+	assert.match(instructions, /rejected earlier/i);
+	assert.match(instructions, /do not return the rejected text unchanged/i);
+	assert.match(instructions, /never include previous_attempt in the output/i);
+});
+
+test('rerun after all-empty failed job sends previous_attempt without translation_text', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'retry-empty', { original_text: 'こんにちは', source_file: 'retry-empty.txt' });
+
+	installImmediateProvider([{ unit_id: 'retry-empty', translation_text: '   ' }]);
+	const first = await startGeminiBatch({ unit_ids: ['retry-empty'] });
+	const firstJob = await waitForJob(getGeminiBatch, first.job_id);
+	assert.equal(firstJob.status, 'failed');
+	assert.equal(firstJob.warnings[0].code, 'empty');
+
+	const secondCalls = installImmediateProvider([
+		{ unit_id: 'retry-empty', translation_text: 'Hello there' }
+	]);
+	const second = await startGeminiBatch({ unit_ids: ['retry-empty'] });
+	const secondJob = await waitForJob(getGeminiBatch, second.job_id);
+	assert.equal(secondJob.status, 'complete');
+	const prompt = JSON.parse(secondCalls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.deepEqual(payload[0].previous_attempt, { problem: firstJob.warnings[0].message });
+	assert.equal('translation_text' in payload[0].previous_attempt, false);
+	assert.ok(prompt.includes('Previous attempt instructions:'));
+});
+
+test('rerun after missing placeholder sends the dropped text as previous_attempt', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'retry-ph', { original_text: 'Hello {name}', source_file: 'retry-ph.txt' });
+
+	installImmediateProvider([{ unit_id: 'retry-ph', translation_text: 'こんにちは' }]);
+	const first = await startGeminiBatch({ unit_ids: ['retry-ph'] });
+	const firstJob = await waitForJob(getGeminiBatch, first.job_id);
+	assert.equal(firstJob.status, 'failed');
+	assert.equal(firstJob.warnings[0].code, 'missing_placeholder');
+	assert.equal(firstJob.warnings[0].rejected_text, 'こんにちは');
+
+	const secondCalls = installImmediateProvider([
+		{ unit_id: 'retry-ph', translation_text: 'Hello {name}' }
+	]);
+	const second = await startGeminiBatch({ unit_ids: ['retry-ph'] });
+	const secondJob = await waitForJob(getGeminiBatch, second.job_id);
+	assert.equal(secondJob.status, 'complete');
+	const prompt = JSON.parse(secondCalls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.deepEqual(payload[0].previous_attempt, {
+		problem: firstJob.warnings[0].message,
+		translation_text: 'こんにちは'
+	});
+});
+
+test('changed original_text drops the previous failure record', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'retry-changed', { original_text: 'こんにちは', source_file: 'retry-changed.txt' });
+
+	installImmediateProvider([{ unit_id: 'retry-changed', translation_text: 'まだ日本語' }]);
+	const first = await startGeminiBatch({ unit_ids: ['retry-changed'] });
+	const firstJob = await waitForJob(getGeminiBatch, first.job_id);
+	assert.equal(firstJob.rejected[0].code, 'gate_failed');
+
+	db.prepare('UPDATE translation_units SET original_text = $text WHERE unit_id = $id').run({
+		$text: 'ありがとう',
+		$id: 'retry-changed'
+	});
+	const secondCalls = installImmediateProvider([
+		{ unit_id: 'retry-changed', translation_text: 'Thank you' }
+	]);
+	const second = await startGeminiBatch({ unit_ids: ['retry-changed'] });
+	const secondJob = await waitForJob(getGeminiBatch, second.job_id);
+	assert.equal(secondJob.status, 'complete');
+	const prompt = JSON.parse(secondCalls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.equal(payload[0].original_text, 'ありがとう');
+	assert.equal('previous_attempt' in payload[0], false);
+	assert.equal(prompt.includes('Previous attempt instructions'), false);
+});
+
+test('expired job failure record is not used on rerun', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'retry-expired', { original_text: 'こんにちは', source_file: 'retry-expired.txt' });
+
+	installImmediateProvider([{ unit_id: 'retry-expired', translation_text: 'まだ日本語' }]);
+	const first = await startGeminiBatch({ unit_ids: ['retry-expired'] });
+	const firstJob = await waitForJob(getGeminiBatch, first.job_id);
+	const finishedMs = Date.parse(firstJob.finished_at);
+
+	const realDateNow = Date.now;
+	let secondCalls;
+	let secondJob;
+	try {
+		Date.now = () => finishedMs + 24 * 60 * 60 * 1000 + 1000;
+		secondCalls = installImmediateProvider([
+			{ unit_id: 'retry-expired', translation_text: 'Hello there' }
+		]);
+		const second = await startGeminiBatch({ unit_ids: ['retry-expired'] });
+		secondJob = await waitForJob(getGeminiBatch, second.job_id);
+	} finally {
+		Date.now = realDateNow;
+	}
+	assert.equal(secondJob.status, 'complete');
+	const prompt = JSON.parse(secondCalls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.equal('previous_attempt' in payload[0], false);
+	assert.equal(prompt.includes('Previous attempt instructions'), false);
+});
+
+test('newest of two failed jobs supplies previous_attempt', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	seedUnit(db, 'retry-newest', { original_text: 'こんにちは', source_file: 'retry-newest.txt' });
+
+	const realDateNow = Date.now;
+	let thirdCalls;
+	let thirdJob;
+	try {
+		installImmediateProvider([{ unit_id: 'retry-newest', translation_text: 'だめ一' }]);
+		const first = await startGeminiBatch({ unit_ids: ['retry-newest'] });
+		const firstJob = await waitForJob(getGeminiBatch, first.job_id);
+		const base = Date.parse(firstJob.finished_at);
+
+		Date.now = () => base + 1000;
+		installImmediateProvider([{ unit_id: 'retry-newest', translation_text: 'だめ二' }]);
+		const second = await startGeminiBatch({ unit_ids: ['retry-newest'] });
+		await waitForJob(getGeminiBatch, second.job_id);
+
+		Date.now = () => base + 2000;
+		thirdCalls = installImmediateProvider([
+			{ unit_id: 'retry-newest', translation_text: 'Hello there' }
+		]);
+		const third = await startGeminiBatch({ unit_ids: ['retry-newest'] });
+		thirdJob = await waitForJob(getGeminiBatch, third.job_id);
+	} finally {
+		Date.now = realDateNow;
+	}
+	assert.equal(thirdJob.status, 'complete');
+	const prompt = JSON.parse(thirdCalls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.equal(payload[0].previous_attempt.translation_text, 'だめ二');
+});
+
+test('references pick the 200 nearest translated lines deep in a file and keep file order', async () => {
+	configureEnv({ key: 'fake-key' });
+	const { geminiMod, dbMod } = await loadServer();
+	const { startGeminiBatch, getGeminiBatch } = geminiMod;
+	const db = dbMod.getDb();
+	for (let i = 1; i <= 300; i += 1) {
+		if (i === 150) continue;
+		seedUnit(db, `big-${i}`, {
+			original_text: `Line ${i}`,
+			translation_text: `Translated ${i}`,
+			translator_name: 'human',
+			status: 'translated',
+			source_file: 'big.txt',
+			source_type: 'adv',
+			category: 'adv/dialogue',
+			record_id: 'rec',
+			line_no: i,
+			field_path: 'text'
+		});
+	}
+	seedUnit(db, 'deep-target', {
+		original_text: 'こんにちは',
+		source_file: 'big.txt',
+		source_type: 'adv',
+		category: 'adv/dialogue',
+		record_id: 'rec',
+		line_no: 150,
+		field_path: 'text'
+	});
+
+	const calls = installImmediateProvider([
+		{ unit_id: 'deep-target', translation_text: 'Hello there' }
+	]);
+	const started = await startGeminiBatch({ unit_ids: ['deep-target'] });
+	const job = await waitForJob(getGeminiBatch, started.job_id);
+	assert.equal(job.status, 'complete');
+	const prompt = JSON.parse(calls[0].init.body).messages[0].content;
+	const payload = parsePromptPayload(prompt);
+	assert.equal(payload.length, 201);
+	assert.equal(payload[0].unit_id, 'deep-target');
+	const refs = payload.slice(1);
+	assert.equal(refs.length, 200);
+	const expectedIds = [];
+	for (let i = 50; i <= 149; i += 1) expectedIds.push(`big-${i}`);
+	for (let i = 151; i <= 250; i += 1) expectedIds.push(`big-${i}`);
+	assert.deepEqual(
+		refs.map((r) => r.unit_id),
+		expectedIds
+	);
+	assert.equal(refs.some((r) => r.unit_id === 'big-1'), false);
+	assert.equal(refs.some((r) => r.unit_id === 'big-300'), false);
 });
 
 test('route enforces auth, JSON body validation, 401/400/503/409/202/200 and fixed errors', async () => {

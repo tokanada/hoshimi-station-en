@@ -56,7 +56,8 @@ export function processAiOutput(aiData, rows) {
 		if (!translationText) {
 			warnings.push({
 				unit_id: unitId,
-				message: `empty translation_text (keys: ${responseKeys(item)})`
+				message: `empty translation_text (keys: ${responseKeys(item)})`,
+				code: 'empty'
 			});
 			continue;
 		}
@@ -70,7 +71,9 @@ export function processAiOutput(aiData, rows) {
 		if (missing.length) {
 			warnings.push({
 				unit_id: unitId,
-				message: `missing placeholder: ${missing.join(', ')}`
+				message: `missing placeholder: ${missing.join(', ')}`,
+				code: 'missing_placeholder',
+				rejected_text: translationText
 			});
 			continue;
 		}

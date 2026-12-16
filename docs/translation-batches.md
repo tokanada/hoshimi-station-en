@@ -162,17 +162,23 @@ lives in `app/src/lib/server/gemini-batches.js`; it is exposed as two MCP tools 
 - **Daily cap:** `GEMINI_BATCH_DAILY_LIMIT` must be a whole positive number; otherwise the default is `20`.
   Usage is counted in `ai_daily_usage` under nickname `[agent] gemini` using the existing JST day rule.
 - **Prompt payload:** each row uses the same fields as `/api/ai-translate` (`unit_id`, `category`, `field_path`,
-  `speaker`, `original_text`, `translation_text`, `needs_translation`). Reference rows are at most 20 already
-  translated lines in total from the targets' source files.
+  `speaker`, `original_text`, `translation_text`, `needs_translation`). Up to 200 nearest translated lines from
+  the targets' source files are sent as reference rows. If earlier failures exist, a target row also carries
+  `previous_attempt` with the earlier problem and rejected text, and the prompt asks for a corrected translation.
 - **Saving:** `saveBatch` is called with agent name `gemini` (credit `[agent] gemini`) and never sends
   `overwrite_human`. Every selected unit's `revision` and `original_text` are read at selection, before the
   provider call, and passed as `base_revision` / `base_original_text`; a stale snapshot or a human edit made
   during the provider call is rejected and kept. Saved lines are undoable with `undo_translation_batch`.
+  Rejected lines come back with the reason and the rejected text (`rejected_text`).
 - **Statuses:** `processing`, `complete` or `failed`. Provider failure, unparseable output, zero usable
   translations and any exception produce `failed`. Polling returns `job_id`, `status`, `created_at`,
   `finished_at`, `selected` and `excluded`; a `complete` job also returns the configured `model`, `batch_id`,
   `counts`, `saved`, `unchanged` and `rejected` lists from `saveBatch`, `omitted` (unit ids the model did not
-  return) and `warnings`. A failed job carries a fixed error message.
+  return) and `warnings`. `rejected` entries carry `unit_id`, `code`, `reason` and `rejected_text`. Warnings
+  carry `unit_id`, `message` and `code`. A failed job carries a fixed error message. A failed job may also
+  carry `model`, `warnings` and `omitted` when the response parsed but no usable translation remained.
+- **Retries:** no automatic retry happens. Rerunning the same `unit_ids` within 24 hours passes each earlier
+  problem to Gemini, unless the station restarted.
 - **Errors and secrets:** error text returned to clients is fixed, project-written text (at most an HTTP status
   number); raw exception messages, provider response bodies, URLs, headers, prompts and API keys are never
   returned or written to logs.
